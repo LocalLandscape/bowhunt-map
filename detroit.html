@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Detroit bowhunt map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1a13}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;font:15px/1.45 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:#0b120d}
+#map{position:fixed;inset:0}
+.bar{position:fixed;z-index:1000;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;gap:8px;align-items:center;pointer-events:none}
+.bar>*{pointer-events:auto}
+.title{background:rgba(11,18,13,.88);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;font-size:15px}
+.title a{color:#9fe3a8;text-decoration:none;font-weight:500;font-size:12px;display:block}
+.btns{position:fixed;z-index:1000;right:10px;top:calc(env(safe-area-inset-top) + 8px);display:flex;flex-direction:column;gap:8px}
+.btn{min-width:44px;height:44px;padding:0 10px;border-radius:12px;border:0;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(0,0,0,.3);font:700 12px "Schibsted Grotesk",sans-serif;cursor:pointer}
+.legend{position:fixed;z-index:1000;left:10px;bottom:calc(env(safe-area-inset-bottom) + 12px);background:rgba(11,18,13,.9);color:#fff;border-radius:12px;padding:8px 10px;font-size:13px;max-width:78vw}
+.legend div{display:flex;align-items:center;gap:8px;padding:3px 0}
+.legend .lh{font-weight:800;cursor:pointer}
+.legend.min>div:not(.lh){display:none}
+.sw{width:16px;height:16px;border-radius:4px;flex:none}
+.sheet{position:fixed;z-index:1100;left:0;right:0;bottom:0;max-height:65vh;overflow:auto;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.35);padding:14px 16px calc(env(safe-area-inset-bottom) + 18px);transform:translateY(110%);transition:transform .22s ease}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet{left:auto;right:12px;bottom:12px;width:430px;border-radius:18px;max-height:82vh}}
+@media(prefers-reduced-motion:reduce){.sheet{transition:none}}
+.sheet h2{margin:0;font-size:23px;line-height:1.1;font-weight:800}
+.sheet h3{font-size:13px;margin:14px 0 4px;color:#56615a}
+.sheet ul{padding-left:18px;margin:6px 0}
+.sheet a{color:#167a2a;word-break:break-word}
+.pill{display:inline-block;padding:5px 10px;border-radius:999px;font-weight:800;font-size:14px;margin:8px 0}
+.x{float:right;width:44px;height:44px;border:0;border-radius:12px;background:#eef2ef;font-size:22px;cursor:pointer}
+.small{font-size:12px;color:#6b746e}
+.msg{position:fixed;z-index:1200;left:50%;top:calc(env(safe-area-inset-top) + 64px);transform:translateX(-50%);background:#0b120d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;max-width:88vw;display:none}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="bar"><div class="title">Detroit bowhunt map<a href="index.html">Back to the full map</a></div></div>
+<div class="btns"><button class="btn" id="bSat">STREET</button><button class="btn" id="bInfo">RULES</button></div>
+<div class="legend" id="legend">
+  <div class="lh" id="lh">Key (tap to hide)</div>
+  <div><span class="sw" style="background:#facc15"></span>Private land: possible with owner permission</div>
+  <div><span class="sw" style="background:#991b1b"></span>City or Land Bank lot: no hunting</div>
+  <div><span class="sw" style="background:#7f1d1d;border:1px solid #fecaca"></span>Park: no hunting</div>
+  <div><span class="sw" style="background:#ef4444"></span>2-mile park ring: no deer hunting</div>
+</div>
+<div class="sheet" id="sheet"></div>
+<div class="msg" id="msg"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k,d){ try{ const v = localStorage.getItem('bhd_'+k); return v==null?d:JSON.parse(v) }catch(e){ return d } }, set(k,v){ try{ localStorage.setItem('bhd_'+k, JSON.stringify(v)) }catch(e){} } };
+const msg = (t, ms=3500) => { const m = $('msg'); m.textContent = t; m.style.display = 'block'; clearTimeout(msg.t); msg.t = setTimeout(() => m.style.display = 'none', ms) };
+const open = html => { $('sheet').innerHTML = '<button class="x" aria-label="Close" id="sx">×</button>' + html; $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open') };
+
+const map = L.map('map', {zoomControl:false}).setView(store.get('view',[42.37,-83.09]), store.get('zoom',12));
+L.control.zoom({position:'bottomright'}).addTo(map);
+L.control.scale({imperial:true, metric:false, position:'bottomright'}).addTo(map);
+[['legal',405],['lots',410],['rings',420]].forEach(([n,z]) => { map.createPane(n).style.zIndex = z });
+const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+const sat = L.layerGroup([
+  L.tileLayer(esri+'World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19, attribution:'Imagery Esri, Maxar'}),
+  L.tileLayer(esri+'Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19, opacity:.9}),
+  L.tileLayer(esri+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19})]);
+const streets = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:20, maxNativeZoom:19, attribution:'OpenStreetMap contributors'});
+let useSat = store.get('sat', true);
+const setBase = () => { (useSat?streets:sat).remove(); (useSat?sat:streets).addTo(map); $('bSat').textContent = useSat?'STREET':'SAT'; store.set('sat', useSat) };
+setBase(); $('bSat').onclick = () => { useSat = !useSat; setBase() };
+map.on('moveend', () => { store.set('view', [map.getCenter().lat, map.getCenter().lng]); store.set('zoom', map.getZoom()) });
+$('lh').onclick = () => { $('legend').classList.toggle('min'); $('lh').textContent = $('legend').classList.contains('min') ? 'Key (tap to show)' : 'Key (tap to hide)' };
+
+let rule = null;
+const showRules = () => {
+  const r = rule || {};
+  open(`<h2>Bowhunting in Detroit</h2><span class="pill" style="background:#facc15">Private land only, with permission</span>
+   <div>${esc(r.summary)}</div>
+   <h3>Rules</h3><ul>${(r.conditions||[]).map(c => '<li>'+esc(c)+'</li>').join('')}</ul>
+   <h3>What the code says</h3><div style="font-style:italic">${esc(r.quote)}</div><div class="small" style="margin-top:6px">${esc(r.ordinance)}</div>
+   <h3>Check who owns a lot</h3><div><a href="https://detroitmi.gov/document/parcel-viewer" target="_blank" rel="noopener">City of Detroit Parcel Viewer</a> (the owner is the taxpayer)</div>
+   ${r.open_question ? '<h3>Still unclear</h3><div>'+esc(r.open_question)+'</div>' : ''}
+   <h3>Sources</h3>${(r.sources||[]).map(u => '<div><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,70))+'</a></div>').join('')}
+   <p class="small">${esc(r.areas_note)} Checked ${esc(r.checked)}. Lot outlines are simplified; a few tiny lots may be missing, so always check the owner.</p>`) };
+$('bInfo').onclick = showRules;
+
+const bbox = [-83.29, 42.25, -82.9, 42.46];
+const inBox = f => { let ok = false; const walk = c => { if (ok) return; if (typeof c[0] === 'number') { if (c[0] > bbox[0] && c[0] < bbox[2] && c[1] > bbox[1] && c[1] < bbox[3]) ok = true } else c.forEach(walk) }; walk(f.geometry.coordinates); return ok };
+const get = u => fetch(u, {cache:'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
+
+msg('Loading Detroit map data...', 4000);
+Promise.all(['rules.json','boundaries.json','legal.json'].map(get)).then(([rules, b, legal]) => {
+  rule = rules && rules['Detroit|city'];
+  const town = b && b.features.find(f => f.properties.key === 'Detroit|city');
+  if (town) L.geoJSON(town, {interactive:false, style:{color:'#facc15', weight:4, fill:false}}).addTo(map);
+  const lg = legal && legal.features.find(f => f.properties.key === 'Detroit|city');
+  if (lg) L.geoJSON(lg, {pane:'legal', style:{stroke:false, fillColor:'#facc15', fillOpacity:.35}, onEachFeature:(f,l) => l.on('click', e => { L.DomEvent.stop(e);
+    open(`<h2>Private land</h2><span class="pill" style="background:#facc15">Possible: private land only</span><div>Bowhunting looks legal here only on privately owned land, with the owner’s permission. Detroit’s code does not restrict bows; it bans hunting only on City-owned land and parks.</div><ul><li>Get the owner’s permission (written is safest)</li><li>Check the owner in the <a href="https://detroitmi.gov/document/parcel-viewer" target="_blank" rel="noopener">City Parcel Viewer</a>: never a City of Detroit or Land Bank lot</li><li>Be sure of what is behind the deer; this is a dense city</li></ul><p class="small">Tap RULES for the full Detroit details and sources.</p>`) }) }).addTo(map);
+});
+get('zones.json').then(z => { if (!z) return;
+  L.geoJSON({type:'FeatureCollection', features:z.features.filter(f => /MCL 317\.121/.test(f.properties.rule) && inBox(f))}, {pane:'rings', style:{color:'#b91c1c', weight:3, fillColor:'#ef4444', fillOpacity:.3},
+    onEachFeature:(f,l) => l.on('click', e => { L.DomEvent.stop(e); open('<h2>'+esc(f.properties.nm)+'</h2><span class="pill" style="background:#ef4444;color:#fff">No deer hunting</span><div>'+esc(f.properties.note)+'</div>') })}).addTo(map) });
+get('parks.json').then(g => { if (!g) return;
+  L.geoJSON({type:'FeatureCollection', features:g.features.filter(inBox)}, {pane:'lots', style:{color:'#fecaca', weight:1, fillColor:'#7f1d1d', fillOpacity:.55},
+    onEachFeature:(f,l) => l.on('click', e => { L.DomEvent.stop(e); open('<h2>'+esc(f.properties.name || 'Park')+'</h2><span class="pill" style="background:#7f1d1d;color:#fff">Park: no hunting</span><div>No hunting in any Detroit park (Detroit Code Sec. 33-1-22).</div>') })}).addTo(map) });
+get('detroit-lots.json').then(g => { if (!g) { msg('Could not load the Detroit lots'); return }
+  const geo = g.type === 'GeometryCollection' ? {type:'FeatureCollection', features:g.geometries.map(x => ({type:'Feature', properties:{}, geometry:x}))} : g;
+  L.geoJSON(geo, {pane:'lots', style:{color:'#fecaca', weight:.6, fillColor:'#991b1b', fillOpacity:.6},
+    onEachFeature:(f,l) => l.on('click', e => { L.DomEvent.stop(e);
+      open('<h2>City of Detroit or Land Bank lot</h2><span class="pill" style="background:#991b1b;color:#fff">No hunting here</span><div>Owned by the City of Detroit or the Detroit Land Bank Authority. Hunting is banned on City-owned land (Detroit Code Sec. 33-1-22), and entering Land Bank property without its written consent is trespass.</div><p class="small">From City of Detroit parcel data (updated Dec. 22, 2026). Check the owner in the <a href="https://detroitmi.gov/document/parcel-viewer" target="_blank" rel="noopener">Parcel Viewer</a>.</p>') })}).addTo(map) });
+}
+</script>
+</body>
+</html>
