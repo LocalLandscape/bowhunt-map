@@ -76,9 +76,9 @@
   "checked": "2026-12-22"
  },
  "Beverly Hills|village": {
-  "status": "conditional",
+  "status": "unknown",
   "verdict": "confirmed",
-  "summary": "Only on private grounds where no arrow can leave the property or endanger anyone. The village bans carrying or using any bow outside your home, with that one exception. In practice it takes a large lot where every shot, including a miss or pass-through, stays on that land. No local hunting ban.",
+  "summary": "Likely NO: treat as closed. Its weapons rule bans having or carrying any bow anywhere except inside your own home. The only exception is using it on private grounds where no arrow can leave the property, and unlike guns there is no exception for carrying a cased bow to or from a hunting area, so even getting your bow to a hunting spot may be illegal. The village is also debating a special deer cull, and reports say that would need it to suspend ordinances that ban hunting in residential areas, which suggests the village treats hunting as banned now.",
   "conditions": [
    "Private grounds only, with the owner's permission",
    "Every arrow (including misses and pass-throughs) must stay on that property",
@@ -91,9 +91,10 @@
    "https://library.municode.com/mi/beverly_hills/codes/code_of_ordinances?nodeId=PTIICOOR_CH26OFMIPR_ARTIVOFINPUSA_S26-81WE"
   ],
   "contact": "Beverly Hills Village Offices (use the number on the town’s official website)",
-  "open_question": "The village has discussed a deer cull; check for any new deer ordinance.",
-  "confidence": "high",
-  "checked": "2026-12-22"
+  "open_question": "Ask the village: is bowhunting deer allowed anywhere in Beverly Hills under Sec. 26-81, and may a hunter carry a cased bow to private land?",
+  "confidence": "medium",
+  "checked": "2026-12-22",
+  "sources_extra": "https://www.cbsnews.com/detroit/news/beverly-hills-considers-options-to-reduce-deer-population/"
  },
  "Bingham Farms|village": {
   "status": "not_allowed",
@@ -469,9 +470,9 @@
   "checked": "2026-12-22"
  },
  "Hazel Park|city": {
-  "status": "conditional",
+  "status": "unknown",
   "verdict": "changed",
-  "summary": "Only on private grounds where no arrow can leave the property or endanger anyone, the same wording as Beverly Hills. Hazel Park bans carrying or using any bow outside your home except under that condition. Hazel Park is dense small lots, so realistically there is almost nowhere this works.",
+  "summary": "Likely NO: treat as closed. Its weapons rule bans having or carrying any bow anywhere except inside your own home. The only exception is using it on private grounds where no arrow can leave the property, and unlike guns there is no exception for carrying a cased bow to or from a hunting area, so even getting your bow to a hunting spot may be illegal. Hazel Park is also dense small lots.",
   "conditions": [
    "Private grounds only, with the owner's permission",
    "Every arrow (including misses and pass-throughs) must stay on that property",
@@ -484,7 +485,7 @@
    "https://library.municode.com/mi/hazel_park/codes/code_of_ordinances?nodeId=TIT9PUPEMOWE_VIIIWE_CH9.92DAWE_9.92.010GUPOUNXC"
   ],
   "contact": "Hazel Park City Hall (use the number on the town’s official website)",
-  "open_question": "Ask the police whether they treat deer hunting under 9.92.020 as allowed.",
+  "open_question": "Ask the city: does Sec. 9.92.010-.020 allow bowhunting deer on private land, and carrying a cased bow there?",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -1663,10 +1664,10 @@
   "checked": "2026-12-22"
  },
  "Redford|charter township": {
-  "status": "conditional",
+  "status": "unknown",
   "previous_status": "conditional",
   "verdict": "confirmed",
-  "summary": "Redford does not ban deer hunting (its hunting ban covers game birds and wildfowl only) and its firearm discharge ban does not fit a bow. But Sec. 58-272 makes it illegal to possess or use any bow outside your home unless you are on private grounds where the arrow cannot leave the property or endanger anyone, so it is only legal where every shot, including a miss or pass-through, stays on that parcel.",
+  "summary": "Unclear: treat as no until the township confirms. Redford has two rules that conflict: Sec. 58-272 bans having any bow except inside your own home (with a private-grounds exception where no arrow can leave the property), while Sec. 58-257 says carrying a cased bow in public is lawful. Most of Redford is also inside the 2-mile no-deer-hunting ring around Rouge Park (state law MCL 317.121).",
   "conditions": [
    "Only on private grounds with owner permission",
    "Arrow must not be able to travel outside the property and must not endanger persons or property (Sec. 58-253, 58-257(4), 58-272(c))",
@@ -1686,7 +1687,7 @@
    "https://www.redfordtwp.gov/"
   ],
   "contact": "Redford Township Hall 313-387-2700 (redfordtwp.gov); ask for the police department",
-  "open_question": "The private-grounds exception reads like it was written for backyard target shooting but its words cover any 'use'. Ask Redford police: 'Is bowhunting deer allowed on private property in the township under Sec. 58-272(c) and 58-257(4), and how do you apply the rule that the arrow cannot leave the property?'",
+  "open_question": "Ask Redford police how Secs. 58-257 and 58-272 apply to bowhunting deer on private land.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -1771,10 +1772,10 @@
   "checked": "2026-12-22"
  },
  "Van Buren|charter township": {
-  "status": "conditional",
+  "status": "unknown",
   "previous_status": "conditional",
   "verdict": "confirmed",
-  "summary": "Bowhunting is allowed on private land in Van Buren Township, but a bow may only be used on private grounds where the arrow cannot leave the property or endanger anyone. You also may not hunt within 450 feet of an occupied building without the owner's or occupant's permission, and bows are banned in township parks.",
+  "summary": "Unclear: treat as no until the township confirms. Its weapons rule bans having or carrying any bow anywhere except inside your own home. The only exception is using it on private grounds where no arrow can leave the property, and unlike guns there is no exception for carrying a cased bow to or from a hunting area, so even getting your bow to a hunting spot may be illegal. (Sec. 58-338.) Its own hunting rules only restrict game birds and wild fowl, so the township may not intend to ban deer bowhunting, but the wording is strict.",
   "conditions": [
    "Bow only on private grounds; arrow must not leave the property or endanger persons/property (Sec. 58-338(b)-(c))",
    "No hunting or shooting any wild animal within 450 ft of an occupied dwelling/building or barn without the owner/tenant/occupant's specific permission, unless it is your own land (Sec. 58-337) - this local rule covers bows",
@@ -1793,7 +1794,7 @@
    "https://vbtmi.gov/"
   ],
   "contact": "Van Buren Township main line 734-699-8900 (vbtmi.gov)",
-  "open_question": "Same private-grounds wording as Redford; police interpretation for hunting not confirmed.",
+  "open_question": "Ask the township: may a licensed hunter carry a cased bow to private land and bowhunt deer there under Sec. 58-338?",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -1960,7 +1961,7 @@
    "https://www.brownstown-mi.org/"
   ],
   "contact": "Brownstown Township 734-365-0065 (brownstown-mi.org)",
-  "open_question": "None significant.",
+  "open_question": "None significant. Sec. 102.001 bans possessing any bow except in your own home (same wording as Beverly Hills), but the 2011 hunting ordinance 103.001 expressly says its ban does not apply to hunting with a bow and arrow, so the township appears to allow bowhunting. Confirm with the township clerk that carrying a cased bow to private land is OK.",
   "confidence": "high",
   "checked": "2026-12-22"
  },
