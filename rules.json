@@ -322,7 +322,14 @@
   "contact": "Oakland Township offices, 248-651-4440 (4393 Collins Rd)",
   "open_question": "Whether the 2024 hunting-ordinance amendment discussion ever produced a change (none in the code or pending New Laws as of today).",
   "confidence": "high",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "maps": [
+   {
+    "title": "Oakland Township Stony Creek Ravine Nature Park hunt map (township, 2024-25 season sheet): the only township land open; antlerless archery by township permit on set dates",
+    "url": "maps/oakland-twp-stony-creek-ravine-hunt-map-2025.pdf",
+    "source": "https://oaklandtwpmi.gov/wp-content/uploads/2025/04/SCRNP_HuntingInfoPresentation_2024update2.pdf"
+   }
+  ]
  },
  "Orion|charter township": {
   "status": "conditional",
