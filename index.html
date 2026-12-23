@@ -74,7 +74,7 @@ const store = { get(k,d){ try{ const v = localStorage.getItem('bh_'+k); return v
 
 const map = L.map('map', {zoomControl:false, preferCanvas:false}).setView(store.get('view',[42.58,-83.28]), store.get('zoom',11));
 L.control.zoom({position:'bottomright'}).addTo(map);
-[['legal',405],['parks',410],['zones',415],['pub',420]].forEach(([n,z]) => { map.createPane(n).style.zIndex = z });
+[['legal',405],['parks',410],['pub',415],['zones',420]].forEach(([n,z]) => { map.createPane(n).style.zIndex = z });
 L.control.scale({imperial:true, metric:false, position:'bottomright'}).addTo(map);
 
 const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
@@ -140,7 +140,7 @@ function legend(){
   const counts = {};
   layers.forEach(l => { const s = statusOf(l.feature); counts[s] = (counts[s]||0)+1 });
   $('legend').innerHTML = '<span class="lh" id="lh">Key (tap to hide)</span>' + Object.keys(LABELS).filter(k=>counts[k]).map(k=>`<button data-k="${k}" class="${hidden.has(k)?'off':''}"><span class="sw" style="background:${COLORS[k]}"></span>${LABELS[k]} (${counts[k]})</button>`).join('');
-  $('legend').insertAdjacentHTML('beforeend', [['#b91c1c','Closed zone or 2-mile park rule'],['#7f1d1d','Park: no hunting'],['#7e22ce','Park: permit hunt only']].map(([c,t])=>`<div style="display:flex;align-items:center;gap:8px;padding:4px 2px"><span class="sw" style="background:${c}"></span>${t}</div>`).join(''));
+  $('legend').insertAdjacentHTML('beforeend', [['#b91c1c','Closed zone or 2-mile park rule'],['#7f1d1d','Park: no hunting'],['#7e22ce','Park: archery area only']].map(([c,t])=>`<div style="display:flex;align-items:center;gap:8px;padding:4px 2px"><span class="sw" style="background:${c}"></span>${t}</div>`).join(''));
   $('legend').classList.toggle('min', !!store.get('legmin', false)); $('lh').textContent = store.get('legmin', false) ? 'Key (tap to show)' : 'Key (tap to hide)';
   $('lh').onclick = () => { store.set('legmin', !store.get('legmin', false)); legend() };
   $('legend').querySelectorAll('button').forEach(b => b.onclick = () => { const k=b.dataset.k; hidden.has(k)?hidden.delete(k):hidden.add(k); store.set('hidden',[...hidden]); restyle() });
@@ -211,7 +211,7 @@ Promise.all(['boundaries.json','rules.json','state.json'].map(u => fetch(u, {cac
 });
 function showPark(p){
   const T = {park:['Park: no hunting', '#7f1d1d', 'Almost every town bans hunting in its parks, and county parks and Metroparks are closed to public hunting. Treat this as off limits.'],
-    program:['Park: permit archery program only', '#7e22ce', 'This park runs a controlled archery deer hunt in set sections, by application or lottery through the park system. Without that permit, no hunting.'],
+    program:['Park: archery hunting in marked areas only', '#7e22ce', 'Oakland County Parks allows public archery deer hunting here Oct. 1 to Jan. 1, only in the park’s designated archery area and following the park’s archery map and rules (no lottery for archery). Not during the September early antlerless firearm season. The rest of the park is closed. Check oakgov.com/community/oakland-county-parks/recreation/hunting for the map.'],
     private:['Private common area', '#334155', 'Looks like a subdivision or homeowners association common area. It is private land: you would need the association’s permission, and the town’s own rules still apply.']}[p.kind] || [];
   $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.name || 'Unnamed park')}</h2><div class="sub">${esc(p.operator || '')}</div><span class="pill" style="background:${T[1]};color:#fff">${T[0]}</span><div>${T[2]}</div><p class="small">Park outlines come from OpenStreetMap and can be a little off or out of date. If you are near a park edge, check the town park map.</p>`;
   $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open');
