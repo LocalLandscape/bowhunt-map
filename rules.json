@@ -680,7 +680,7 @@
    "https://codelibrary.amlegal.com/codes/wolverinelake/latest/overview"
   ],
   "contact": "Village of Wolverine Lake offices, 425 Glengary Rd (phone  per third-party directory; not confirmed on an official site) (use the number on the official website)",
-  "open_question": "Could not confirm the village office phone on an official site. No code question remaining.",
+  "open_question": "Could not confirm the village office phone on an official site. No code question remaining. Cruelty rule (606.06) has no hunting exception but only bans needless harm, which lawful hunting is not.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -1076,10 +1076,10 @@
   "checked": "2026-12-22"
  },
  "Leonard|village": {
-  "status": "conditional",
+  "status": "unknown",
   "previous_status": "unknown",
   "verdict": "changed",
-  "summary": "Found Leonard's full Code of Ordinances (adopted 2017, posted Sept 2022). It has no ban on discharging firearms or bows and no hunting ban anywhere except on the Polly Ann Trailway/safety paths. So bow hunting on private land appears legal, but the code online is from 2022 and the village is small and built-up.",
+  "summary": "Unclear: treat as no until the village confirms. Sec. 10.4 says no one may abuse, mistreat or torment any animal (torment = any willful act causing pain), with no exception for hunting.",
   "conditions": [
    "No hunting and no bow/firearm discharge on Polly Ann Trailway land or safety paths",
    "Village parks (Leonard Nature Park, Hoffman Mill Park): no hunting rule written, but posted park rules may apply; avoid",
@@ -1095,7 +1095,7 @@
    "https://www.villageofleonard.org/copy-of-permits-codes"
   ],
   "contact": "Village of Leonard office 248-628-7380 (villageofleonard@gmail.com)",
-  "open_question": "Ask the village: any weapons/hunting ordinance adopted after Sept 2022? Any rule against hunting in village parks?",
+  "open_question": "Ask the Village of Leonard: does Sec. 10.4 stop lawful deer bowhunting on private land?",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -1328,10 +1328,10 @@
   "checked": "2026-12-22"
  },
  "Clinton|charter township": {
-  "status": "allowed",
+  "status": "unknown",
   "previous_status": "allowed",
   "verdict": "confirmed",
-  "summary": "Clinton Township bans hunting with firearms only; nothing in the current (2026) code bans bow hunting on private land, and in 2008 the DNR refused the township's request to ban bowhunting. Bows are restricted in township parks and you can't shoot a bow from a road right-of-way next to posted, fenced, platted or farm land without the neighbor's consent.",
+  "summary": "Unclear: treat as no until the township confirms. Bows are allowed on private land, but Sec. 610.30(b) makes it unlawful to willfully, maliciously, or without just cause or excuse kill an animal (any vertebrate), and its exceptions do not mention hunting. The state law it copies does exempt lawful hunting, so the township likely allows it, but it is not confirmed.",
   "conditions": [
    "Private land with owner permission (recreational trespass ordinance mirrors state law)",
    "Archery in township parks only in designated areas with a written DPS permit (Sec. 1062.18)",
@@ -1350,8 +1350,8 @@
    "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
   ],
   "contact": "Clinton Township Civic Center, 40700 Romeo Plank Rd, 586-286-8000 (clintontownship.com)",
-  "open_question": "",
-  "confidence": "high",
+  "open_question": "Ask Clinton Township: does Sec. 610.30 apply to a licensed hunter bowhunting deer on private land?",
+  "confidence": "medium",
   "checked": "2026-12-22"
  },
  "Chesterfield|township": {
@@ -1376,7 +1376,7 @@
    "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
   ],
   "contact": "Chesterfield Township offices, 47275 Sugarbush Rd, 586-949-0400 (chesterfieldtwp.org)",
-  "open_question": "Pending Ord. 216 (Noise, Dec 2026) text not read; noise rules rarely touch archery but could be checked.",
+  "open_question": "Pending Ord. 216 (Noise, Dec 2026) text not read; noise rules rarely touch archery but could be checked. Cruelty rule (Sec. 10-12) has no hunting exception but only bans unnecessary harm, which lawful hunting is not.",
   "confidence": "high",
   "checked": "2026-12-22"
  },
@@ -1864,7 +1864,7 @@
    "https://ecode360.com/HU3584/search?query=bow%20OR%20arrow%20OR%20archery%20OR%20crossbow%20OR%20hunt%20OR%20hunting%20OR%20deer%20OR%20missile%20OR%20projectile"
   ],
   "contact": "Huron Township Hall (734) 753-4466 (from township building dept form); confirm on hurontownship-mi.gov",
-  "open_question": "Phone not confirmed on the township homepage itself.",
+  "open_question": "Phone not confirmed on the township homepage itself. Cruelty rule (129-27) has no hunting exception but only bans needless harm, which lawful hunting is not.",
   "confidence": "high",
   "checked": "2026-12-22"
  },
@@ -2092,7 +2092,7 @@
    "https://codelibrary.amlegal.com/api/search (Southgate full-code search)"
   ],
   "contact": "Southgate City Hall (734) 258-3010 - southgatemi.gov",
-  "open_question": "Ask Southgate police: do they treat a bow as an 'instrument producing a like effect' under 692.01, and is archery deer hunting on private land allowed?",
+  "open_question": "Ask Southgate police: do they treat a bow as an 'instrument producing a like effect' under 692.01, and is archery deer hunting on private land allowed? Southgate cruelty rules (Secs. 610.12, 615.06(i)) have no hunting exception but only ban needless or unjustifiable harm; also feeding wild animals that creates a nuisance is banned, which may cover baiting.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -2116,7 +2116,7 @@
    "https://codelibrary.amlegal.com/api/search (Wyandotte full-code search)"
   ],
   "contact": "Wyandotte Police Department (wyandottemi.gov) - phone not verified, the official site blocked automated access",
-  "open_question": "Ask Wyandotte police to confirm archery deer hunting on private land is allowed (code is silent).",
+  "open_question": "Ask Wyandotte police to confirm archery deer hunting on private land is allowed (code is silent). Cruelty rule (90.004) has no hunting exception but only bans needless harm, which lawful hunting is not.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
