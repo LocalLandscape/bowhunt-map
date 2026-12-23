@@ -141,7 +141,7 @@ function legend(){
   const counts = {};
   layers.forEach(l => { const s = statusOf(l.feature); counts[s] = (counts[s]||0)+1 });
   $('legend').innerHTML = '<span class="lh" id="lh">Key (tap to hide)</span>' + Object.keys(LABELS).filter(k=>counts[k]).map(k=>`<button data-k="${k}" class="${hidden.has(k)?'off':''}"><span class="sw" style="background:${COLORS[k]}"></span>${LABELS[k]} (${counts[k]})</button>`).join('');
-  $('legend').insertAdjacentHTML('beforeend', [['#b91c1c','Closed zone or 2-mile park rule'],['#7f1d1d','Park: no hunting'],['#7e22ce','Park: archery area only']].map(([c,t])=>`<div style="display:flex;align-items:center;gap:8px;padding:4px 2px"><span class="sw" style="background:${c}"></span>${t}</div>`).join(''));
+  $('legend').insertAdjacentHTML('beforeend', [['#b91c1c','Closed zone or 2-mile park rule'],['#7f1d1d','Park: no hunting'],['#7e22ce','Park: archery area only'],['#991b1b','Detroit city / Land Bank lot (zoom in)']].map(([c,t])=>`<div style="display:flex;align-items:center;gap:8px;padding:4px 2px"><span class="sw" style="background:${c}"></span>${t}</div>`).join(''));
   $('legend').classList.toggle('min', !!store.get('legmin', false)); $('lh').textContent = store.get('legmin', false) ? 'Key (tap to show)' : 'Key (tap to hide)';
   $('lh').onclick = () => { store.set('legmin', !store.get('legmin', false)); legend() };
   $('legend').querySelectorAll('button').forEach(b => b.onclick = () => { const k=b.dataset.k; hidden.has(k)?hidden.delete(k):hidden.add(k); store.set('hidden',[...hidden]); restyle() });
@@ -186,20 +186,20 @@ Promise.all(['boundaries.json','rules.json','state.json'].map(u => fetch(u, {cac
   $('towns').innerHTML = feats.map(f => '<option value="'+esc(f.properties.label)+'">').join('');
   legend(); drawLabels();
   layers.forEach(l => byKey[l.feature.properties.key] = l.feature);
-  fetch('legal.json').then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
+  fetch('legal.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
     legalLayer = L.geoJSON(g, {pane:'legal', style:legalStyle, onEachFeature:(ft,l)=>l.on('click', e => { if (!byKey[ft.properties.key]) return; L.DomEvent.stop(e); showTown(byKey[ft.properties.key]) })}).addTo(map) });
-  fetch('parks.json').then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
+  fetch('parks.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
     const PS = {park:{color:'#fecaca', weight:1, fillColor:'#7f1d1d', fillOpacity:.5}, program:{color:'#e9d5ff', weight:2, fillColor:'#7e22ce', fillOpacity:.45}, private:{color:'#ffffff', weight:1.5, dashArray:'3 4', fillOpacity:0}};
     const pk = L.geoJSON(g, {pane:'parks', style:f => PS[f.properties.kind] || PS.park, onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); showPark(ft.properties) })});
     const sync = () => map.getZoom() >= 12 ? pk.addTo(map) : pk.remove(); map.on('zoomend', sync); sync() });
-  fetch('zones.json').then(r => r.ok ? r.json() : null).then(z => {
+  fetch('zones.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(z => {
     if (!z) return;
     L.geoJSON(z, {pane:'zones', style: f => ({color:'#b91c1c', weight:3, fillColor:'#ef4444', fillOpacity: f.properties.exact ? .5 : .12, dashArray: f.properties.exact ? null : '4 6'}),
       onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); const p = ft.properties;
         $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.nm)}</h2><div class="sub">${p.exact?'Closed zone inside the township (drawn from survey sections)':'Closed zone inside the township. Outline is APPROXIMATE (bigger than the real zone)'}</div><span class="pill" style="background:#ef4444;color:#fff">No bowhunting here</span><div>${esc(p.note)}</div><p class="small">The rest of the township follows the township's rules. Tap outside this box to see them.</p>`;
         $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open') })}).addTo(map);
   });
-  return fetch('publicland.json').then(r => r.ok ? r.json() : null).then(pl => {
+  return fetch('publicland.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(pl => {
     if (!pl) return;
     const pub = L.geoJSON(pl, {pane:'pub', style:{color:'#38bdf8', weight:3, fillColor:'#38bdf8', fillOpacity:.25}, onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); showPublic(ft.properties) })});
     let on = store.get('pub', true); if (on) pub.addTo(map);
@@ -212,6 +212,21 @@ Promise.all(['boundaries.json','rules.json','state.json'].map(u => fetch(u, {cac
 });
 const MAPS = {"Addison Oaks":"addison-oaks-east-archery-map-2026.pdf","Highland Oaks":"highland-oaks-archery-map-2026.pdf","Lyon Oaks":"lyon-oaks-archery-map-2026.pdf","Orion Oaks":"orion-oaks-archery-map-2026.pdf","Rose Oaks":"rose-oaks-archery-map-2026.pdf","Davisburg":"davisburg-state-wildlife-area-map-2019.pdf","Holly":"holly-wildlife-unit-map-2016.pdf","Chesterfield":"chesterfield-twp-state-game-area-map-2020.pdf","Brownstown Prairie":"brownstown-prairie-state-wildlife-area-map-2019.pdf"};
 const mapFor = n => { const k = Object.keys(MAPS).find(k => (n||'').startsWith(k)); return k ? '<h3>Official hunting map</h3><div><a href="maps/'+MAPS[k]+'" target="_blank" rel="noopener">Open the official map (PDF)</a></div>' : '' };
+// Detroit City-owned and Land Bank lots: loaded only when zoomed in on Detroit
+let dLots = null, dLoading = false;
+const inDetroit = () => { const c = map.getCenter(); return c.lat > 42.25 && c.lat < 42.46 && c.lng > -83.29 && c.lng < -82.9 };
+function syncDetroit(){
+  const want = map.getZoom() >= 14 && inDetroit();
+  if (want && !dLots && !dLoading) { dLoading = true; msg('Loading Detroit city and Land Bank lots...', 2500);
+    fetch('detroit-lots.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(g => { dLoading = false; if (!g) return;
+      const geo = g.type === 'GeometryCollection' ? {type:'FeatureCollection', features:g.geometries.map(x => ({type:'Feature', properties:{}, geometry:x}))} : g;
+      dLots = L.geoJSON(geo, {pane:'parks', style:{color:'#fecaca', weight:1, fillColor:'#991b1b', fillOpacity:.55}, onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e);
+        $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>City of Detroit or Land Bank lot</h2><div class="sub">Detroit</div><span class="pill" style="background:#991b1b;color:#fff">No hunting here</span><div>This lot is owned by the City of Detroit or the Detroit Land Bank Authority. Hunting is banned on City-owned land (Detroit Code Sec. 33-1-22), and entering Land Bank property without its written consent is trespass. Source: City of Detroit parcel data (updated Dec. 22, 2026).</div><p class="small">Lot outlines are simplified and a few tiny lots may be missing. Always check the owner in the City of Detroit Parcel Viewer (detroitmi.gov) before hunting any Detroit lot.</p>`;
+        $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open') })});
+      syncDetroit() }) }
+  if (dLots) want ? dLots.addTo(map) : dLots.remove();
+}
+map.on('moveend zoomend', syncDetroit); setTimeout(syncDetroit, 1500);
 function showPark(p){
   const T = {park:['Park: no hunting', '#7f1d1d', 'Almost every town bans hunting in its parks, and county parks and Metroparks are closed to public hunting. Treat this as off limits.'],
     program:['Park: archery hunting in marked areas only', '#7e22ce', 'Oakland County Parks allows public archery deer hunting here Oct. 1 to Jan. 1, only in the park’s designated archery area and following the park’s archery map and rules (no lottery for archery). Not during the September early antlerless firearm season. The rest of the park is closed. Check oakgov.com/community/oakland-county-parks/recreation/hunting for the map.'],
