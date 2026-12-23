@@ -1924,28 +1924,31 @@
   "checked": "2026-12-22"
  },
  "Detroit|city": {
-  "status": "unknown",
+  "status": "conditional",
   "previous_status": "unknown",
-  "verdict": "changed",
-  "summary": "Unclear: treat as no. No citywide bow ban was found, but hunting is banned on all city-owned land and parks (Sec. 33-1-22), entering Detroit Land Bank lots without written consent is trespass, and large parts of the city are inside 2-mile no-deer-hunting rings around city parks (state law MCL 317.121: Rouge Park, Belle Isle). Only privately owned land outside those rings, with the owner’s permission, could be legal, and Detroit police have not confirmed it.",
+  "verdict": "confirmed",
+  "summary": "Only on PRIVATELY owned land, with the owner’s permission, outside the 2-mile park rings. I read Detroit’s current city code directly: it never restricts bows (its only discharge ban, Sec. 31-13-25, covers firearms, defined as explosive-powered), and its only hunting ban (Sec. 33-1-22) covers parks and “public places”, which Sec. 33-1-1 defines as land owned or controlled by the City. Its animal-cruelty rules follow state law, which exempts lawful hunting. No police or city statement either way was found.",
   "conditions": [
-   "Private land only, with the landowner's permission",
-   "No hunting on any park or 'public place' - which the code defines to include open places, park lots, grass plots and other open space owned or controlled by the City - or on any boulevard (Sec. 33-1-22, 33-1-1)",
-   "Firearm discharge ban (Sec. 31-13-25) does not cover bows: Detroit defines 'firearm' as expelling a projectile by an explosive (Sec. 31-13-1)",
-   "State license, season and trespass rules apply"
+   "Private land only, with the owner’s permission (written is safest)",
+   "NOT on any City-owned land or park (Sec. 33-1-22): these lots are cut out of the green on the map",
+   "NOT on Detroit Land Bank lots: entering without the Land Bank’s written consent is trespass; also cut out",
+   "NOT inside the 2-mile rings around Rouge Park and Belle Isle (state law MCL 317.121, no deer hunting by any means)",
+   "Check who owns a lot in the City’s Parcel Viewer before going (owner = taxpayer)",
+   "Detroit is dense: be sure of what is behind the deer. Reckless use of a weapon is still a crime under state law"
   ],
-  "areas_note": "City-owned vacant lots count as 'public places' under Sec. 33-1-1, so they are closed too. Detroit Land Bank lots are a separate owner - permission still required and not confirmed.",
-  "ordinance": "Detroit City Code Sec. 33-1-22 (Hunting prohibited); Sec. 33-1-1 (definitions); Sec. 31-13-1, 31-13-25 (firearms); Sec. 31-13-44 (pneumatic guns); Sec. 47-4-6 (missiles - People Mover only)",
-  "quote": "No hunting is permitted upon any park or public place, as defined in Section 33-1-1 of this Code, or upon any boulevard",
+  "areas_note": "Cut out of the green: 56,308 Detroit Land Bank lots and 8,390 City of Detroit lots (city parcel data, updated 2026-12-22), plus parks and the Rouge Park, Belle Isle and Eliza Howell rings.",
+  "ordinance": "Sec. 31-13-1 (firearm = explosive), 31-13-25 (firearm discharge), 33-1-1 (“Parks or public places” = City-owned/controlled), 33-1-22 (no hunting in parks or public places), Ch. 6 Art. II (cruelty, state law MCL 750.50)",
+  "quote": "No hunting is permitted upon any park or public place ... (33-1-22). Parks or public places means ... open places ... which are now owned by the City or are under City control (33-1-1)",
   "definition_quote": "Firearm means ... any weapon which will, is designed to, or may readily be converted to expel a projectile by action of an explosive.",
   "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, deer, wildlife, \"dangerous weapon\", \"kill any\", spring, firearm means, discharge, kill, shoot, plus shoot, kill, wild animal, trap, weapon, dangerous, sling, injure, torment, molest, cruelty, game, bird. Municode full-code search, Supplement 4 (codified through Ord. 2024-32, eff. 6-25-2024; online 2026-01-26).",
   "sources": [
-   "https://library.municode.com/mi/detroit/codes/code_of_ordinances",
-   "https://api.municode.com/search?clientId=1930 (full-text search)",
-   "https://detroitmi.gov/departments/police-department/report-crime"
+   "https://library.municode.com/mi/detroit/codes/code_of_ordinances?nodeId=CICOCH21--43_CH33PARE_ARTIREPA_DIV1GE_S33-1-1DE",
+   "https://library.municode.com/mi/detroit/codes/code_of_ordinances?nodeId=CICOCH21--43_CH31OF_ARTXIIIWE_DIV1GE_S31-13-1DE",
+   "https://detroitmi.gov/document/parcel-viewer",
+   "https://services2.arcgis.com/qvkbeam7Wirps6zC/ArcGIS/rest/services/parcel_file_current/FeatureServer/0"
   ],
   "contact": "Detroit Police non-emergency (Telephone Crime Reporting) (313) 267-4600 - detroitmi.gov",
-  "open_question": "Ask Detroit police whether licensed archery deer hunting is allowed on private land in the city.",
+  "open_question": "No Detroit police statement found. To be certain, ask Detroit police (non-emergency) whether licensed archery deer hunting on private land with permission is allowed.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
