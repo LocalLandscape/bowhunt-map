@@ -210,11 +210,13 @@ Promise.all(['boundaries.json','rules.json','state.json'].map(u => fetch(u, {cac
     keep(); new MutationObserver(keep).observe(lg, {childList:true});
   });
 });
+const MAPS = {"Addison Oaks":"addison-oaks-east-archery-map-2026.pdf","Highland Oaks":"highland-oaks-archery-map-2026.pdf","Lyon Oaks":"lyon-oaks-archery-map-2026.pdf","Orion Oaks":"orion-oaks-archery-map-2026.pdf","Rose Oaks":"rose-oaks-archery-map-2026.pdf","Davisburg":"davisburg-state-wildlife-area-map-2019.pdf","Holly":"holly-wildlife-unit-map-2016.pdf","Chesterfield":"chesterfield-twp-state-game-area-map-2020.pdf","Brownstown Prairie":"brownstown-prairie-state-wildlife-area-map-2019.pdf"};
+const mapFor = n => { const k = Object.keys(MAPS).find(k => (n||'').startsWith(k)); return k ? '<h3>Official hunting map</h3><div><a href="maps/'+MAPS[k]+'" target="_blank" rel="noopener">Open the official map (PDF)</a></div>' : '' };
 function showPark(p){
   const T = {park:['Park: no hunting', '#7f1d1d', 'Almost every town bans hunting in its parks, and county parks and Metroparks are closed to public hunting. Treat this as off limits.'],
     program:['Park: archery hunting in marked areas only', '#7e22ce', 'Oakland County Parks allows public archery deer hunting here Oct. 1 to Jan. 1, only in the park’s designated archery area and following the park’s archery map and rules (no lottery for archery). Not during the September early antlerless firearm season. The rest of the park is closed. Check oakgov.com/community/oakland-county-parks/recreation/hunting for the map.'],
     private:['Private common area', '#334155', 'Looks like a subdivision or homeowners association common area. It is private land: you would need the association’s permission, and the town’s own rules still apply.']}[p.kind] || [];
-  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.name || 'Unnamed park')}</h2><div class="sub">${esc(p.operator || '')}</div><span class="pill" style="background:${T[1]};color:#fff">${T[0]}</span><div>${T[2]}</div><p class="small">Park outlines come from OpenStreetMap and can be a little off or out of date. If you are near a park edge, check the town park map.</p>`;
+  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.name || 'Unnamed park')}</h2><div class="sub">${esc(p.operator || '')}</div><span class="pill" style="background:${T[1]};color:#fff">${T[0]}</span><div>${T[2]}</div>${mapFor(p.name)}<p class="small">Park outlines come from OpenStreetMap and can be a little off or out of date. If you are near a park edge, check the town park map.</p>`;
   $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open');
 }
 function showPublic(p){
@@ -223,7 +225,7 @@ function showPublic(p){
   $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.nm)}</h2>
     <div class="sub">State public land, ${esc(p.County)} County (${esc(p.ProjectUseType)})</div>
     ${info ? `<span class="pill" style="background:#38bdf8">Archery deer: ${esc(info.archery_deer)}</span><div>${esc(info.notes)}</div>${info.source?'<div class="small" style="margin-top:6px"><a href="'+esc(info.source)+'" target="_blank" rel="noopener">Source</a></div>':''}` : '<div>Public land owned by the Michigan DNR. Check the DNR rules for this area before hunting.</div>'}
-    <p class="small">The shaded area is what the state owns. Some parks have closed sections inside them (listed above when known). Those aren't drawn, so check before you set up.</p>`;
+    ${mapFor(p.nm)}<p class="small">The shaded area is what the state owns. Some parks have closed sections inside them (listed above when known). Those aren't drawn, so check before you set up.</p>`;
   $('sheet').classList.add('open');
   $('sx').onclick = () => $('sheet').classList.remove('open');
 }

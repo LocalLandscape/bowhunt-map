@@ -812,13 +812,12 @@
   "status": "conditional",
   "previous_status": "conditional",
   "verdict": "confirmed",
-  "summary": "Bowhunting is allowed in most of White Lake Township but banned in three mapped zones (township center along M-59, Oxbow/Elizabeth/Union Lake area, and Hilltop Dr/Huron River area) and in Indian Springs Metropark. The township's own map says only green-shaded parcels are open, so confirm with the township before hunting.",
+  "summary": "Only in the green parcels on the township’s Hunting Area Control Map (plus the Highland and Pontiac Lake state recreation areas, shown in blue). The township map says: “Areas marked in Green are the only areas where hunting is permitted.” Everywhere else in White Lake is treated as closed. The map file is marked draft (Nov. 2022 board packet), but it is the township’s own map, so the stricter reading is used.",
   "conditions": [
-   "No bow hunting inside the three bow-closed zones in areas_note (26-203(a)-(c))",
-   "No bows/arrows/crossbows (even possession) in Indian Springs Metropark (28-21(c))",
-   "Township Hunting Area Control Map says 'Areas marked in Green are the only areas where hunting is permitted' - this is a map note, not ordinance text, but treat it as the township's position",
-   "2023 township request to the DNR to close township properties (offices/Hawley Park, Civic Center, library, Stanley, Bloomer, Hidden Pines, Vetter parks, Fisk Farm, fire stations, water towers) was approved by the board 1/17/2023; no DNR rule adopting it appears on the DNR Oakland list, so not in effect as far as found - but stay off township property anyway",
-   "Landowner permission needed (state law)"
+   "Only in the green parcels shown on the map (and state recreation areas under DNR rules)",
+   "Ordinance 63 also bans bows and guns in the Brendel Lake, Cedar Island Lake and Tull Lake areas",
+   "In 2023 the township asked the DNR to close all township property (parks, fire stations, library, water towers, Fisk Farm) to bows and guns",
+   "Landowner permission on private parcels"
   ],
   "areas_note": "Bow hunting BANNED in: (a) Sec. 26-203(a) / R317.163.13, parts of sections 21, 28, 29: from the east line of Sec. 21 at M-59 (Highland Rd) west on M-59 to Sunset St, south to Biscayne Ave, west to Bogie Lake Rd, south on Bogie Lake Rd to the centerline of Sec. 29, east along the centerlines of Secs. 29 and 28 to the east line of Sec. 28, north to start. (b) Sec. 26-203(b) / R317.163.15, parts of sections 26, 27, 34, 35: from Union Lake Rd and Elizabeth Lake Rd, west on Elizabeth Lake Rd to Oxbow Lake Rd, south to Cedar Island Rd, southeast to Round Lake Rd, north on Round Lake/Farnsworth Rd to Union Lake Rd, northwest on Union Lake Rd to start. (c) Sec. 26-203(c) / R317.163.14, parts of sections 23 and 24: M-59 at the Huron River, west on M-59 to Hilltop Dr, southeast on Hilltop to its end, south to Oxbow Lake shore, along the shore to the Huron River, then along the river back to M-59. Also Indian Springs Metropark. Firearm-only closures (26-203(d)-(j): Ormond/England Beach/Ridge Rd area, Oxbow, Bogie, Cooley, Pontiac and Round Lakes) do not restrict bows.",
   "ordinance": "Code Ch. 26 Art. VII Div. 2, Secs. 26-202, 26-203 (Ord. No. 63, 1970, as amended 1974, 1978, 1988); Ch. 28 Art. II Secs. 28-21, 28-29 (Metropark)",
@@ -833,9 +832,21 @@
    "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
   ],
   "contact": "White Lake Township Police, 248-698-4400; Township Hall 248-698-3300 (7525 Highland Rd)",
-  "open_question": "Ask the township: (1) is hunting really limited to the green parcels on its Hunting Area Control Map, or is the map just a guide? (2) Did the DNR ever act on Resolution 23-002 to close township properties? (3) Any 2024-2026 code changes not yet online (online code is dated May 1, 2024).",
+  "open_question": "Ask White Lake Township whether the green-parcel Hunting Area Control Map is final and enforced. Green parcels were traced from the map image and can be off by about 20-50 m.",
   "confidence": "medium",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "maps": [
+   {
+    "title": "White Lake Township Hunting Area Control Map (board packet, Nov. 2022, marked draft)",
+    "url": "maps/white-lake-twp-hunting-area-control-map-2022.pdf",
+    "source": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/whitelakmi-meet-37bca6390b664884acf5f4c781da300d/ITEM-Attachment-001-2eed93802615450bb0be37d7013c7d5a.pdf"
+   },
+   {
+    "title": "White Lake Township request to close township property (Resolution 23-002, Jan. 2023)",
+    "url": "maps/white-lake-twp-proposed-closures-2023.pdf",
+    "source": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/whitelakmi-meet-2939df85601d42a3af342108136dfcf0/ITEM-Attachment-001-09a7aedf35a14e4fa8b3a8dc87c9a471.pdf"
+   }
+  ]
  },
  "Northville|city": {
   "status": "not_allowed",
@@ -955,7 +966,19 @@
   "contact": "Springfield Township main 248-846-6500",
   "open_question": "None on legality.",
   "confidence": "high",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "maps": [
+   {
+    "title": "Shiawassee Basin Preserve walking and hunting map (Springfield Township, revised July 2023): township land open to hunting except hatched No Hunting areas",
+    "url": "maps/springfield-shiawassee-basin-preserve-hunting-map-2023.pdf",
+    "source": "https://cms1files.revize.com/springfieldtwp/Departments/Parks%20&%20Recreation/Parks%20&%20Facilities/SPB_Walking_Hunting_Map_2023.pdf"
+   },
+   {
+    "title": "Davisburg State Wildlife Area map (Michigan DNR, 2019)",
+    "url": "maps/davisburg-state-wildlife-area-map-2019.pdf",
+    "source": "https://www.dnr.state.mi.us/PUBLICATIONS/PDFS/HuntingWildlifeHabitat/SGA/Davisburg_SGA_map.pdf"
+   }
+  ]
  },
  "Brandon|charter township": {
   "status": "allowed",
@@ -1901,10 +1924,10 @@
   "checked": "2026-12-22"
  },
  "Detroit|city": {
-  "status": "conditional",
+  "status": "unknown",
   "previous_status": "unknown",
   "verdict": "changed",
-  "summary": "Detroit's code has no citywide ban on bows or on hunting. Hunting is banned on all city-owned or city-controlled land (parks, open lots, grass plots, other open space) and boulevards, so only private land with the owner's permission is possible.",
+  "summary": "Unclear: treat as no. No citywide bow ban was found, but hunting is banned on all city-owned land and parks (Sec. 33-1-22), entering Detroit Land Bank lots without written consent is trespass, and large parts of the city are inside 2-mile no-deer-hunting rings around city parks (state law MCL 317.121: Rouge Park, Belle Isle). Only privately owned land outside those rings, with the owner’s permission, could be legal, and Detroit police have not confirmed it.",
   "conditions": [
    "Private land only, with the landowner's permission",
    "No hunting on any park or 'public place' - which the code defines to include open places, park lots, grass plots and other open space owned or controlled by the City - or on any boulevard (Sec. 33-1-22, 33-1-1)",
@@ -1922,7 +1945,7 @@
    "https://detroitmi.gov/departments/police-department/report-crime"
   ],
   "contact": "Detroit Police non-emergency (Telephone Crime Reporting) (313) 267-4600 - detroitmi.gov",
-  "open_question": "Ask DPD: does any Detroit rule bar archery deer hunting on private residential land within city limits, and do Detroit Land Bank lots count as 'public places'?",
+  "open_question": "Ask Detroit police whether licensed archery deer hunting is allowed on private land in the city.",
   "confidence": "medium",
   "checked": "2026-12-22"
  },
@@ -2024,7 +2047,13 @@
   "contact": "City of Gibraltar (734) 676-3900 (cityofgibraltarmi.gov)",
   "open_question": "Whether the refuge still runs the Humbug Marsh archery permit hunt this season (check with USFWS Detroit River refuge).",
   "confidence": "high",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "maps": [
+   {
+    "title": "Detroit River International Wildlife Refuge 2026 hunting brochure (U.S. Fish and Wildlife Service)",
+    "url": "https://www.fws.gov/sites/default/files/documents/2026-08/detroitriver_hunt-online-26.pdf"
+   }
+  ]
  },
  "Grosse Ile|township": {
   "status": "not_allowed",
@@ -2038,7 +2067,14 @@
    "https://ecode360.com/8158982"
   ],
   "confidence": "high",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "open_question": "The township bans hunting, but the federal refuge brochure lists Calf and Sugar Islands (boat access only, federal refuge land) as open at state season. Ask the refuge (734-365-0219, from the refuge brochure) whether archery deer hunting is allowed there.",
+  "maps": [
+   {
+    "title": "Detroit River International Wildlife Refuge 2026 hunting brochure (U.S. Fish and Wildlife Service)",
+    "url": "https://www.fws.gov/sites/default/files/documents/2026-08/detroitriver_hunt-online-26.pdf"
+   }
+  ]
  },
  "Trenton|city": {
   "status": "not_allowed",
