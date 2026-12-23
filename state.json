@@ -1,0 +1,87 @@
+{
+  "checked": "2026-12-22",
+  "safety_zone": {
+    "text": "Michigan's 450-foot (150-yard) safety zone around occupied houses, cabins and farm buildings is written for FIREARMS only. The law says you may not hunt with a firearm within 150 yards of an occupied building, dwelling, house, residence, cabin, or farm building without the WRITTEN permission of the owner, renter or occupant. The 2026 DNR Deer Digest also frames it as a firearm rule. No state law puts a 450-foot zone on bows or crossbows. BUT many cities and townships write their own bow-discharge distance rules or outright bans, so the local rule is what matters for archery near houses. You still always need the landowner's permission to be on private land.",
+    "applies_to_bows": "No at the state level (firearms only). Local ordinances may add distances for bows.",
+    "landowner_exception": "Written permission of the owner, renter, or occupant of the property with the building lets you hunt with a firearm inside the 150-yard zone.",
+    "mcl": "MCL 324.40111(7)",
+    "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-324-40111.pdf",
+    "source_2": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_deer_regs_summary.pdf (page 39, Safety zones)"
+  },
+  "local_authority": {
+    "text": "Yes, cities and townships CAN ban or limit shooting a bow. Michigan's gun preemption law (MCL 123.1102) stops local governments from regulating guns, pneumatic guns and ammo, but it does not mention bows, arrows or crossbows, so it does not protect archery. Cities and charter townships may also ban firearm discharge outright (MCL 123.1104). Local bow rules come two ways: (1) the city/township's own police-power ordinance (upheld by the Michigan Supreme Court in Czymbor's Timber v City of Saginaw, 2007, which let Saginaw ban bow discharge with no hunting exception), or (2) a DNR-approved hunting closure under Part 419 (MCL 324.41901-41902), where the DNR can close areas to hunting and to discharge of firearms AND bow and arrow at a township's request; these are listed on the DNR 'local controls' pages by county. So each town's own ordinance decides whether bowhunting is allowed.",
+    "recent_changes": "2015 PA 29 (effective Aug 10, 2015) amended the preemption law to add pneumatic guns (BB/pellet/paintball). It did not add bows. No 2015-2026 state law was found that preempts local archery rules.",
+    "mcl": "MCL 123.1101, 123.1102, 123.1104; MCL 324.41901, 324.41902",
+    "sources": [
+      "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-123-1102.pdf",
+      "https://legislature.mi.gov/documents/mcl/pdf/mcl-123-1101.pdf",
+      "https://legislature.mi.gov/documents/mcl/pdf/mcl-123-1104.pdf",
+      "https://legislature.mi.gov/documents/mcl/pdf/MCL-324-41901.pdf",
+      "https://legislature.mi.gov/documents/mcl/pdf/MCL-324-41902.pdf",
+      "https://law.justia.com/cases/michigan/supreme-court/2007/20070620-s130672-66-czymbor9dec06-op.html",
+      "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting",
+      "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting",
+      "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/wayne/hunting"
+    ]
+  },
+  "dmu499": {
+    "text": "There is no deer management unit numbered 499 in the 2026 Michigan Deer Digest. The '499' is the Wildlife Conservation Order section (Sec. 12.499) that defined the 'Urban / January archery deer management zone': all of Huron, Kent, Lapeer, Macomb, Oakland, Sanilac, St. Clair (except DMU 174), Tuscola, Washtenaw and Wayne counties. That zone used to get extra bowhunting Jan. 2-31. For 2026-27 the DNR ELIMINATED the January archery season (and the extended late antlerless firearm season). Oakland County Parks confirms archery now ends Jan. 1.",
+    "year": "2026-27 season (Michigan Deer Hunting Regulations Summary, rules apply Aug 1, 2026 - July 31, 2027)",
+    "counties": ["Oakland", "Macomb", "Wayne", "Washtenaw", "St. Clair (except DMU 174)", "Lapeer", "Huron", "Sanilac", "Tuscola", "Kent"],
+    "archery_early": "Oct. 1 - Nov. 14, 2026 (statewide)",
+    "archery_late": "Dec. 1, 2026 - Jan. 1, 2027 (statewide)",
+    "regular_firearm": "Nov. 15-30, 2026 (bows/crossbows also legal; must wear hunter orange if hunting with a bow during a firearm season)",
+    "december_firearm_lower_peninsula": "Dec. 4-6, 2026",
+    "early_antlerless_firearm": "Sept. 12-13, 2026 (Lower Peninsula, except DMUs 145 and 245)",
+    "late_antlerless_firearm": "Dec. 7, 2026 - Jan. 1, 2027 (Lower Peninsula, except DMUs 145 and 245)",
+    "january_archery": "Eliminated for 2026-27 (was Jan. 2-31 in the urban zone).",
+    "antlerless_license_limit": "Universal antlerless deer license use limit of 5 per county in Oakland, Macomb and Wayne.",
+    "sources": [
+      "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_deer_regs_summary.pdf",
+      "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Boards/NRC/NRC-Archive/2025/May-2025/Signed_08WCO2025_Action_edited.pdf",
+      "https://www.oakgov.com/community/oakland-county-parks/recreation/hunting"
+    ]
+  },
+  "crossbow": {
+    "text": "Yes. In the Lower Peninsula anyone with a deer license can use a crossbow for the whole archery season (Oct. 1 - Nov. 14 and Dec. 1 - Jan. 1) and in any season where firearms are allowed. No special permit needed. Bolts must be at least 14 inches long with a broadhead at least 7/8 inch wide. Crossbow draw weight minimum 100 lb per the digest definition. Transport in a vehicle unloaded and uncocked, or cased, or in the trunk. Note: some cities/townships ban crossbows or all bow discharge locally.",
+    "sources": [
+      "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_deer_regs_summary.pdf (pages 49-50)",
+      "https://legislature.mi.gov/documents/mcl/pdf/MCL-324-40111.pdf (subsection 6)"
+    ]
+  },
+  "trespass": {
+    "text": "You need the owner's (or lessee's/agent's) permission to hunt on private land. FARM land, and woods connected to farm land, need permission whether or not it is posted or fenced. OTHER private land (non-farm) legally requires permission when it is fenced/enclosed to keep people out, or posted with proper signs (letters at least 1 inch tall, signs at least 50 sq. in., visible from every entry point). Permission can be verbal or written; if the owner requires written permission, being there without it is evidence of trespass. In practice: always get permission on any private land. You may go on foot to retrieve a hunting dog without a gun unless told not to.",
+    "mcl": "MCL 324.73102 (Recreational Trespass Act)",
+    "source": "https://legislature.mi.gov/documents/mcl/pdf/MCL-324-73102.pdf"
+  },
+  "public_land_general": {
+    "text": "State recreation areas are open to hunting unless closed by law; state parks are closed to hunting unless opened by law. Specific open/closed parts are listed in Wildlife Conservation Order Chapter VII. A Recreation Passport is needed to drive in. Huron-Clinton Metroparks do not allow public hunting.",
+    "sources": [
+      "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf",
+      "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_deer_regs_summary.pdf (page 43)"
+    ]
+  },
+  "public_land": [
+    {"name": "Highland Recreation Area", "county": "Oakland", "archery_deer": "yes", "notes": "Open except a closed block (no hunting): E 1/2 of Sec. 24 south of M-59 (T3N R7E); all of Sec. 19, part of Sec. 30 between Ford Rd and Teeple Lake Rd, and part of Sec. 31 NW of Teeple Lake Rd (T3N R8E). Only waterfowl on Teeple Lake allowed there.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.53)"},
+    {"name": "Proud Lake Recreation Area", "county": "Oakland", "archery_deer": "yes", "notes": "Open except state land in Secs. 17-20 lying SOUTH of the Huron River / Moss Lake / Lower and Upper Proud Lake water course (Commerce Twp) is closed, with small exceptions in Sec. 20. Closure is posted.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.57)"},
+    {"name": "Pontiac Lake Recreation Area", "county": "Oakland", "archery_deer": "yes", "notes": "Open. Only waterfowl limits near day-use and campground in September. Has a shooting range.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.71)"},
+    {"name": "Bald Mountain Recreation Area", "county": "Oakland", "archery_deer": "yes", "notes": "Recreation area with no listed closure, so open by default. Has a shooting range; stay out of developed areas.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.1(2); no Bald Mountain closure section)"},
+    {"name": "Holly Recreation Area (incl. Holly Wildlife Unit, 1,494 acres)", "county": "Oakland", "archery_deer": "yes", "notes": "Open. Only waterfowl limit in early September in the Grange Hall/Wildwood/Dixie Hwy block. Accessible hunting blinds available (248-467-5105).", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.64)"},
+    {"name": "Ortonville Recreation Area", "county": "Oakland / Lapeer", "archery_deer": "yes", "notes": "Open. Only waterfowl limits near Big Fish Lake and facilities in September. Has a shooting range.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.69)"},
+    {"name": "Seven Lakes State Park", "county": "Oakland", "archery_deer": "yes (only part of park)", "notes": "State park, so closed unless opened. Hunting allowed only on state land in Sections 19, 20, 29 and 30, T5N R7E.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.32)"},
+    {"name": "Island Lake Recreation Area", "county": "Livingston (borders Oakland)", "archery_deer": "yes", "notes": "Open. Firearm hunting banned north of the CSX tracks in Secs. 4, 5 and part of 3 (T1N R6E), but archery is still allowed there. No waterfowl Sept 1 - Labor Day.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.66)"},
+    {"name": "Brighton Recreation Area", "county": "Livingston", "archery_deer": "yes", "notes": "Open except Bishop Lake campground (cabins, yurts) and Bishop Lake day-use/trailhead areas.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.63)"},
+    {"name": "Davisburg State Wildlife Area (110 acres)", "county": "Oakland", "archery_deer": "yes", "notes": "State wildlife area, open to hunting in season under state game area rules. Check MiHunt for boundary.", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Horseshoe Lake State Game Area (422 acres)", "county": "Oakland", "archery_deer": "yes", "notes": "State game area, open to hunting in season. Check MiHunt for boundary.", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Chesterfield Township State Game Area (136 acres)", "county": "Macomb", "archery_deer": "yes", "notes": "State game area, open to hunting in season.", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Salt River Marsh State Wildlife Area (54 acres)", "county": "Macomb", "archery_deer": "yes", "notes": "Small marsh area, open to hunting in season; mostly waterfowl habitat.", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Wetzel State Recreation Area", "county": "Macomb", "archery_deer": "yes", "notes": "Recreation area (open by default, no closure listed). DNR describes deer and waterfowl hunting there.", "source": "https://www.michigan.gov/dnr/managing-resources/prd/parks/mgt-plans/wetzel-state-recreation-area"},
+    {"name": "Brownstown Prairie State Wildlife Area (56 acres)", "county": "Wayne", "archery_deer": "yes", "notes": "State wildlife area, open to hunting in season.", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Pointe Mouillee State Game Area (5,195 acres)", "county": "Wayne / Monroe", "archery_deer": "yes", "notes": "State game area, open in season; mainly a waterfowl area with its own special rules (check area map).", "source": "https://www.michigan.gov/dnr/things-to-do/hunting/where/state-wildlife-game-areas-list"},
+    {"name": "Maybury State Park", "county": "Wayne", "archery_deer": "no", "notes": "State park with no section opening it to hunting, so closed.", "source": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterVII.pdf (Sec. 7.1(1))"},
+    {"name": "Oakland County Parks archery program (Addison Oaks-East, Highland Oaks, Independence Oaks-North, Lyon Oaks, Orion Oaks, Rose Oaks)", "county": "Oakland", "archery_deer": "program/lottery", "notes": "Public archery deer hunting allowed at these 6 county parks, Oct. 1 - Jan. 1, following each park's archery map rules. No lottery for archery (lottery/managed hunts were firearm; now done by USDA). Not allowed during Sept. early antlerless firearm season. Harvest report requested.", "source": "https://www.oakgov.com/community/oakland-county-parks/recreation/hunting"},
+    {"name": "Huron-Clinton Metroparks (Stony Creek, Kensington, Indian Springs, etc.)", "county": "Macomb / Oakland / Wayne", "archery_deer": "no", "notes": "No public hunting. Deer are managed by the Metroparks with sharpshooter culls under the 2022-2026 deer management plan.", "source": "https://www.metroparks.com/wp-content/uploads/2021/12/FINAL_2022-2026-Deer-Herd-and-Ecosystem-Management-Plan.pdf"}
+  ],
+  "public_land_gis_url": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/2/query?where=County%20IN%20('Oakland','Macomb','Wayne')&outFields=ProjectName,County,ProjectUseType,DivisionDepartment&outSR=4326&f=geojson",
+  "public_land_gis_notes": "Michigan DNR 'Managed Lands' layer (LOTS ownership, updated weekly). Tested 2026-12-22: returns GeoJSON polygons in WGS84 with ProjectName values like HIGHLAND, PROUD LAKE, PONTIAC LAKE, HOLLY, ORTONVILLE, BALD MOUNTAIN, SEVEN LAKES, ISLAND LAKE, HORSESHOE LAKE, Davisburg, Chesterfield Township SGA, SALT RIVER, WALTER C. WETZEL, POINTE MOUILLEE, BROWNSTOWN PRAIRIE, MAYBURY. Results page in chunks (exceededTransferLimit): use resultOffset/resultRecordCount to page. Layer also includes lake bottomlands and boat launches, so filter by ProjectName. Shows ownership, not closed zones inside parks; the WCO Chapter VII closures must be drawn separately."
+}

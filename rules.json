@@ -1,0 +1,2337 @@
+{
+ "Southfield|township": {
+  "status": "unknown",
+  "summary": "Southfield Township is made up entirely of three villages: Beverly Hills, Bingham Farms and Franklin. Each village sets its own rules, so tap inside the village outline.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "",
+  "quote": "",
+  "sources": [],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Bloomfield|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bow hunting deer is legal on private land in Bloomfield Township with landowner permission. The township only bans hunting with firearms and discharging firearms/air guns; nothing in the whole code mentions bows, arrows, crossbows or deer, and the township's own deer page says bow hunting is legal.",
+  "conditions": [
+   "Landowner permission and all state DNR rules (license, season, baiting rules)",
+   "No firearms, air rifles or air pistols (township ban)",
+   "Township has no local 450 ft bow rule; the state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Township-wide on private land. Bloomfield Township code has no parks chapter with weapon rules; stay off township-owned land unless permitted.",
+  "ordinance": "Sec. 22-253 Discharging of firearms; Sec. 22-254 Hunting prohibited within township (firearms only); Sec. 22-256 BB guns; Sec. 22-194 Throwing of missiles (thrown objects only)",
+  "quote": "It shall be unlawful for any person to hunt with firearms in and upon any lands or premises in the township. (22-254); deer page: 'Bow hunting is legal in Bloomfield Township'",
+  "definition_quote": "No general 'firearm' or 'weapon' definition in the code. 22-253 covers 'any firearm, air rifle, air pistol' only.",
+  "searched_terms": "Whole code (all 1,123 sections incl. Ch. 42 Zoning) searched for bow, arrow, archery, crossbow, hunt, missile, projectile, slingshot, deer, dangerous weapon, firearm/weapon means, spring, wild animal/bird, wildlife, firearm, weapon, gun, shoot. Municode Supp. 28, codified through Ord. No. 695 (May 12, 2025), online Sep 16, 2025; Municode ordinance list shows nothing newer than 2025; township ordinance page lists 695 as newest.",
+  "sources": [
+   "https://library.municode.com/mi/bloomfield_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH22OF_ARTVIIOFAGPUSA_S22-254HUPRWITO",
+   "https://www.bloomfieldtwpmi.gov/deer/",
+   "https://www.bloomfieldtwp.org/clerk/general-ordinances/",
+   "https://library.municode.com/mi/bloomfield_charter_township,_(oakland_co.)/ordinances/code_of_ordinances"
+  ],
+  "contact": "Bloomfield Township main 248-433-7700; Police non-emergency 248-433-7755; Ordinance Division 248-594-2845",
+  "open_question": "None on legality. Practical: no township park/open-space rule found, but township-owned land still needs township permission.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "West Bloomfield|charter township": {
+  "status": "not_allowed",
+  "summary": "All hunting by any means is banned in West Bloomfield Township, and police confiscate bows used to hunt. Bows are also banned in township parks.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 7-36 Hunting prohibited; also Sec. 15-187 and 16-32 (firearm, bow-and-arrow and other weapons on township property/parks)",
+  "quote": "It shall be unlawful for any person to hunt by any means any animals, birds, or fowl within the township.",
+  "sources": [
+   "https://library.municode.com/mi/west_bloomfield/codes/code_of_ordinances?nodeId=COOR_CH7AN_ARTIIIPRHUTRANBIANFOWITO_S7-36HUPRPECOWETREX"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Bloomfield Hills|city": {
+  "status": "not_allowed",
+  "summary": "Shooting a bow and arrow anywhere in the City of Bloomfield Hills is banned. The only permits the city issues are for nuisance animals, and they cannot be for hunting.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 11-98 Discharging of weapons; Sec. 11-100 Permit (not for hunting)",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol or bow and arrow in the city, except ... at a duly established range ... or with a written permit.",
+  "sources": [
+   "https://library.municode.com/mi/bloomfield_hills/codes/code_of_ordinances?nodeId=PTIICICO_CH11OF_ARTVIOFAGPUSA_S11-98DIWE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Birmingham|city": {
+  "status": "not_allowed",
+  "summary": "Birmingham bans shooting bows and crossbows anywhere in the city, even target practice on private land, and bans hunting wild game in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 74-209 Discharge; Sec. 74-215 Hunting within city prohibited",
+  "quote": "No person shall discharge any bow and arrow, crossbow, firearm ... in the city ... This includes target practice and \"sighting-in\" on private property",
+  "sources": [
+   "https://library.municode.com/mi/birmingham/codes/code_of_ordinances?nodeId=PTIICICO_CH74OF_ARTVIOFAGPUSA_DIV2WE_S74-209DI"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Beverly Hills|village": {
+  "status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Only on private grounds where no arrow can leave the property or endanger anyone. The village bans carrying or using any bow outside your home, with that one exception. In practice it takes a large lot where every shot, including a miss or pass-through, stays on that land. No local hunting ban.",
+  "conditions": [
+   "Private grounds only, with the owner's permission",
+   "Every arrow (including misses and pass-throughs) must stay on that property",
+   "Must not endanger any person or property"
+  ],
+  "areas_note": "",
+  "ordinance": "Sec. 26-81(b) Possession of dangerous or deadly weapons (code current Sep 1, 2026)",
+  "quote": "any bow made for the purpose of throwing or projecting missiles ... shall not apply ... in private grounds ... to prevent the projectile from traversing any grounds ... outside the limits",
+  "sources": [
+   "https://library.municode.com/mi/beverly_hills/codes/code_of_ordinances?nodeId=PTIICOOR_CH26OFMIPR_ARTIVOFINPUSA_S26-81WE"
+  ],
+  "contact": "Beverly Hills Village Offices (use the number on the town’s official website)",
+  "open_question": "The village has discussed a deer cull; check for any new deer ordinance.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Bingham Farms|village": {
+  "status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "No bowhunting. Bingham Farms bans shooting or using any projectile weapon in the village without Village Council permission, and using one to hunt any animal is a violation.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Sec. 132.02 Long guns and air guns",
+  "quote": "shoot, propel or use a rifle, air gun, pellet gun, shotgun or other such projectile weapon within the limits of the village",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/binghamfarms/latest/binghamfarms_mi/0-0-0-3567"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Franklin|village": {
+  "status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "No bowhunting. Franklin bans shooting or using any projectile weapon in the village without Village Council permission, and using one to hunt any animal is a violation.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Sec. 694.02 Discharging firearms",
+  "quote": "shoot, propel or use a rifle, air gun, pellet gun, shotgun or other such projectile weapon within the limits of the Village",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/franklin/latest/franklin_mi/0-0-0-1541"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Southfield|city": {
+  "status": "not_allowed",
+  "summary": "Southfield bans shooting a bow anywhere in the city. The only exceptions are police, self-defense, and approved shooting ranges.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 9.121 Discharge of a firearm or a bow",
+  "quote": "It shall be unlawful for any person to discharge a firearm or a bow within the limits of the city.",
+  "sources": [
+   "https://library.municode.com/mi/southfield/codes/code_of_ordinances?nodeId=PTIICO_TITIXPORE_CH114PUPEWE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Lathrup Village|city": {
+  "status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is legal on private land with the owner's permission. The live code bans bows and hunting only in city parks; it has no citywide ban on firing guns or bows, and other sections refer to lawful hunting. Lathrup is small and fully residential, so real spots are rare.",
+  "conditions": [
+   "Landowner permission",
+   "No bows or hunting in city parks (Secs. 46-175, 46-180)"
+  ],
+  "areas_note": "City parks are closed.",
+  "ordinance": "Ch. 46 Art. XII Parks (46-175, 46-180)",
+  "quote": "BB gun, pellet gun, air gun, spring gun, slingshot, bow ... [in parks]",
+  "searched_terms": "Live Municode code, 2026-12-22: bow, hunt, missile, projectile, firearm, discharge",
+  "sources": [
+   "https://library.municode.com/mi/lathrup_village/codes/code_of_ordinances"
+  ],
+  "contact": "Lathrup Village City Hall (use the number on the town’s official website)",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Orchard Lake Village|city": {
+  "status": "not_allowed",
+  "summary": "Orchard Lake bans all hunting of wild game in the city, and bans firing crossbows. Carrying hunting arms counts as a violation.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 26-295 Hunting; carrying of hunting arms; Sec. 26-287 Discharge (includes crossbow); Sec. 26-297 Reckless discharge (bows)",
+  "quote": "It shall be unlawful for any person to hunt for, trap, kill, pursue or take in any manner any wild game animals ... within the limits of the city.",
+  "sources": [
+   "https://library.municode.com/mi/orchard_lake_village/codes/code_of_ordinances?nodeId=CD_ORD_CH26OF_ARTVIOFAGPUSA_DIV2WE_S26-287DI"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Keego Harbor|city": {
+  "status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is legal on private land with the owner's permission. Keego Harbor's live code has no ban on firing bows or guns citywide and no hunting ban; its only rules are against throwing or shooting things from a moving car or at people or cars. It is a small, built-up city.",
+  "conditions": [
+   "Landowner permission",
+   "Never shoot toward a person or vehicle, or from a moving vehicle (Secs. 26-159, 26-160)"
+  ],
+  "areas_note": "",
+  "ordinance": "Ch. 26 (searched bow, arrow, hunt, missile, discharge, weapon, firearm, spring)",
+  "quote": "wrongfully throw or propel any snowball, missile or object toward any person or motor vehicle",
+  "searched_terms": "Live Municode code, 2026-12-22",
+  "sources": [
+   "https://library.municode.com/mi/keego_harbor/codes/code_of_ordinances"
+  ],
+  "contact": "Keego Harbor City Hall (use the number on the town’s official website)",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Sylvan Lake|city": {
+  "status": "not_allowed",
+  "verdict": "changed",
+  "summary": "Effectively no bowhunting. Sylvan Lake's firearm definition covers anything shooting a projectile by springs, levers or other mechanical device (a bow), and it bans firing one within 100 yards of any building, on any platted (subdivided) land, near schools, or across roads. The whole city is platted home lots, so there is no legal ground.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Secs. 38-351 (firearm definition), 38-353 (discharge of other firearms)",
+  "quote": "Within an area of 100 yards from any building ... Upon any platted land",
+  "definition_quote": "Firearm means any weapon or device from which is propelled any missile, projectile ... by means of springs, levers or other mechanical device",
+  "sources": [
+   "https://library.municode.com/mi/sylvan_lake/codes/code_of_ordinances?nodeId=PTIICOOR_CH38OFMIPR_ARTVIIOFAGPUSA_DIV2FISIWE_S38-353DIOTFI"
+  ],
+  "contact": "Sylvan Lake City Hall (use the number on the town’s official website)",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Pontiac|city": {
+  "status": "not_allowed",
+  "summary": "Pontiac bans all hunting in the city, and specifically bans killing deer with a bow and arrow (updated 2022).",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 18-13 Hunting animals prohibited (Ord. No. 2396, 7-12-2022)",
+  "quote": "(b) All hunting of any animals in the city is prohibited.",
+  "sources": [
+   "https://ecode360.com/51749596",
+   "https://ecode360.com/PO3860/search?query=bow"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Lake Angelus|city": {
+  "status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is legal on private land with the owner's permission. Lake Angelus bans using firearms, but defines a firearm as a gun using explosives or compressed gas, so bows are not covered; the live code never mentions bows, arrows or hunting.",
+  "conditions": [
+   "Landowner permission"
+  ],
+  "areas_note": "",
+  "ordinance": "Ch. 690 Weapons: 690.01 (firearm defined), 690.02 (use of firearms prohibited)",
+  "quote": "a firearm is defined as including rifles, shotguns, handguns and other weapons using explosives or compressed gas to propel projectiles",
+  "searched_terms": "Live Municode code, 2026-12-22: bow, hunt, missile, projectile, spring, firearm",
+  "sources": [
+   "https://library.municode.com/mi/lake_angelus/codes/code_of_ordinances"
+  ],
+  "contact": "Lake Angelus City Hall (use the number on the town’s official website)",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Troy|city": {
+  "status": "not_allowed",
+  "summary": "No bow hunting anywhere in Troy. The city bans shooting a bow and arrow in the city and separately bans hunting any animal.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "City Code Ch. 98 (Criminal Code) Sec. 98.13.05 Discharge of Firearms; Sec. 98.07.01 Hunting",
+  "quote": "No person shall discharge a pistol or any other firearm or bow and arrow in the City. ... 98.07.01 Hunting. No person shall hunt any animal.",
+  "sources": [
+   "https://apps.troymi.gov/Meetings/Meetings/DownloadPDF/6138425",
+   "https://apps.troymi.gov/Meetings/Meetings/DownloadPDF/6154027"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Rochester Hills|city": {
+  "status": "not_allowed",
+  "summary": "No hunting of any wild game anywhere in Rochester Hills, so no bow hunting. The city's deer rules only ban feeding deer; there is no hunter archery program in the code.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 70-1 Hunting (also Sec. 70-3 trespass for hunting; Ch. 14 Art. III Deer Management = feeding ban only)",
+  "quote": "No person shall hunt wild game or fowl or in any manner carry any gun, weapon or firearm within the city for the purpose of hunting",
+  "sources": [
+   "https://library.municode.com/mi/rochester_hills/codes/code_of_ordinances?nodeId=SPAGEOR_CH70OF",
+   "https://library.municode.com/mi/rochester_hills/codes/code_of_ordinances?nodeId=SPAGEOR_CH14AN_ARTIIIDEMA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Rochester|city": {
+  "status": "not_allowed",
+  "summary": "No hunting of wild game anywhere in the City of Rochester. Its gun-discharge rule doesn't mention bows, but the hunting ban covers every weapon.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 32-310 Hunting within city prohibited",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game, or in any manner carry any gun, weapons or firearm ... for the purpose of hunting",
+  "sources": [
+   "https://library.municode.com/mi/rochester/codes/code_of_ordinances?nodeId=COOR_CH32OF_ARTVIOFAGPUSA_DIV2WE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Auburn Hills|city": {
+  "status": "unknown",
+  "verdict": "confirmed",
+  "summary": "Unclear: treat as no until the police confirm. The hunting ban covers firearms only (defined by state law as explosive-powered guns), but Sec. 46-213 bans molesting, harassing or worrying any game animal in any manner without a police permit, and those permits cannot be for hunting. Bows are also banned in city parks.",
+  "conditions": [
+   "No bows or hunting in city parks or civic center grounds (Sec. 50-3)"
+  ],
+  "areas_note": "",
+  "ordinance": "Secs. 46-211, 46-212, 46-213, 46-214, 50-3",
+  "quote": "nor shall any person at any time or in any manner whatever molest, harass or worry any bird, game or furbearing animal within the city limits unless ... a written permit",
+  "sources": [
+   "https://library.municode.com/mi/auburn_hills/codes/code_of_ordinances?nodeId=COOR_CH46OFMIPR_ARTVIIOFAGPUSA_DIV2FIHU_S46-218UNPOFI"
+  ],
+  "contact": "Auburn Hills Police, non-emergency 248-370-9444 (from auburnhills.org). Web form: https://www.auburnhills.org/departments/police/send-us-your-feedback/",
+  "open_question": "Ask Auburn Hills Police: does Sec. 46-213 stop a licensed hunter from bowhunting deer on private land with permission?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Oakland|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in most of Oakland Township. It is banned in one zone around Cranberry Lake and in township parks and trailways (except the township's permit hunt at Stony Creek Ravine Nature Park). Other zones ban guns only.",
+  "conditions": [
+   "No bow hunting or bow discharge in the Cranberry Lake zone (235-2A; R 317.163.21)",
+   "No bows in township parks or on township trailways except a township-designated bow area (299-20, 299-27); Stony Creek Ravine Nature Park permit hunt only",
+   "No hunting in the Stony Creek Metropark portion (299-11)",
+   "Zones in 235-2B and C and township-wide 235-1 restrict FIREARMS only",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "BOW BAN zone (235-2A): start at Romeo Rd and Rochester Rd; south and southwest on Rochester Rd to Predmore Rd; west 1,367 ft; north 1,325 ft; east 674 ft; north along the west line of Section 2 to a point 450 ft out into Cranberry Lake; around the lake 450 ft from shore to the west line of the Log Cabin Club Subdivision; north on that line to Romeo Rd; east on Romeo Rd back to Rochester Rd. FIREARM-ONLY zones (bows OK): the big southwest area bounded by the Penn Central railroad, Orion Rd, Stoney Creek Rd, Adams Rd, the Detroit Edison powerline, Collins Rd, Snell Rd and Sheldon Rd; the Gunn/Hadden/Buell/Hixon block; listed parts of Sections 4, 6, 13, 18, 20, 23, 24, 27, 28, 32, 33. All township parks and trailways closed except designated permit hunts.",
+  "ordinance": "Code Ch. 235 Hunting; Firearms, Secs. 235-1 to 235-3; Ch. 285 Pt. 6 Art. X Weapons (firearms only); Ch. 299 Secs. 299-11, 299-20, 299-27",
+  "quote": "\"Hunting for a wild animal or wild bird with a firearm or bow and arrow or the discharge of a firearm or bow and arrow is prohibited within the following described area\" (235-2A)",
+  "definition_quote": "235-3: words have the meanings in Part 419 of Act 451 (MCL 324.41901). Ch. 285 Art. X covers firearms only.",
+  "searched_terms": "eCode360 full-code searches for bow, arrow, hunt, hunting, weapon, 'hunting ordinance'; read Ch. 235 and Ch. 285 Art. X in full; checked eCode360 'New Laws' (only zoning items pending, latest 2026-10-13). 2024 closed-session legal opinion on amending the hunting ordinance (to add DNR rules and a park hunting ban) - no adopted change found.",
+  "sources": [
+   "https://ecode360.com/29636575",
+   "https://ecode360.com/29622954",
+   "https://ecode360.com/OA3183/search?query=bow",
+   "https://ecode360.com/OA3183/laws",
+   "https://oaklandtownship.org/boards_and_commissions/parks_and_recreation/general_information/hunting_in_the_parks.php"
+  ],
+  "contact": "Oakland Township offices, 248-651-4440 (4393 Collins Rd)",
+  "open_question": "Whether the 2024 hunting-ordinance amendment discussion ever produced a change (none in the code or pending New Laws as of today).",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Orion|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in most of Orion Township. It is banned in the township's northeast block (Sections 1, 2, 3, 10, 11, 12), except on Bald Mountain state land there. Township parks are off-limits unless the township sanctions a hunt.",
+  "conditions": [
+   "No bow or firearm hunting in Sections 1, 2, 3, 10, 11, 12 of T4N R10E, except state-owned Bald Mountain Recreation Area land (Ord. 23; R 317.163.1)",
+   "Tommy's Lake (Ord. 23.1) and the Orion Oaks area (Ord. 98) restrict FIREARMS only",
+   "Township parks: no shooting projectiles at wildlife; hunting only if township-sanctioned (Ord. 132)",
+   "Ord. 128 regulates backyard archery practice only",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "BOW BAN: Sections 1, 2, 3, 10, 11 and 12 of Town 4 North, Range 10 East (the northeast corner: from the Oxford Twp line south 2 miles, and from the Oakland Twp line west 3 miles), except Bald Mountain state land. The Village of Lake Orion has its own total ban. FIREARM-ONLY areas (bows OK): within 450 ft of Tommy's Lake in Secs. 15-16; parts of Secs. 16, 17, 20, 21 (Orion Oaks area).",
+  "ordinance": "Ord. No. 23 Hunting (1968); Ord. 23.1; Ord. 98; Ord. 128 Bow and Arrow; Ord. 132 Parks; Ord. 58 Disorderly Persons",
+  "quote": "\"Hunting for any wild animal or wild bird with a firearm or bow and arrow, or the discharge of a firearm is prohibited in Sections 1, 2, 3, 10, 11, and 12\" (Ord. 23 s.1)",
+  "definition_quote": "No township firearm/weapon definition; Ord. 58 R covers minors with firearms/BB guns only.",
+  "searched_terms": "Read the township's full ordinance index (Ords. 1-164, updated 2026) and the text of Ords. 23, 23.1, 98, 128, 132, 58, 160; no general weapons-discharge ordinance exists. Searched each for bow, arrow, hunt, firearm, weapon, missile, projectile, wildlife, discharge.",
+  "sources": [
+   "https://www.oriontownship.org/government/township_ordinances/",
+   "https://cms9files.revize.com/oriontwp/Township%20Ordinances/ord023.pdf",
+   "https://cms9files.revize.com/oriontwp/Township%20Ordinances/ord098.pdf",
+   "https://cms9files.revize.com/oriontwp/Township%20Ordinances/Ord128.pdf",
+   "https://cms9files.revize.com/oriontwp/Township%20Ordinances/Ord.132%20Final.pdf"
+  ],
+  "contact": "Orion Township offices, 248-391-0304 (2323 Joslyn Rd)",
+  "open_question": "Which roads run on the section lines of the Sections 1-3/10-12 block (use a PLSS layer).",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Lake Orion|village": {
+  "status": "not_allowed",
+  "summary": "No hunting with any weapon anywhere in the Village of Lake Orion. The village also bans shooting any instrument that propels a missile, which includes bows.",
+  "conditions": [],
+  "areas_note": "Whole village. It also lies inside Orion Township's northeast bow-ban sections.",
+  "ordinance": "Village Code Sec. 130.026 Hunting; Sec. 130.022 Discharge of Weapons",
+  "quote": "No person shall hunt any fowl, wild game or animals of any type with a weapon, loaded or unloaded, within the village.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/lakeorion/latest/orion_mi/0-0-0-5690"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Clawson|city": {
+  "status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is legal on private land with the owner's permission. Clawson only bans firing firearms, and defines a firearm as a weapon using explosives, gas or air, so bows are not covered. Its old bow section was repealed in 2017. Clawson is fully built up with small lots, so real spots are rare.",
+  "conditions": [
+   "Landowner permission",
+   "No arrows or other thrown objects in city parks (Sec. 50-87)",
+   "Never shoot toward a person or car, or from a moving car (Sec. 46-146)"
+  ],
+  "areas_note": "City parks are closed.",
+  "ordinance": "Sec. 46-141 (firearm definition), 46-143 (firearm discharge), 46-145 (bow section repealed 2017, Ord. 716), 46-146 (throwing missiles), 50-87 (parks)",
+  "quote": "Firearms ... means any weapon from which a dangerous projectile may be propelled by using explosives, gas or air",
+  "definition_quote": "Firearms ... propelled by using explosives, gas or air as a means of propulsion",
+  "searched_terms": "Live Municode code, 2026-12-22: bow, arrow, archery, hunt, missile, wildlife",
+  "sources": [
+   "https://library.municode.com/mi/clawson/codes/code_of_ordinances?nodeId=PTIICOOR_CH46OFMIPR_ARTIVOFAGPUSA_DIV2WE_S46-146THMI"
+  ],
+  "contact": "Clawson City Hall (use the number on the town’s official website)",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Royal Oak|city": {
+  "status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "No bowhunting. Royal Oak bans firing any gun, slingshot or any other instrument that propels a missile anywhere in the city, which covers bows, and bans injuring any animal with a weapon.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Sec. 278-39(A) Discharge of weapons; 278-39(B) Injury to animals",
+  "quote": "fire or discharge ... any other instrument calculated to propel or throw any missile within the City of Royal Oak",
+  "sources": [
+   "https://ecode360.com/8260262"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Royal Oak|charter township": {
+  "status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "No bowhunting. The township bans firing any gun, slingshot or any other instrument that propels a missile anywhere in the township, which covers bows.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Sec. 16-139 Discharge",
+  "quote": "fire or discharge ... any other instrument calculated to propel or throw any missile within the township",
+  "sources": [
+   "https://ecode360.com/44732414"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Madison Heights|city": {
+  "status": "not_allowed",
+  "summary": "Madison Heights bans shooting a bow and arrow with a penetrating (hunting) tip anywhere in the city, so no bow hunting.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 17-143(b) Discharge of firearms, pistols, and bow and arrow with penetrating tip prohibited; also Sec. 17-145 Hunting (birds/fowl)",
+  "quote": "It shall be unlawful for any person to discharge a bow and arrow having a penetrating tip or head within the city",
+  "sources": [
+   "https://library.municode.com/mi/madison_heights/codes/code_of_ordinances?nodeId=PTIICOOR_CH17MIOFPR_ARTVIICOWE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Berkley|city": {
+  "status": "not_allowed",
+  "summary": "Berkley bans hunting wild game and bans shooting an arrow from a bow anywhere except a licensed range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 82-278 Hunting; Sec. 82-281 Restrictions on bow and arrow use and transportation",
+  "quote": "It shall be unlawful for any person to hunt or pursue wild game within the city. ... No person shall discharge an arrow from a bow within the City of Berkley, except at a facility licensed",
+  "sources": [
+   "https://library.municode.com/mi/berkley/codes/code_of_ordinances?nodeId=PTIICOOR_CH82OFMIPR_ARTVIIOFAGPUSA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Ferndale|city": {
+  "status": "allowed",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "I searched Ferndale's whole live code. There is no citywide ban on shooting bows or on hunting. Sec. 5-7 is an animal-cruelty law that expressly exempts lawful hunting. The only bow/weapon limits are in city parks and city buildings.",
+  "conditions": [
+   "Private land with the landowner's permission, plus all state DNR rules",
+   "No archery in parks except where/when the parks director designates (13-50); no hunting-type shooting in parks",
+   "State law: landowner permission on private land. (The state 450 ft safety zone is for guns, not bows.)",
+   "Practical: Ferndale is fully built up, so suitable parcels are very rare"
+  ],
+  "areas_note": "Whole city outside parks and city buildings.",
+  "ordinance": "Sec. 5-7 (cruelty; hunting exception); Sec. 13-50 (archery in parks); Sec. 13-61 (discharging projectiles in parks: guns/missiles); Sec. 12-136 (weapons in city buildings); Sec. 14-27 repealed 2012",
+  "quote": "This section does not prohibit the lawful killing of an animal pursuant to ... Hunting, trapping, or wildlife control regulated pursuant to the Wildlife Conservation Act (5-7)",
+  "definition_quote": "12-136 weapon: firearm 30 in. or less, propelled 'by an explosive, or by gas or air', or knives over 3 in. (city buildings only). No code-wide firearm definition covering bows.",
+  "searched_terms": "Live code on municipalcodeonline.com (site's own full-code search) for bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, spring, discharge, deer, wildlife, kill, firearm, weapon, slingshot, air gun, shoot; every relevant hit opened and read (5-7, 5-9, 5-19, 5-60, 12-136, 13-50, 13-61, 14-27, zoning definitions).",
+  "sources": [
+   "https://ferndale.municipalcodeonline.com/book?type=ordinances#name=Sec_5-7_Animal_Defined;_Prohibited_Acts;_Violation;_Penalty;_Exceptions",
+   "https://ferndale.municipalcodeonline.com/book?type=ordinances#name=Sec_13-61_Discharging_Or_Throwing_Projectiles_Prohibited",
+   "https://ferndale.municipalcodeonline.com/book?type=ordinances#name=Sec_13-50_Director_To_Designate_Times_And_Places_For_Bicycle_Riding,_Model_Airplane_Operation_And_Archery",
+   "https://ferndale.municipalcodeonline.com/book?type=ordinances#name=Sec_12-136_Possession_Or_Concealment_Of_Weapons"
+  ],
+  "contact": "Ferndale city/police: number not re-verified in this pass (see ferndalemi.gov)",
+  "open_question": "None in the code. The site shows no 'current through' date; ask the city clerk to confirm that no bow or hunting ordinance is pending.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Hazel Park|city": {
+  "status": "conditional",
+  "verdict": "changed",
+  "summary": "Only on private grounds where no arrow can leave the property or endanger anyone, the same wording as Beverly Hills. Hazel Park bans carrying or using any bow outside your home except under that condition. Hazel Park is dense small lots, so realistically there is almost nowhere this works.",
+  "conditions": [
+   "Private grounds only, with the owner's permission",
+   "Every arrow (including misses and pass-throughs) must stay on that property",
+   "Must not endanger any person or property"
+  ],
+  "areas_note": "",
+  "ordinance": "Secs. 9.92.010 and 9.92.020",
+  "quote": "any bow made for the purpose of throwing or projecting missiles ... shall not apply ... in private grounds ... to prevent the projectile from traversing any grounds ... outside the limits",
+  "sources": [
+   "https://library.municode.com/mi/hazel_park/codes/code_of_ordinances?nodeId=TIT9PUPEMOWE_VIIIWE_CH9.92DAWE_9.92.010GUPOUNXC"
+  ],
+  "contact": "Hazel Park City Hall (use the number on the town’s official website)",
+  "open_question": "Ask the police whether they treat deer hunting under 9.92.020 as allowed.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Huntington Woods|city": {
+  "status": "not_allowed",
+  "summary": "Huntington Woods bans shooting a bow and arrow anywhere in the city except an approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 24-328 Firearms",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol or bow and arrow in the city",
+  "sources": [
+   "https://library.municode.com/mi/huntington_woods/codes/code_of_ordinances?nodeId=COOR_CH24OF_ARTVIIOFAGPUSA_DIV1GE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Oak Park|city": {
+  "status": "not_allowed",
+  "summary": "Oak Park bans hunting or killing any game with any hunting device anywhere in the city. The only exception is owners of cultivated farm acreage, and the city has essentially none.",
+  "conditions": [
+   "Only exception: owner or occupant of acreage farm property under actual cultivation, hunting on that property safely"
+  ],
+  "areas_note": "",
+  "ordinance": "Code Sec. 14-4 Hunting and trapping",
+  "quote": "No person shall hunt, trap, snare, shoot or kill any game, birds or wild fowl ... with ... any other hunting device ... at any place within the city",
+  "sources": [
+   "https://library.municode.com/mi/oak_park/codes/code_of_ordinances?nodeId=PTIICOOR_CH14AN",
+   "https://library.municode.com/mi/oak_park/codes/code_of_ordinances?nodeId=PTIICOOR_CH50OFMIPR_ARTVIOFAGPUSA_DIV2WE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Pleasant Ridge|city": {
+  "status": "not_allowed",
+  "summary": "Pleasant Ridge bans shooting a bow and arrow anywhere in the city except a police-approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Sec. 42-95 Discharging weapons; also Sec. 42-102 weapons in public places",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol or bow and arrow in the city",
+  "sources": [
+   "https://library.municode.com/mi/pleasant_ridge/codes/code_of_ordinances?nodeId=xA1AFF6799996"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Farmington Hills|city": {
+  "status": "not_allowed",
+  "summary": "Shooting a bow or crossbow anywhere in Farmington Hills is illegal except at an approved range or backyard target practice at a fixed artificial target. So bowhunting deer is effectively banned for the public. The city's deer program (sharpshooter culls from 2026, a bow hunt planned for 2027) is limited to approved agents and public-safety personnel, not the public.",
+  "conditions": [
+   "Only exceptions: police duty, self-defense, approved range, or target practice at a non-moving artificial archery target on your own property or with written owner permission (no broadheads, no shooting across roads, arrows must stay on the property)",
+   "City deer-management hunts (2026 culls, 2027 pilot archery hunt) are limited to authorized cull agents and city Public Safety teams; the ordinance is suspended only for them",
+   "Possessing a bow in city parks is prohibited (Sec. 19-65(1))"
+  ],
+  "areas_note": "Applies citywide. No area of the city is open to public bowhunting.",
+  "ordinance": "Code of Ordinances Ch. 18, Art. VII, Div. 2: Sec. 18-306 (Definitions) and Sec. 18-307 (Discharge of firearms), Ord. C-11-2012; Council resolution 4-28-2025 (deer management)",
+  "quote": "\"Firearm means any weapon or device from which is propelled any ... arrow, bolt ... including, without limitation, bows, crossbows, and guns.\" (18-306); 18-307 bans discharging any firearm within the city.",
+  "sources": [
+   "https://library.municode.com/mi/farmington_hills/codes/code_of_ordinances?nodeId=PTIICOOR_CH18OF_ARTVIIOFAGPUSA_DIV2FI_S18-306DE",
+   "https://www.fhgov.com/media/zmipdil4/cc-minutes-4-28-2025-approved.pdf",
+   "https://www.archerywire.com/releases/269389/",
+   "https://patch.com/michigan/farmington-mi/bow-and-arrow-use-now-restricted-in-farmington-hills"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Farmington|city": {
+  "status": "not_allowed",
+  "summary": "The City of Farmington bans firing a bow and arrow anywhere in the city except for self-defense, law enforcement, or at a council-approved range. Bowhunting deer is not allowed. The city joined the 2026 regional deer cull with Farmington Hills and Southfield, but that uses USDA sharpshooters, not public hunters.",
+  "conditions": [
+   "Only exceptions: lawful self-defense, law enforcement, or a duly established range approved by city council"
+  ],
+  "areas_note": "Applies citywide.",
+  "ordinance": "Code of Ordinances Ch. 20, Offenses Against Public Safety, Sec. 20-228 Discharging in the City (amended by Ord. C-810-2023, adopted 9-18-2023)",
+  "quote": "Sec. 20-228 \"prohibits the discharge or a firearm, air rifle, air pistol or bow and arrow in the city\" except self-defense, law enforcement, or an approved range.",
+  "sources": [
+   "https://farmgov.com/media/d1xp4vh4/9182023-_230918-1.pdf",
+   "https://www.michiganpublic.org/public-safety/2025-05-05/states-first-regional-deer-cull-could-be-approved-this-week-involving-three-cities-in-se-mich"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Novi|city": {
+  "status": "not_allowed",
+  "summary": "Novi bans firing an arrow from a bow anywhere in the city. The old police-chief hunting permit (60-day bow/shotgun permits) was removed in 2012, so there is no legal way to bowhunt deer in the City of Novi.",
+  "conditions": [
+   "Only exception for bows: licensed archery ranges",
+   "Carrying/using a bow outside your own home is also restricted by 22-129(a)(1), with range and transport exceptions"
+  ],
+  "areas_note": "Applies citywide.",
+  "ordinance": "Code of Ordinances Ch. 22, Art. VI, Div. 2, Sec. 22-129 Possession of dangerous or deadly weapons (Ord. 12-23.28, 9-24-2012)",
+  "quote": "Unlawful to \"Discharge a pistol or other firearm, or fire or launch a projectile from a bow or similar device, within the jurisdiction of the City of Novi.\"",
+  "sources": [
+   "https://library.municode.com/mi/novi/codes/code_of_ordinances?nodeId=PTIICOOR_CH22OF_ARTVIOFAGPUSA_DIV2WE_S22-129PODADEWETRFI",
+   "https://cityofnovi.org/Novi/Minutes/Council/2012/120924/2-Ordinance12-2328toamendCityCodeofOrdinancesChapter22.pdf",
+   "https://patch.com/michigan/novi/novi-outlaws-hunting-in-city"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Novi|township": {
+  "status": "unknown",
+  "previous_status": "unknown",
+  "verdict": "confirmed",
+  "summary": "Novi Township is a tiny general-law township (one subdivision, Brookland Farms, surrounded by the City of Novi). No ordinances are published online and no DNR hunting control exists for it, so its local rules could not be checked.",
+  "conditions": [
+   "Treat as off-limits unless the township confirms otherwise; it is essentially all residential lots"
+  ],
+  "areas_note": "Single residential subdivision; effectively no huntable ground. Do not confuse with the City of Novi (citywide bow ban).",
+  "ordinance": "None found online",
+  "quote": "",
+  "definition_quote": "",
+  "searched_terms": "Web searches for Novi Township ordinances/hunting/firearms/discharge; DNR Oakland County local controls list (no Novi entry). No online code exists.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Novi_Township,_Michigan",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "Novi Township has no website; the Michigan Townships Association directory lists the clerk. Not the City of Novi.",
+  "open_question": "Does Novi Township have any weapons-discharge or hunting ordinance? (Practically irrelevant: no huntable land.)",
+  "confidence": "low",
+  "checked": "2026-12-22"
+ },
+ "Wixom|city": {
+  "status": "unknown",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Unclear: treat as no until the city confirms. Wixom's hunting section (9.40.060, 2011) allows bowhunting on parcels of 15+ acres with written owner permission, but its animal section (6.04.050, 2005) says no person except a public or peace officer shall injure, kill or capture any wild animal. The two conflict and only the city can say which controls.",
+  "conditions": [
+   "Parcel must be 15 acres or larger (9.40.060(A))",
+   "Carry written permission signed and dated by the owner of record, dated within 3 months of the hunt, unless you are the owner (9.40.060(C))",
+   "No bow discharge or hunting within 450 ft of ANY building or adjoining land without written permission of the owner and occupant of that safety zone (9.40.060(D)) - this is the city's own rule and it applies to bows",
+   "No bows at all (even possession) in city parks/recreation areas (12.12.070) and no hunting in parks (12.12.050(M))",
+   "No weapons, arrows or projectile devices on the CW2 / Michigan Air Line trailway (12.18.060)",
+   "CAUTION: 6.04.050(C) says no person except a public/peace officer shall injure, kill or capture any wild animal; the city's definition of wild animal covers deer. The newer, specific hunting section (2011) should control over this general 2005 animal-control rule, but confirm with the city"
+  ],
+  "areas_note": "Citywide rule; only parcels of 15+ acres qualify, and the 450-ft no-shoot buffer from any building or adjoining land (unless written permission) removes most of each parcel. All city parks and the Air Line trailway are closed.",
+  "ordinance": "Wixom Municipal Code 9.40.010, 9.40.060 (Ord. 2011-09, 3-8-2011); 6.04.030 and 6.04.050(C) (Ord. 05-04, 2005); 12.12.050(M), 12.12.070 (Ord. 2016-07); 12.18.060",
+  "quote": "No person, except a public officer or peace officer acting in his official capacity, shall injure, kill or capture any wild animal (6.04.050)",
+  "definition_quote": "No firearm/weapon definition in Title 9. 6.04.050(C): \"No person, except a public officer or peace officer..., shall injure, kill or capture any wild animal\"",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code (1,684 sections, version May 8, 2025, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, wildlife, weapon, park",
+  "sources": [
+   "https://library.municode.com/mi/wixom/codes/code_of_ordinances?nodeId=TIT9PUPEWE_CH9.40FI",
+   "https://library.municode.com/mi/wixom/codes/code_of_ordinances?nodeId=TIT6AN",
+   "https://library.municode.com/mi/wixom/codes/code_of_ordinances?nodeId=TIT12STSIPUPL",
+   "https://www.wixomgov.org/departments/police-department"
+  ],
+  "contact": "Wixom City Clerk, clerkadmin@wixomgov.org (from wixomgov.org via search; confirm the phone number on wixomgov.org)",
+  "open_question": "Ask the Wixom clerk: does Sec. 6.04.050 stop a licensed hunter from bowhunting deer under Sec. 9.40.060 on 15+ acres with written permission?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Walled Lake|city": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No city rule bans bowhunting on private land. The gun-discharge ban only covers guns (the city's 'firearm' definition is explosives, gas or air). Bows and hunting are banned in city parks and on the Air Line Trailway.",
+  "conditions": [
+   "No hunting and no bows (possession) in city parks/recreation areas (54-1(10), 54-4)",
+   "No hunting/trapping and no arrows or projectile devices on the Michigan Air Line Trailway (54-48, 54-50)",
+   "Landowner permission needed (state law); most of the city is small built-up lots"
+  ],
+  "areas_note": "Excluded: all city parks/recreation areas and the Michigan Air Line Trailway corridor. No other city closures.",
+  "ordinance": "Code Ch. 50 Art. VII Secs. 50-226, 50-227; Ch. 54 Secs. 54-1, 54-4, 54-48, 54-50",
+  "quote": "\"Firearm means any weapon from which a dangerous bullet, shot or other projectile may be propelled by means of explosives, gas or air\" (50-226)",
+  "definition_quote": "50-226: firearm = projectile propelled \"by means of explosives, gas or air ... but not including the BB gun\" (no springs/mechanical device wording, so a bow is not a firearm here)",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code incl. zoning (1,841 sections, version Sep 11, 2026, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot, discharge",
+  "sources": [
+   "https://library.municode.com/mi/walled_lake/codes/code_of_ordinances?nodeId=PTIICOOR_CH50OFMIPR",
+   "https://library.municode.com/mi/walled_lake/codes/code_of_ordinances?nodeId=PTIICOOR_CH54PARE",
+   "https://walledlake.us/index.php/departments/city-clerk"
+  ],
+  "contact": "Walled Lake City Clerk, 248-624-4847 (1499 E. West Maple Rd)",
+  "open_question": "None in the code. Practically, few parcels are large enough to hunt safely and legally; get the landowner's written permission.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Wolverine Lake|village": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No village rule bans bowhunting on private land. The village's discharge ban covers 'firearms', which it defines as guns and air guns only. Bows that can't be safely controlled are barred in village parks.",
+  "conditions": [
+   "Village parks: no bows and arrows that cannot be controlled safely (1066.02(h))",
+   "Landowner permission needed (state law); almost all of the village is small lakefront/residential lots"
+  ],
+  "areas_note": "Village parks excluded. No other village closures found.",
+  "ordinance": "Codified Ordinances Ch. 692 (692.01 firearm defined, 692.02 discharge of firearms); 1066.02(h) parks; 440.08 snowmobile/ATV",
+  "quote": "\"the word 'firearm' shall include any type of shotgun, rifle, revolver, automatic pistol and air rifle or pistol\" (692.01)",
+  "definition_quote": "692.01: firearm = shotgun, rifle, revolver, automatic pistol, air rifle or pistol fired by compressed air, gas or high-pressure pump (no bows)",
+  "searched_terms": "American Legal full-code keyword searches (2026 S-22, current): bow, bows, arrow, arrows, archery, crossbow, hunt, hunting, hunted, missile, projectile, deer, weapon, kill, killing, wild, wildlife, shoot, shooting, discharge, springs, game",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/wolverinelake/latest/wolverinelake_mi/0-0-0-13600",
+   "https://codelibrary.amlegal.com/codes/wolverinelake/latest/overview"
+  ],
+  "contact": "Village of Wolverine Lake offices, 425 Glengary Rd (phone  per third-party directory; not confirmed on an official site) (use the number on the official website)",
+  "open_question": "Could not confirm the village office phone on an official site. No code question remaining.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Commerce|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in most of Commerce Township but banned in four mapped zones, on all township-owned/leased land, and on the Air Line Trailway. One more zone (Sec. 28-404) limits guns only.",
+  "conditions": [
+   "No bow hunting inside the four closed zones in areas_note (28-400 to 28-403)",
+   "No bows (even possession) and no hunting on township owned, leased or controlled lands (34-52(j), (l))",
+   "No hunting and no arrows/projectile devices on the Michigan Air Line Trailway (39-22, 39-24)",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "Bow hunting BANNED in: (1) Sec. 28-402 / R317.163.24, parts of sections 1-3 and 10-14: from Bogie Lake Rd at the north township line, east along the north line to the east township line, south to Richardson Rd, west on Richardson to Newton Rd, north on Newton to the Sec. 11/14 line, west to S. Commerce Rd, north on S. Commerce to Commerce Rd, west on Commerce/Sleeth Rd to the eighth line of NW 1/4 Sec. 10, north to Commerce Rd, east to Bogie Lake Rd, north to start. (2) Sec. 28-401 / R317.163.5, parts of sections 9, 10, 15, 16: bounded east by S. Commerce Rd, south and west by Oakley Park, Benstein and Bass Lake Rds, north by Sleeth and Commerce Rds (except state land in SW 1/4 of SW 1/4 Sec. 9 and NW 1/4 of NW 1/4 Sec. 16). (3) Sec. 28-400 / R317.163.4: all of Section 7, SW 1/4 and W 1/2 of SE 1/4 of Section 6, and Section 8 west of the Detroit Edison power line. (4) Sec. 28-403 / HC-63-07-001 (Twin Sun Lakes): north half of Section 28 within the township. Sec. 28-404 (parts of secs 16 and 21: Bass Lake/Benstein/Glengary Rds) restricts firearms only. Also closed to bows: all township-owned parks/land and the Air Line Trailway.",
+  "ordinance": "Code Ch. 28 Art. XII Secs. 28-400 to 28-404; Ch. 34 Sec. 34-52(j),(l); Ch. 39 Secs. 39-22, 39-24",
+  "quote": "\"It shall be unlawful for any person to possess or use upon township owned, leased and controlled lands bows and arrows.\" (34-52(j))",
+  "definition_quote": "No township firearm/weapon definition and no general discharge ban found.",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code (1,021 sections, version Oct 1, 2026, current; the separate zoning ordinance is not in this code) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot, firearm, weapon, discharge",
+  "sources": [
+   "https://library.municode.com/mi/commerce_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH28OF_ARTXIIHU",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting",
+   "https://commercetwp.com/departments/clerk"
+  ],
+  "contact": "Commerce Township Clerk, 248-960-7020 (main 248-624-0110), 2009 Township Dr",
+  "open_question": "None on the zones. Proud Lake Recreation Area land follows DNR rules. Hunting is also banned on all township-owned or leased land (Sec. 34-52(l)) and on the Air Line Trailway; only township parks are cut out on the map, so check land ownership.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Lyon|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed on rural land in Lyon Township, but the township's discharge limits almost certainly cover bows: its 'firearm' definition includes anything that shoots a projectile by springs, levers or other mechanical device. So no shooting in subdivisions/condos, within 150 yards of an occupied building or school without permission, or across roads.",
+  "conditions": [
+   "No discharge within 150 yards (450 ft) of an occupied building, dwelling or farm building without written permission of the owner, renter or occupant (26-308(1))",
+   "No discharge anywhere inside a condominium development or platted subdivision (26-308(2))",
+   "No discharge within 150 yards of public or private school property (26-308(3))",
+   "No discharge upon or across any public road or township-approved private road (26-308(4))",
+   "Township parks: no bows or crossbows, no hunting (30-38, 30-40)",
+   "No firearm/weapon use while under the influence (26-303)"
+  ],
+  "areas_note": "Excluded: all platted subdivisions and condominium developments, land within 150 yards of schools, within 150 yards of occupied buildings (unless written permission), and township parks. Rural unplatted parcels are open subject to these limits.",
+  "ordinance": "Code Ch. 26 Art. VI Div. 2 Weapons: Secs. 26-300, 26-303, 26-308 (Ord. 08-13, 12-2-2013); Ch. 30 Secs. 30-38, 30-40",
+  "quote": "\"It shall be unlawful to discharge a firearm or weapon: ... (2) Within a condominium or platted subdivision.\" (26-308)",
+  "definition_quote": "26-300(a): Firearm = device propelling a missile or projectile \"by means of explosives, compressed air or gas, or by any means of springs, levers or other mechanical device.\" (b) Weapon \"does not mean a bow and arrow with a pull strength of 100 pounds or less\" - but the firearm definition still reaches a bow.",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code incl. zoning (1,530 sections, version Oct 28, 2026, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot",
+  "sources": [
+   "https://library.municode.com/mi/lyon_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH26OF_ARTVIOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/lyon_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH30PARE"
+  ],
+  "contact": "Lyon Township Hall, 248-437-2240 (58000 Grand River, New Hudson)",
+  "open_question": "Ask the township to confirm it treats a bow as a 'firearm' under 26-300(a) for the 26-308 limits (safest to assume yes).",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "South Lyon|city": {
+  "status": "not_allowed",
+  "previous_status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "South Lyon bans discharging any 'firearm' in the city unless the director of public safety approves the time and place, and the city's firearm definition expressly includes devices that shoot by springs, levers or other mechanical means, which covers a bow.",
+  "conditions": [
+   "Only exception: times and locations designated and approved by the director of public safety"
+  ],
+  "areas_note": "Applies citywide.",
+  "ordinance": "City Code Ch. 58: Sec. 58-3 (definitions) and Sec. 58-86 (Discharge of firearms)",
+  "quote": "\"It shall be unlawful to discharge any firearm within the City of South Lyon except at such times and locations as have been designated and approved by the director of public safety.\" (58-86)",
+  "definition_quote": "58-3: \"Firearm shall mean any weapon or device from which is propelled any missile, projectile ... by means of springs, levers, or other mechanical device.\"",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code incl. zoning (1,630 sections, version Jul 27, 2026, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot, discharge",
+  "sources": [
+   "https://library.municode.com/mi/south_lyon/codes/code_of_ordinances?nodeId=CICO_CH58OFMIPR_ARTIINGE",
+   "https://library.municode.com/mi/south_lyon/codes/code_of_ordinances?nodeId=CICO_CH58OFMIPR_ARTIIOFAGPUPE_DIV2DIPE_S58-86DIFI",
+   "https://www.southlyonmi.org/departments/police_department/contact.php"
+  ],
+  "contact": "South Lyon Police (non-emergency/dispatch), 248-347-6406; station 248-437-1773 (219 Whipple St)",
+  "open_question": "Only route would be written approval from the director of public safety; not worth relying on without it.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Milford|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in Milford Township except inside Kensington Metropark. The township's other rules (150-yard safety zone, no rifles, firearm-only closures) apply to guns, not bows.",
+  "conditions": [
+   "No bow hunting or bow discharge inside Kensington Metropark, and no bows in the park without HCMA written permission (18-245(a), 20-138, 20-152(c)); only HCMA-run deer culls",
+   "Camp Dearborn: no weapons; treat as closed",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "Bow closed: Kensington Metropark (posted boundaries; parts of sections 9, 10, 16, 20-22, 28-30, 33 and all of sections 31 and 32, southeast corner along Kent Lake/I-96) and Camp Dearborn. Firearm-only closures in sections 1, 2, 4, 5, 8-11, 14-17, 20-23, 29, 30 and the township-wide 150-yard firearm safety zone do not restrict bows.",
+  "ordinance": "Code Ch. 18 Art. VII Div. 2 Hunting, Secs. 18-245 to 18-249; Ch. 20 Secs. 20-47 (Camp Dearborn), 20-138 (Ord. 238, 6-18-2025), 20-152",
+  "quote": "\"hunting ... with a firearm or bow and arrow, or the discharge of a firearm or bow is prohibited within the defined and posted boundaries of ... Kensington Metropolitan Park\" (18-245(a))",
+  "definition_quote": "No township firearm/weapon definition; 18-248 (150 yards) says 'firearm' only.",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code incl. zoning (1,068 sections, version Oct 22, 2026, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot, firearm, weapon",
+  "sources": [
+   "https://library.municode.com/mi/milford_charter_township_/codes/code_of_ordinances?nodeId=COOR_CH18OF_ARTVIIOFAGPUSA_DIV2HU",
+   "https://library.municode.com/mi/milford_charter_township_/codes/code_of_ordinances?nodeId=COOR_CH20PARE",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "Milford Township Hall, 248-685-8731 (1100 Atlantic St)",
+  "open_question": "None in the code.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Milford|village": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No village rule bans bowhunting on private land. The village bans 'firearms as defined by statute' (Michigan's statute covers guns, not bows), and bans hunting in village parks. Most of the village is dense housing.",
+  "conditions": [
+   "No hunting or killing wild animals in village parks (54-11); no firearms in parks (54-16)",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "Village parks excluded. No other village closures.",
+  "ordinance": "Code Ch. 50 Art. VII Sec. 50-206; Ch. 54 Secs. 54-11, 54-16",
+  "quote": "\"The use or discharge of any and all firearms as defined by statute within the village is hereby prohibited, except that shotguns only may be used...\" (50-206(a))",
+  "definition_quote": "Uses the state statute definition (MCL 750.222: projectile propelled by explosive, gas or air) - a bow is not included.",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code (1,447 sections, version Sep 25, 2026, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot",
+  "sources": [
+   "https://library.municode.com/mi/milford/codes/code_of_ordinances?nodeId=PTIICOOR_CH50OFMIPR_ARTVIIOFAGPUSA_S50-206DIFISHRA",
+   "https://library.municode.com/mi/milford/codes/code_of_ordinances?nodeId=PTIICOOR_CH54PARE"
+  ],
+  "contact": "Village of Milford offices,  (1100 Atlantic St; number from directory listings, not confirmed on official site) (use the number on the official website)",
+  "open_question": "Confirm the village office phone. No code question.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "White Lake|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in most of White Lake Township but banned in three mapped zones (township center along M-59, Oxbow/Elizabeth/Union Lake area, and Hilltop Dr/Huron River area) and in Indian Springs Metropark. The township's own map says only green-shaded parcels are open, so confirm with the township before hunting.",
+  "conditions": [
+   "No bow hunting inside the three bow-closed zones in areas_note (26-203(a)-(c))",
+   "No bows/arrows/crossbows (even possession) in Indian Springs Metropark (28-21(c))",
+   "Township Hunting Area Control Map says 'Areas marked in Green are the only areas where hunting is permitted' - this is a map note, not ordinance text, but treat it as the township's position",
+   "2023 township request to the DNR to close township properties (offices/Hawley Park, Civic Center, library, Stanley, Bloomer, Hidden Pines, Vetter parks, Fisk Farm, fire stations, water towers) was approved by the board 1/17/2023; no DNR rule adopting it appears on the DNR Oakland list, so not in effect as far as found - but stay off township property anyway",
+   "Landowner permission needed (state law)"
+  ],
+  "areas_note": "Bow hunting BANNED in: (a) Sec. 26-203(a) / R317.163.13, parts of sections 21, 28, 29: from the east line of Sec. 21 at M-59 (Highland Rd) west on M-59 to Sunset St, south to Biscayne Ave, west to Bogie Lake Rd, south on Bogie Lake Rd to the centerline of Sec. 29, east along the centerlines of Secs. 29 and 28 to the east line of Sec. 28, north to start. (b) Sec. 26-203(b) / R317.163.15, parts of sections 26, 27, 34, 35: from Union Lake Rd and Elizabeth Lake Rd, west on Elizabeth Lake Rd to Oxbow Lake Rd, south to Cedar Island Rd, southeast to Round Lake Rd, north on Round Lake/Farnsworth Rd to Union Lake Rd, northwest on Union Lake Rd to start. (c) Sec. 26-203(c) / R317.163.14, parts of sections 23 and 24: M-59 at the Huron River, west on M-59 to Hilltop Dr, southeast on Hilltop to its end, south to Oxbow Lake shore, along the shore to the Huron River, then along the river back to M-59. Also Indian Springs Metropark. Firearm-only closures (26-203(d)-(j): Ormond/England Beach/Ridge Rd area, Oxbow, Bogie, Cooley, Pontiac and Round Lakes) do not restrict bows.",
+  "ordinance": "Code Ch. 26 Art. VII Div. 2, Secs. 26-202, 26-203 (Ord. No. 63, 1970, as amended 1974, 1978, 1988); Ch. 28 Art. II Secs. 28-21, 28-29 (Metropark)",
+  "quote": "\"Hunting for any wild animal or wild bird with a firearm or bow and arrow or the discharge of a firearm is prohibited in those parts of sections 21, 28 and 29...\" (26-203(a))",
+  "definition_quote": "No township firearm/weapon definition and no township-wide discharge rule found.",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code (893 sections, version May 1, 2024 - the newest online) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot; checked 2023-2026 board minutes/synopses for hunting or weapons amendments (none found; 2025 amendments were chapters 8, 14, 32, 34)",
+  "sources": [
+   "https://library.municode.com/mi/white_lake_chrtr_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH26OF_ARTVIIOFAGPUSA_DIV2HUDIFIBOAR",
+   "https://mccmeetingspublic.blob.core.usgovcloudapi.net/whitelakmi-meet-37bca6390b664884acf5f4c781da300d/ITEM-Attachment-001-2eed93802615450bb0be37d7013c7d5a.pdf",
+   "https://mccmeetingspublic.blob.core.usgovcloudapi.net/whitelakmi-meet-2939df85601d42a3af342108136dfcf0/ITEM-Attachment-001-09a7aedf35a14e4fa8b3a8dc87c9a471.pdf",
+   "https://www.whitelaketwp.com/sites/default/files/fileattachments/township_board/meeting/24408/synopsis_01-17-23_reg.pdf",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "White Lake Township Police, 248-698-4400; Township Hall 248-698-3300 (7525 Highland Rd)",
+  "open_question": "Ask the township: (1) is hunting really limited to the green parcels on its Hunting Area Control Map, or is the map just a guide? (2) Did the DNR ever act on Resolution 23-002 to close township properties? (3) Any 2024-2026 code changes not yet online (online code is dated May 1, 2024).",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Northville|city": {
+  "status": "not_allowed",
+  "previous_status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "The City of Northville bans shooting a bow and arrow on any public or private property (except backyard target practice that stays on the parcel or an enclosed range) and bans carrying any weapon for hunting anywhere in the city.",
+  "conditions": [
+   "Hunting ban applies citywide (54-186)",
+   "Bow discharge allowed only in an enclosed practice facility, or outdoors on private property by/under an adult with owner permission, with no projectile leaving the parcel (54-183(c)(7),(8)) - this is for target practice, not hunting"
+  ],
+  "areas_note": "Applies citywide (Oakland and Wayne County portions). Northville Charter Township is a separate municipality.",
+  "ordinance": "Code Ch. 54 Art. VI Div. 1: Secs. 54-183 and 54-186 (Ord. 05-18-15b, 6-1-2015)",
+  "quote": "\"it shall be unlawful for any person, to fire or discharge a firearm, bow and arrow, or sling shot, in or across any public or private property within the city.\" (54-183(b))",
+  "definition_quote": "54-183(a): firearm = revolver, pistol, shotgun, rifle, air rifle, paintball gun or similar device; bows are named separately in 54-183(b).",
+  "searched_terms": "Downloaded and searched the ENTIRE Municode code (1,255 sections, version May 7, 2025, current) for bow, arrow, archery, crossbow, hunt, missile, projectile, spring, dangerous weapon, deer, kill, wild animal, shoot",
+  "sources": [
+   "https://library.municode.com/mi/northville/codes/code_of_ordinances?nodeId=COOR_CH54OFMIPR_ARTVIOFAGPUSA_DIV1GE_S54-183FI",
+   "https://northvillemi.hosted.civiclive.com/services/police_department"
+  ],
+  "contact": "Northville City Police dispatch, 248-349-1234",
+  "open_question": "None; 54-186 says 'gun, weapon or firearm' and a hunting bow is a weapon, and 54-183(b) separately bans bow discharge except target practice.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Waterford|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal in Waterford, and the code says so outright. But the township has its own bow rules: a 450 ft safety zone around occupied buildings and hunter orange during firearm deer season, and no bows at all in township parks.",
+  "conditions": [
+   "No bow hunting or shooting within 450 ft of an occupied dwelling, house, cabin, residence, barn or farm building without written permission of the owner/occupant (township rule, applies to bows)",
+   "Wear hunter orange (hat, cap, vest, jacket or rain gear, outermost, visible all sides) for the entire firearm deer season, even with a bow",
+   "No bows/crossbows (no possession either) in any township park unless a Board-sanctioned hunt",
+   "No careless/heedless weapon use (11-330); 'weapon' includes bows",
+   "Landowner permission and state DNR rules"
+  ],
+  "areas_note": "Private land township-wide subject to the conditions; banned in township parks. Gun hunting banned except on state land.",
+  "ordinance": "Ch. 11, Art. VII, Div. 2: Sec. 11-316 Definitions; 11-317(3) bow hunting exception; 11-330 Careless handling; 11-331 Firearm hunting restricted; 11-333 Bow and arrow hunting requirements; 11-334 Weapons in parks; 11-335 No hunting in parks",
+  "quote": "nothing in this section shall prohibit hunting with a bow and arrow within the Township, subject to the limitations contained in Section 11-334 and 11-335.",
+  "definition_quote": "Firearm: propelled 'by using explosives, gas or air'. Weapon: propels 'arrows or projectiles ... by means of any propellant, gas, spring action, or compressed air.'",
+  "searched_terms": "Whole code (1,540 sections) on Municode, Republication codified through Ord. No. 2025-002 (Sep 8, 2025), online Dec 21, 2026; plus township Ch. 11 PDF. Same term list as Bloomfield.",
+  "sources": [
+   "https://library.municode.com/mi/waterford_chrtr_township,_(oakland_co.)/codes/code_of_ordinances",
+   "https://www.waterfordmi.gov/DocumentCenter/View/286/Chapter-11-PDF"
+  ],
+  "contact": "Waterford Township main 248-674-3111",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Independence|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal on private land in Independence Township. All township hunting closures are firearm-only (center-fire rifle ban everywhere, plus gun-closed zones); nothing restricts bows outside township parks.",
+  "conditions": [
+   "No hunting of any kind in a township park; archery shooting only in designated park areas",
+   "Landowner permission and state DNR rules",
+   "Township has no local bow distance rule; state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Gun-closed zone (Sec. 34-258(b)) is firearm-only, so bows are still OK there. City of the Village of Clarkston inside the township is separate and bans hunting. The 2017 draft hunting rewrite was never codified.",
+  "ordinance": "Sec. 34-258 Areas closed (firearms); Sec. 34-25 Hunting in parks; Sec. 34-33(b) archery in parks; Ch. 30 Offenses (firearm-only rules)",
+  "quote": "No person shall hunt in a park, nor shall any person discharge any firearm, airgun, or spring-propelled gun in a park. (34-25)",
+  "definition_quote": "No code-wide firearm definition including bows found.",
+  "searched_terms": "Whole code (1,189 sections) on Municode, Supp. 14 codified through Ord. No. 2024-34-001 (eff. June 5, 2024), online Feb 18, 2025. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/independence_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=CO_CH34PARE_ARTIVHU",
+   "https://library.municode.com/mi/independence_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=CO_CH30OF"
+  ],
+  "contact": "Independence Township main (248) 625-5111",
+  "open_question": "Code is current only through June 2024; ask the clerk whether any hunting/weapons ordinance passed since (the 2017 rewrite idea).",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Clarkston|city": {
+  "status": "not_allowed",
+  "summary": "No hunting of any kind inside Clarkston city limits. The city defines 'firearm' to include a bow and arrow and bans hunting in the city.",
+  "conditions": [],
+  "areas_note": "Applies to the whole city (the small downtown Clarkston area surrounded by Independence Township).",
+  "ordinance": "Clarkston Code Title XIII, Ch. 138 Firearms, Hunting and Weapons: Sec. 138.01 Definitions; Sec. 138.02 Hunting within city",
+  "quote": "FIREARM. A pistol, shotgun, rifle, air rifle, BB gun, slingshot, spear and/or bow and arrow. ... No person shall hunt ... within the city.",
+  "sources": [
+   "https://www.villageofclarkston.org/Documents/Document%20Center/City%20Documents/Code%20of%20Ordinances/Title%20XIII%20General%20Offenses.pdf",
+   "https://www.villageofclarkston.org/document_center/index.php"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Springfield|charter township": {
+  "status": "conditional",
+  "previous_status": "allowed",
+  "verdict": "changed",
+  "summary": "Bow hunting is legal on private land in Springfield Township, but the township's own ordinance makes the 150-yard (450 ft) safety zone apply to ALL hunting, not just guns. So bow hunting within 450 ft of any occupied building needs the owner's written permission.",
+  "conditions": [
+   "Township rule: do not hunt (any method, including bow) within 150 yards/450 ft of an occupied building, dwelling, house, residence, cabin, barn or farm building without written permission of the owner, renter or occupant",
+   "Township parks: no shooting a bow except in hunting season on park land open to hunting; no hunting except on lands designated for hunting",
+   "Indian Springs Metropark: no possession of bows, arrows or crossbows",
+   "Landowner permission and state DNR rules"
+  ],
+  "areas_note": "Private land township-wide subject to the 450 ft rule. Shiawassee Basin township property is open to lawful hunting (Sec. 24-119).",
+  "ordinance": "Sec. 22-192(2) Discharge of firearm near buildings (hunting clause); Ch. 24 Art. II Div. 4 Secs. 24-116 to 24-119 (parks); Sec. 24-172(c) (Metropark)",
+  "quote": "An individual shall not hunt, as that term is defined in MCL 324.43505, within 150 yards of an occupied building ... without obtaining the written permission",
+  "definition_quote": "22-192(3): firearm means a weapon that expels a projectile 'by the action of an explosive or gas' (bows not firearms, but 22-192(2) covers all hunting).",
+  "searched_terms": "Whole code (972 sections) on Municode, Supp. 14 codified through Ord. No. 2025(3) (Feb 12, 2026), online Apr 23, 2026. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/springfield_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH22OF",
+   "https://library.municode.com/mi/springfield_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH24PARE"
+  ],
+  "contact": "Springfield Township main 248-846-6500",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Brandon|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal on private land in Brandon Township. The only township hunting rules close two lakes to firearms; nothing restricts bows outside township parks.",
+  "conditions": [
+   "No discharging bows, arrows or crossbows in township parks",
+   "Landowner permission and state DNR rules",
+   "No local bow distance rule; state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Bald Eagle Lake and part of Lake Louise (plus 450 ft of shore) are closed to FIREARMS only. The Village of Ortonville inside the township has its own rules.",
+  "ordinance": "Sec. 28-285 Hunting rules (firearms); Secs. 28-288, 28-289 (firearms); Sec. 32-21(14) parks",
+  "quote": "(14) Discharging any firearm, air gun, slingshot, trap or spring propelled gun, bows and arrows, and cross bows. (prohibited in all parks, 32-21)",
+  "definition_quote": "No code-wide firearm definition including bows.",
+  "searched_terms": "Whole code (1,073 sections) on Municode, Supp. 5 codified through Ord. No. 203-25 (Feb 3, 2025), online June 25, 2025. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/brandon_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH28OF_ARTVIOFAGPUSA_DIV2WE_S28-285HURURE",
+   "https://library.municode.com/mi/brandon_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH32PARE"
+  ],
+  "contact": "Brandon Township Clerk (248) 627-2851; Sheriff Brandon substation non-emergency (248) 627-4911",
+  "open_question": "Code current through Feb 2025 only.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Ortonville|village": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "The village bans firing guns, not bows, and in 2007 and later the council chose to keep allowing bow hunting. But hunting is banned in the Ortonville Wildlife Preservation Park and on village property, and the village manager says only one or two small private parcels can meet the 450 ft rule.",
+  "conditions": [
+   "Private land only, with landowner permission",
+   "No hunting of any type in Ortonville Wildlife Preservation Park (Ord. 74, 2019) or on village-owned property",
+   "Village defers to the DNR 450 ft safety zone; manager says only 1-2 parcels qualify",
+   "No firearms (village ban)"
+  ],
+  "areas_note": "Treat as closed unless you have a specific large private parcel and confirm with the village.",
+  "ordinance": "Code Ch. 132 Weapons, Sec. 132.01; Ch. 92 Parks, Sec. 92.05(C)(14) and 92.05(D)(3) (Ord. No. 74, Dec 16, 2019)",
+  "quote": "No hunting of any type shall be allowed in the Park. (92.05(D)(3)); 132.01 bans firing 'any gun ... revolver ... pistol ... cartridge'",
+  "definition_quote": "No firearm/weapon definition; 132.01 lists guns, revolvers, pistols, cartridges only.",
+  "searched_terms": "Full 2014 code PDF (S-3 supplement, current through Ord. 69, Oct 10, 2011) text-searched for bow, arrow, archery, crossbow, hunt, missile, projectile, slingshot, deer, firearm, weapon, gun, discharge, wildlife; village document center searched 'hunting' and 'weapons' (2009-2024 packets); Ord. 74 (2019) read.",
+  "sources": [
+   "https://ortonvillevillagemi.documents-on-demand.com/document/57460649-20f5-e611-80be-001fbc00ed85/ortonville-codeof-ordinances-Full2014%20(1).PDF",
+   "https://ortonvillevillagemi.documents-on-demand.com/Document/bd7336bf-426a-eb11-a329-000c29a59557/Wildlife%20Preservation%20Park%2012.16.2019.%20No.%2074.pdf",
+   "https://ortonvillevillagemi.documents-on-demand.com/Document/f68a07cd-8447-ea11-a2e6-000c29a59557/enews-02042020%20Parks%20and%20Recreation%20Ordinance%20Amendment.pdf",
+   "https://thecitizenonline.com/?p=99838 (search summary)",
+   "https://thecitizenonline.com/?p=57720 (search summary)"
+  ],
+  "contact": "Village of Ortonville office (248) 627-4976 (Mon-Thu)",
+  "open_question": "Online code is a 2014 compilation; ask the village office whether any weapons/hunting ordinance passed after 2011 besides Ord. 74, and whether a specific parcel is OK.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Oxford|charter township": {
+  "status": "conditional",
+  "previous_status": "allowed",
+  "verdict": "changed",
+  "summary": "Bow hunting is legal on private land in Oxford Township, but the township ordinance applies the 150-yard (450 ft) safety zone to all hunting, not just guns. Bow hunting within 450 ft of an occupied building needs written permission.",
+  "conditions": [
+   "Township rule: do not hunt (any method) within 150 yards/450 ft of an occupied building, dwelling, house, residence, cabin, barn or farm building without written permission of the owner, renter or occupant",
+   "Carry your hunting license when carrying a bow or crossbow in areas frequented by wild animals",
+   "No bows/crossbows in township parks except the park's archery tournament; no hunting in parks",
+   "Landowner permission and state DNR rules"
+  ],
+  "areas_note": "State rule R317.163.2 bans waterfowl hunting (bow included) in parts of sections 26-29 and 33-35 west of M-24; not deer. Firearm-only closed area (Seymour Lake/Sanders/Drahner/Barr/Lakeville/Oxford Rd/Burdick) does not affect bows. Village of Oxford is separate.",
+  "ordinance": "Sec. 30-241(a) Hunting and discharge of firearms prohibitions; Sec. 30-242; Sec. 34-34 and 34-40 (parks)",
+  "quote": "A person shall not hunt or discharge a firearm within 150 yards of an occupied building ... without obtaining the written permission",
+  "definition_quote": "Sec. 30-1: firearm includes any weapon propelling a projectile 'by using explosives, gas, or air' (not bows).",
+  "searched_terms": "Whole code (887 sections) on Municode, Supp. 12 codified through Ord. of Dec 10, 2025, online Mar 12, 2026. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/oxford_charter_township,_(oakland_co.)/codes/code_of_ordinances",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "Oxford Township main (248) 628-9787; Clerk ext. 108",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Oxford|village": {
+  "status": "unknown",
+  "previous_status": "unknown",
+  "verdict": "confirmed",
+  "summary": "The village code has no rule against shooting bows (its old firearm rules were repealed in 2009). The only hunting rule, in the Parks chapter, bans hunting 'on any land or waters under the jurisdiction of the village', which most likely means village-owned land but could be read as the whole village.",
+  "conditions": [
+   "No hunting on village parks or village-owned land",
+   "Private land: unconfirmed; call before hunting",
+   "State law: landowner permission on private land. (The state 450 ft safety zone is for guns, not bows.)"
+  ],
+  "areas_note": "Sibling sections in the same chapter use 'properties administered by the jurisdiction of the village' for village-owned property, which supports the narrow reading.",
+  "ordinance": "Sec. 46-9 Hunting (Ch. 46 Parks and Recreation); Secs. 42-156 and 46-21 repealed 2009",
+  "quote": "No person shall hunt, trap, catch, wound, kill or molest any bird or animal on any land or waters under the jurisdiction of the village.",
+  "definition_quote": "No firearm/weapon definition in the code.",
+  "searched_terms": "Whole code (602 sections) on Municode, Supp. 16, online Oct 23, 2025. Same term list. The eCode360 'Village of Oxford' weapons page found in search is Oxford, NY, not Michigan.",
+  "sources": [
+   "https://library.municode.com/mi/oxford/codes/code_of_ordinances?nodeId=PTIICOOR_CH46PARE",
+   "https://library.municode.com/mi/oxford/codes/code_of_ordinances?nodeId=PTIICOOR_CH42OFMIPR",
+   "http://www.thevillageofoxford.org/"
+  ],
+  "contact": "Village of Oxford Clerk/Treasurer Vickie Hauff, 248-628-2543 (Mon-Thu), clerk@thevillageofoxford.org (from thevillageofoxford.org)",
+  "open_question": "Ask the village: does Sec. 46-9 apply only to village-owned parks/land, or to all land inside village limits? Is bow hunting on private land inside the village allowed?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Addison|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal in Addison Township. All township hunting closures are firearm-only, and the Watershed Preserve Park is open to archery deer hunting.",
+  "conditions": [
+   "Landowner permission and state DNR rules",
+   "Watershed Preserve Park: archery deer hunting in the regular archery season; no tree-piercing stands; no cutting shooting lanes",
+   "No local bow distance rule; state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Firearm-only closures (bows OK): parts of sections 26-28 around Lakeville Lake, section 31 (Bald Mountain), shot limits in section 32 and S 1/2 of section 30. Village of Leonard inside the township is separate.",
+  "ordinance": "Ch. 38 Art. VII Div. 2 Hunting (Secs. 38-251 to 38-253); Ch. 46 Art. II Watershed Preserve Park, Sec. 46-41",
+  "quote": "Hunting for any wild animal or wild bird with a firearm is prohibited in those parts of sections 26, 27, and 28 (38-251)",
+  "definition_quote": "No firearm definition including bows.",
+  "searched_terms": "Whole code (883 sections incl. zoning) on Municode, Supp. 20 codified through Ord. No. 25-12 (Nov 20, 2025), online Apr 23, 2026. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/addison_township,_(oakland_co.)/codes/code_of_ordinances",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "Addison Township main (248) 628-5409",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Leonard|village": {
+  "status": "conditional",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Found Leonard's full Code of Ordinances (adopted 2017, posted Sept 2022). It has no ban on discharging firearms or bows and no hunting ban anywhere except on the Polly Ann Trailway/safety paths. So bow hunting on private land appears legal, but the code online is from 2022 and the village is small and built-up.",
+  "conditions": [
+   "No hunting and no bow/firearm discharge on Polly Ann Trailway land or safety paths",
+   "Village parks (Leonard Nature Park, Hoffman Mill Park): no hunting rule written, but posted park rules may apply; avoid",
+   "Landowner permission and state DNR rules"
+  ],
+  "areas_note": "Polly Ann Trail runs through the village; stay off it and its right-of-way.",
+  "ordinance": "Code of Ordinances Ch. 39 Trailways, rule (i) Hunting & Weapons; Ch. 28 Offenses (Sec. 28.7, 28.13 parks: no weapons/hunting rule)",
+  "quote": "No person shall hunt, or discharge any firearm or weapon including, but not limited to, a bow or BB gun, within the Trailways land or Safety Paths.",
+  "definition_quote": "No firearm/weapon definition in the code.",
+  "searched_terms": "Full Code of Ordinances PDF ('2022-09-21 Complete Code', adopted Oct 9, 2017) text-searched for bow, arrow, archery, crossbow, hunt, missile, projectile, slingshot, deer, firearm, weapon, discharge, spring, wild. Village website has only 2022 minutes online.",
+  "sources": [
+   "https://www.villageofleonard.org/_files/ugd/f538ec_8df2101376db400cb97a3dce5e8ff936.pdf",
+   "https://www.villageofleonard.org/copy-of-permits-codes"
+  ],
+  "contact": "Village of Leonard office 248-628-7380 (villageofleonard@gmail.com)",
+  "open_question": "Ask the village: any weapons/hunting ordinance adopted after Sept 2022? Any rule against hunting in village parks?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Highland|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bow hunting on private land in Highland Township is not banned, but the township's 'firearm' definition covers anything shooting a projectile by 'springs, levers or other mechanical device', which clearly fits a crossbow and likely a bow. Treat the township's firearm rules as applying to you: stay 450 ft from homes you don't own and never shoot across a road or a neighbor's land.",
+  "conditions": [
+   "Do not shoot within 450 ft of a dwelling or occupied structure you do not own or occupy (no written-permission exception for this one)",
+   "Do not shoot within 450 ft of an area where people are usually present if it would alarm them",
+   "Never shoot upon or across a public road, or across adjacent property without the owner's written permission",
+   "No hunting by any means on township-owned property; no hunting in township parks",
+   "Landowner permission and state DNR rules"
+  ],
+  "areas_note": "State firearm closures around Harvey Lake Rd / M-59 / Duck Lake Rd / Wardlow Rd and Highland Lake use the state definition of firearm (bows not included); they are not in the township code.",
+  "ordinance": "Ch. 15 Art. VI Div. 2 Firearms: Secs. 15-182 to 15-188; Sec. 6-40 Hunting on township property; Sec. 16-35(d) parks",
+  "quote": "A violation of this division is presumed if a person discharges a firearm ... Within four hundred fifty (450) feet of a dwelling or occupied structure, which is not owned or occupied by the person (15-184)",
+  "definition_quote": "Firearm means any weapon or device from which is propelled any missile, projectile ... by means of explosives, compressed air or gas, or by means of springs, levers or other mechanical device. (15-182)",
+  "searched_terms": "Whole code (1,080 sections) on Municode, Supp. 6, online Oct 30, 2025. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/highland_charter_township/codes/code_of_ordinances?nodeId=CD_ORD_CH15OF_ARTVIOFAGPUSA_DIV2FI_S15-181PU",
+   "https://library.municode.com/mi/highland_charter_township/codes/code_of_ordinances?nodeId=CD_ORD_CH16PARE"
+  ],
+  "contact": "Highland Township main 248-887-3791",
+  "open_question": "Ask the township/sheriff whether a vertical bow counts as a 'firearm' under 15-182 (crossbow almost certainly does). Either way, following the 450 ft / no-road / no-neighbor rules keeps you safe. Hunting is banned on any township-owned property (Sec. 6-40); only parks are cut out on the map, so check land ownership.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Rose|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal on private land in Rose Township. The only township hunting closure is firearm-only (part of section 3 by Stiffs Pond); bows and hunting are banned only in township parks.",
+  "conditions": [
+   "No shooting a bow or hunting in township parks",
+   "Landowner permission and state DNR rules",
+   "No local bow distance rule; state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Firearm-only closure in section 3 between the railroads down to Stiffs Pond; bows OK there. Some special land uses (zoning 38-582) bar hunting on those sites.",
+  "ordinance": "Ch. 20 Art. II Hunting Area Control, Sec. 20-20; Ch. 24 Art. II Sec. 24-23 (parks)",
+  "quote": "Hunting for any wild animal or wild bird with a firearm or the discharge of a firearm is prohibited in that part of section 3",
+  "definition_quote": "No firearm definition including bows.",
+  "searched_terms": "Whole code (769 sections incl. zoning) on Municode, Supp. 8, online July 16, 2025. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/rose_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH20OF",
+   "https://library.municode.com/mi/rose_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH24PARE"
+  ],
+  "contact": "Rose Township main 248-634-7551; Clerk 248-634-8701",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Holly|township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bow hunting is legal in most of Holly Township, except one closed area east of the Village of Holly where both gun and bow hunting are banned.",
+  "conditions": [
+   "No bow or gun hunting in the closed area (sections 22 and 27 south of Quick Rd, north of Grange Hall Rd, east of Holly village limits)",
+   "Landowner permission and state DNR rules elsewhere",
+   "No local bow distance rule; state 450 ft zone is firearm-only"
+  ],
+  "areas_note": "Closed to bow AND gun: parts of sections 22 and 27 south of Quick Rd, north of Grange Hall Rd, east of the Holly village limits (also state rule R317.163.3). Village of Holly bans bow discharge.",
+  "ordinance": "Ch. 18 Art. II Weapons, Sec. 18-31",
+  "quote": "No person shall hunt for any wild animal or wild bird with a firearm or bow and arrow or discharge a firearm in the following part of the township",
+  "definition_quote": "No firearm definition including bows.",
+  "searched_terms": "Whole code (694 sections) on Municode, Supp. 28, online Nov 30, 2026. Same term list.",
+  "sources": [
+   "https://library.municode.com/mi/holly_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=COOR_CH18OF",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/oakland/hunting"
+  ],
+  "contact": "Holly Township office/clerk 248-634-9331",
+  "open_question": "None on legality.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Holly|village": {
+  "status": "not_allowed",
+  "summary": "Shooting a bow anywhere in the Village of Holly is banned, so no bow hunting inside village limits.",
+  "conditions": [],
+  "areas_note": "Whole village.",
+  "ordinance": "Village of Holly Code Sec. 131.05(C) Firearms (Village of Holly Firearms Ordinance)",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol, or bow and arrow in the village",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/holly/latest/holly_mi/0-0-0-4961"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Groveland|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No local rule restricting bow hunting in Groveland Township's code; the only weapon rule bans shooting firearms or arrows in township cemeteries. State law applies.",
+  "conditions": [
+   "No shooting arrows or firearms in township cemeteries",
+   "Landowner permission and state DNR rules (state game/recreation lands have their own rules)"
+  ],
+  "areas_note": "",
+  "ordinance": "Sec. 12-18(25) Cemeteries; Ch. 30 Offenses (public-safety article reserved)",
+  "quote": "No firearms or archery arrows shall be discharged or shot (township cemeteries, 12-18(25))",
+  "definition_quote": "No firearm/weapon definition.",
+  "searched_terms": "Whole code (843 sections incl. Ch. 54 Zoning) on Municode, Supp. 4, online May 21, 2021; township website searched for 'hunting' (no results).",
+  "sources": [
+   "https://library.municode.com/mi/groveland_township,_(oakland_co.)/codes/code_of_ordinances",
+   "https://grovelandmi.gov/"
+  ],
+  "contact": "Groveland Township main 248-634-4152",
+  "open_question": "Online code is only current to May 2021; ask the township whether any hunting/weapons ordinance passed since.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Sterling Heights|city": {
+  "status": "not_allowed",
+  "summary": "Hunting any animal with a bow and arrow is banned everywhere in Sterling Heights. The only exceptions are for police, government wildlife management, and landowners live-trapping nuisance animals.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "City Code Ch. 8, Art. VI (Hunting and Trapping), Sec. 8-71 Prohibitions; Sec. 8-72 Exceptions",
+  "quote": "unlawful ... To hunt or pursue any animal or wildlife at any time within the limits of the city by means of ... bow and arrow",
+  "sources": [
+   "https://www.sterlingheights.gov/DocumentCenter/View/7224"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Shelby|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bow and crossbow hunting is legal in Shelby Township only on a tract of 3 acres or more (one parcel or adjoining parcels together) with the owner's permission. Smaller lots, township parks and Stony Creek Metropark are off limits, and you may not shoot an arrow into a township park from outside it.",
+  "conditions": [
+   "Tract must be 3+ acres (single parcel or multiple adjoining parcels), with parcel owner permission (Sec. 46-412(b))",
+   "Ordinance says the restricted area is enforceable only when posted with township signs (Sec. 46-412(c)); do not rely on missing signs",
+   "No bows/crossbows on township park property, and no discharging a bow INTO a township park from outside (Sec. 50-36(a),(b))",
+   "No bow and arrow on Huron-Clinton Metroparks property (Stony Creek) without a written Authority permit (Sec. 50-63(a)(3))",
+   "'Hunting' is defined broadly: carrying a weapon (incl. archery equipment) while pursuing or preparing to pursue an animal; possession on land you don't own is prima facie hunting (Sec. 46-411)"
+  ],
+  "areas_note": "Township-wide acreage rule; no road-based zone. Any tract under 3 acres is closed to archery hunting. State rule R317.150.1 is firearm-only.",
+  "ordinance": "Code Ch. 46, Art. VI, Div. 2, Secs. 46-411 (definitions), 46-412 (hunting restricted), 46-413 (misdemeanor) (Ord. No. 302, 1-21-2025); Ch. 50 Secs. 50-36, 50-63",
+  "quote": "Hunting with a bow, crossbow, or other archery equipment is unlawful in Shelby Township ... except on tracts of land 3 acres or more ... with parcel owner permission.",
+  "definition_quote": "Archery equipment means any device that has a solid, stationary handle, two limbs, and a string, that uses non-pneumatic means to propel a single arrow or bolt",
+  "searched_terms": "arrow, bow, crossbow, archery, hunt, hunting, missile, projectile, deer, dangerous weapon, spring, discharge weapon, wildlife, kill (Municode full-text, all products incl. zoning). Code version Nov 10, 2026 (current).",
+  "sources": [
+   "https://library.municode.com/mi/shelby_charter_township,_(macomb_co.)/codes/code_of_ordinances?nodeId=COOR_CH46OFMIPR_ARTVIOFAGPUSA",
+   "https://library.municode.com/mi/shelby_charter_township,_(macomb_co.)/codes/code_of_ordinances?nodeId=COOR_CH50PARE_ARTIIPUPA_DIV2PAREHUINMEAU_S50-63RE",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Shelby Charter Township main office 586-731-5100 (shelbytwp.org)",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Utica|city": {
+  "status": "not_allowed",
+  "summary": "Utica bans hunting, shooting or killing any wild game or birds anywhere in the city, so bowhunting deer is not allowed.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 46, Art. IV, Sec. 46-141 Hunting wild game or birds; Sec. 46-163 Discharge",
+  "quote": "Any person who shall hunt, shoot or kill any wild game or birds in the city shall be guilty of a misdemeanor.",
+  "sources": [
+   "https://library.municode.com/mi/utica/codes/code_of_ordinances?nodeId=PTIICOOR_CH46OFMIPR_ARTIVOFAGPUSA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Macomb|township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Macomb Township's code (rewritten April 2025) says hunting follows state law, so bowhunting is generally allowed with landowner permission. Bows are banned by the state DNR in the south end (sections 33-36) and in township parks; one old 'toy gun or implement' discharge clause is vaguely worded.",
+  "conditions": [
+   "No bow hunting or bow discharge in sections 33, 34, 35, 36 (DNR closure HC-50-91-001, posted boundaries)",
+   "No bows/crossbows in township parks, and no discharging them into a park from outside (Sec. 12.5-19)",
+   "Landowner permission and state rules apply everywhere else",
+   "Sec. 12-341 bans discharging any 'toy shooting apparatus, gun or implement that might result in damage or destruction of life'; written for toy/BB guns, but literally broad"
+  ],
+  "areas_note": "Bow hunting banned in sections 33-36: 21 Mile Rd south to M-59 (Hall Rd), from Romeo Plank Rd east to the township line (posted boundaries). The firearm-only closures (west part: 25 Mile/Romeo Plank west to Hayes, south to 22 Mile; R317.150.12 area by Hayes/22 Mile/Salt Slang drain/Romeo Plank/M-59) do not restrict bows; the east part (23 Mile/North Ave east to township line, south to Hall Rd) expressly permits bow and arrow. The township's own former 'Area control' ordinance (Sec. 4-41, 1981/1990) was repealed 4-23-2025, but the DNR still lists the closure as of 12-22-2026.",
+  "ordinance": "Code Ch. 4, Art. III, Sec. 4-41 (Ord. No. 310, 4-23-2025); Ch. 12, Art. VII, Div. 2, Secs. 12-331, 12-341; Ch. 12.5 Sec. 12.5-19; DNR HC-50-91-001; R317.150.12",
+  "quote": "Hunting shall only be permitted in accordance with the laws of the State of Michigan, and any rules and regulations duly adopted under its statutory powers",
+  "definition_quote": "'firearm' ... any weapon from which a dangerous projectile may be propelled by using explosives, gas or air as a means of propulsion (Sec. 12-331; does not reach bows)",
+  "searched_terms": "arrow, bow, crossbow, archery, hunt, missile, projectile, discharge firearm, deer, shoot, dangerous weapon, spring gun, wildlife (Municode full-text incl. zoning). Code version Oct 14, 2026 (current).",
+  "sources": [
+   "https://library.municode.com/mi/macomb_township,_(macomb_co.)/codes/code_of_ordinances?nodeId=COOR_CH4AN_ARTIIIHU",
+   "https://library.municode.com/mi/macomb_township,_(macomb_co.)/codes/code_of_ordinances?nodeId=COOR_CH12OF_ARTVIIOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/macomb_township,_(macomb_co.)/codes/code_of_ordinances?nodeId=COOR_CH12.5PARE_S12.5-19FIDAINAG",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Macomb Township offices, 54111 Broughton Rd, 586-992-0710 (macomb-mi.gov)",
+  "open_question": "Ask the clerk: (1) Is the DNR bow/firearm closure for sections 33-36 still posted and enforced after the township repealed its area-control ordinance in April 2025? (2) Does police treat Sec. 12-341 ('toy shooting apparatus, gun or implement') as applying to hunting bows?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Washington|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Washington Township has no hunting ban, but its discharge ordinance forbids shooting within 450 feet of any occupied building or farm building without written permission from that property's owner or occupant. Its 'firearm' definition covers devices using 'springs, levers, or other mechanical devices', so treat bows and crossbows as covered.",
+  "conditions": [
+   "No shooting within 450 ft of an occupied building, dwelling, residential structure, cabin, house, or farm building without WRITTEN permission of that property's owner, renter or occupant (Sec. 72.003)",
+   "Landowner permission for the land you hunt",
+   "No hunting in Stony Creek Metropark without written Authority permission (Sec. 124.010); no arrows shot in cemeteries (Sec. 125.019)"
+  ],
+  "areas_note": "Township-wide 450 ft rule; no road zones. The old Hunting Cloture Ordinance No. 57 was repealed by Ord. 145, and DNR closures R317.150.6-.8 were rescinded 3-19-2012.",
+  "ordinance": "Discharge of Firearms Ordinance Part 72.000 (Ord. No. 145), Secs. 72.002, 72.003, 72.005 (civil infraction); Parts 124.000, 125.000",
+  "quote": "it shall be prohibited to either discharge or attempt to discharge a firearm within 450 feet of an occupied building ... without obtaining the written permission of the owner, renter, or occupant",
+  "definition_quote": "Firearm means any weapon or device from which is propelled, by means of explosives, compressed air or gas, springs, levers, or other mechanical devices, any missile, projectile",
+  "searched_terms": "arrow, bow, crossbow, archery, hunt, missile, projectile, deer, weapon (Municode full-text, Compilation-General Ordinances). Version Oct 24, 2025 (current).",
+  "sources": [
+   "https://library.municode.com/mi/washington_township,_(macomb_co.)/codes/compilation-general_ordinances?nodeId=PT72_72.000DIFIOR",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Washington Township hall, 57900 Van Dyke, 586-786-0010 (washingtontownship.org)",
+  "open_question": "Confirm with the township supervisor's office that bows/crossbows count as 'firearms' under 72.002 for the 450 ft rule (assume yes).",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Romeo|village": {
+  "status": "not_allowed",
+  "summary": "The Village of Romeo bans hunting with a bow and arrow, and bans shooting a bow at all except at an approved range.",
+  "conditions": [],
+  "areas_note": "Village limits only; the surrounding Bruce and Washington townships have their own rules.",
+  "ordinance": "Code Ch. 26, Art. VII, Sec. 26-233 Discharge of firearms or weapons; Sec. 26-234 Hunting",
+  "quote": "It shall be unlawful for any person to hunt with any firearm, air rifle, air pistol or bow and arrow in the village.",
+  "sources": [
+   "https://romeo.municipalcodeonline.com/book?type=ordinances#name=CHAPTER_26_OFFENSES",
+   "https://villageofromeomi.gov/oridnances/"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Clinton|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Clinton Township bans hunting with firearms only; nothing in the current (2026) code bans bow hunting on private land, and in 2008 the DNR refused the township's request to ban bowhunting. Bows are restricted in township parks and you can't shoot a bow from a road right-of-way next to posted, fenced, platted or farm land without the neighbor's consent.",
+  "conditions": [
+   "Private land with owner permission (recreational trespass ordinance mirrors state law)",
+   "Archery in township parks only in designated areas with a written DPS permit (Sec. 1062.18)",
+   "No discharging a bow within a public road right-of-way next to platted, fenced, posted, farm or connected wooded property without that owner's consent (Sec. 660.07(c))",
+   "Firearm hunting banned township-wide (Sec. 696.01(b); DNR R317.150.2)"
+  ],
+  "areas_note": "No bow zones. Firearm ban is township-wide and does not affect bows.",
+  "ordinance": "Codified Ord. Secs. 696.01, 696.02, 660.07, 1062.18; DNR R317.150.2",
+  "quote": "All hunting with firearms for animals, fowl, birds and wild game of any nature and kind in the Township is hereby prohibited.",
+  "definition_quote": "696.02 covers 'any firearm or other instrument producing a like effect and noise' (no bow reference; 'firearm' not otherwise defined in Ch. 696)",
+  "searched_terms": "arrow, crossbow, bow, archery, hunt, missile, projectile, deer, firearm, shoot, wildlife, kill, trap, game (American Legal full-text). Edition 2026 S-25 (current; includes Ord. 260-A-499 passed 12-22-2025). Not 2022 as earlier assumed.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/clintontwp/latest/clintontwp_mi/0-0-0-17302",
+   "https://codelibrary.amlegal.com/codes/clintontwp/latest/clintontwp_mi/0-0-0-17014",
+   "https://outdoorswithothmarvohringer.blogspot.com/2008/01/michigan-dnr-protects-bowhunting-rights.html",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Clinton Township Civic Center, 40700 Romeo Plank Rd, 586-286-8000 (clintontownship.com)",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Chesterfield|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Chesterfield's discharge and hunting rules cover firearms only (its 'firearm' definition is limited to projectiles 0.177 caliber or smaller plus slingshots, which excludes arrows). No code section, and no ordinance adopted 2020-2026, mentions bows, so bowhunting is allowed under state law with landowner permission.",
+  "conditions": [
+   "Landowner permission",
+   "Firearm hunting banned south of the 23/24 Mile line (bows not affected)"
+  ],
+  "areas_note": "Firearm-only closure (does NOT apply to bows): south of 23 Mile Rd from the Macomb Twp line to Gratiot, south of 24 Mile from Gratiot to Baker Rd, Baker north to New Haven Rd/Washington Ave, to New Baltimore's west line, down to Lake St. Clair and Rosso Hwy.",
+  "ordinance": "Code Ch. 46, Art. IV, Secs. 46-153 to 46-159; DNR R317.150.9",
+  "quote": "Hunting with or the discharge of, a firearm ... is prohibited within the following described area of the township",
+  "definition_quote": "FIREARM ... a dangerous projectile ... propelled by using explosives, gas, air, or other means of propulsion and which projectile does not exceed 0.177 in caliber",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, weapon, dangerous weapon, deer, wildlife, shoot, kill, firearm, spring, 'bow hunting', 'bows and arrows' (eCode360 code + New Laws + public documents). Code codified through 11-24-2020; reviewed New Laws list (Ords. 189-214 through 10-27-2026), Legislation folder 2019-2026, Pending Legislation (Ords. 215-218, Dec 2026), and Ords. 204-210 (all zoning). No weapons/hunting changes.",
+  "sources": [
+   "https://ecode360.com/27827933",
+   "https://ecode360.com/CH3504/laws",
+   "https://ecode360.com/CH3504/documents/Legislation",
+   "https://ecode360.com/CH3504/documents/Pending_Legislation",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Chesterfield Township offices, 47275 Sugarbush Rd, 586-949-0400 (chesterfieldtwp.org)",
+  "open_question": "Pending Ord. 216 (Noise, Dec 2026) text not read; noise rules rarely touch archery but could be checked.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Harrison|charter township": {
+  "status": "not_allowed",
+  "previous_status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "Harrison Township's code bans hunting with or shooting a bow and arrow both north and south of the Clinton River, which covers the whole township; the state DNR rule separately bans bows north of and including the river. The only carve-outs are a vague 'except as allowed under state law' and DNR- or federally-owned land.",
+  "conditions": [
+   "Exception only for DNR-owned or federal land",
+   "'Except as allowed under state law' is undefined; do not rely on it without written confirmation"
+  ],
+  "areas_note": "Entire township (ordinance covers north and south of and including the Clinton River). DNR R317.150.4 bans bows north of and including the Clinton River.",
+  "ordinance": "Code Ch. 62, Art. III, Sec. 62-81 (Ord. No. 372, 2-14-2011); DNR R317.150.4",
+  "quote": "Hunting with or the discharge of a firearm or bow and arrow is prohibited in that area north and south of and including the Clinton River",
+  "definition_quote": "",
+  "searched_terms": "arrow, bow, crossbow, archery, hunt, missile, projectile, deer, weapon, firearm (Municode full-text incl. zoning). Code version Dec 23, 2025 (current).",
+  "sources": [
+   "https://library.municode.com/mi/harrison_charter_township/codes/code_of_ordinances?nodeId=COOR_CH62OFMIPR_ARTIIIOFINPUSA",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Harrison Township offices 586-466-1400 (harrison-township.org)",
+  "open_question": "Ask the clerk what 'except as allowed under state law' in Sec. 62-81 permits south of the Clinton River, if anything.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Warren|city": {
+  "status": "not_allowed",
+  "summary": "Warren bans all hunting in the city and bans shooting a bow with a broadhead or other penetrating tip.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 22, Art. VII, Div. 2, Sec. 22-162 Discharge of bow and arrow; Sec. 22-164 Hunting",
+  "quote": "It shall be unlawful for any person to hunt within the city.",
+  "sources": [
+   "https://library.municode.com/mi/warren/codes/code_of_ordinances?nodeId=PTIICOOR_CH22OF_ARTVIIOFAGPUSA_DIV2WE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Fraser|city": {
+  "status": "not_allowed",
+  "summary": "Fraser bans hunting any game or other animals anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 16, Art. VI, Div. 2, Sec. 16-142 Hunting prohibited",
+  "quote": "No person shall hunt any game, fowl or other animals or fowl within the limits of the city.",
+  "sources": [
+   "https://library.municode.com/mi/fraser/codes/code_of_ordinances?nodeId=PTIICOOR_CH16OFMIPR_ARTVIOFAGPUSA_DIV2WE"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Mount Clemens|city": {
+  "status": "not_allowed",
+  "summary": "Mount Clemens bans hunting any animal with a bow and arrow anywhere in the city. The only exceptions are for police, government wildlife management, and owners controlling damaging animals on their own land.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code 35.230 Hunting and Trapping, 35.231 Sec. 1 Prohibitions; 35.232 Sec. 2 Exceptions",
+  "quote": "To hunt or pursue any animal or wildlife at any time within the limits of the city by means of ... bow and arrow",
+  "sources": [
+   "https://library.municode.com/mi/mount_clemens/codes/code_of_ordinances?nodeId=n35.230HUTRMOCLMIOREFSE142001"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Roseville|city": {
+  "status": "not_allowed",
+  "summary": "Roseville bans hunting with a bow and arrow in the city. The only exception is a short, police-supervised permit for an acreage owner after the state certifies crop damage.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 174 Hunting (Ord. No. 895); Ch. 136 Sec. 136-5 Use or discharge of firearms, BB guns and bows and arrows",
+  "quote": "no person shall hunt within the corporate limits of the city with any firearm, compressed air gun, bow and arrow",
+  "sources": [
+   "https://ecode360.com/7618623",
+   "https://ecode360.com/7618423"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Eastpointe|city": {
+  "status": "not_allowed",
+  "summary": "Eastpointe bans all hunting in the city and bans shooting a bow anywhere except an approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 28, Art. VI, Sec. 28-143 Discharging firearms ... or bow and arrow; Sec. 28-145 Hunting",
+  "quote": "It shall be unlawful for any person to hunt any game of any description within the city.",
+  "sources": [
+   "https://library.municode.com/mi/eastpointe/codes/code_of_ordinances?nodeId=PTIICOOR_CH28OF_ARTVIOFAGPUSA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "St. Clair Shores|city": {
+  "status": "not_allowed",
+  "summary": "St. Clair Shores bans hunting game of any kind and bans shooting a bow, crossbow or compound bow anywhere in the city except approved ranges and contests.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 26, Art. IX, Sec. 26-224(f) Use and possession of dangerous weapons; Sec. 26-225 Trapping, hunting, use of hunting devices",
+  "quote": "It shall be unlawful to stalk, trap, snare, shoot, kill or hunt game of any description within the City.",
+  "sources": [
+   "https://library.municode.com/mi/st._clair_shores/codes/code_of_ordinances?nodeId=CH26OFMIPR_ARTIXPECO"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Center Line|city": {
+  "status": "not_allowed",
+  "summary": "Center Line bans hunting wild game anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 46, Art. VII, Sec. 46-276 Hunting within city prohibited; Sec. 46-291 Discharge in public place",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game",
+  "sources": [
+   "https://library.municode.com/mi/center_line/codes/code_of_ordinances?nodeId=PTIICOOR_CH46OF_ARTVIIOFAGPUSA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "New Baltimore|city": {
+  "status": "not_allowed",
+  "summary": "New Baltimore bans shooting a bow and arrow anywhere in the city except at a police-approved range, so bowhunting is not allowed.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Code Ch. 32, Art. VI, Sec. 32-141 Discharge of firearms",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol or bow and arrow in the city",
+  "sources": [
+   "https://library.municode.com/mi/new_baltimore/codes/code_of_ordinances?nodeId=COOR_CH32OF_ARTVIOFAGPUSA"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "New Haven|village": {
+  "status": "not_allowed",
+  "previous_status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "The Village of New Haven makes it a misdemeanor to shoot a bow or crossbow anywhere in the village, and separately bans hunting except by police or 'other duly licensed persons'. The bow-discharge ban alone rules out bowhunting.",
+  "conditions": [],
+  "areas_note": "Village limits only; surrounding Lenox and Chesterfield townships have their own rules.",
+  "ordinance": "Code Ch. 366 Offenses, Sec. 366-3(F) and 366-4 (Ord. No. 145, 1974); Ch. 252 Sec. 252-2 (Ord. No. 63, 1949)",
+  "quote": "No person ... shall ... Discharge any BB gun, pellet gun ... or bow or crossbow or other device capable of propelling any projectile with sufficient force to ... kill or injure birds",
+  "definition_quote": "",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, missile, projectile, weapon, discharge, deer, wildlife, firearm, spring (eCode360). Code through 10-14-2025; New Laws: none.",
+  "sources": [
+   "https://ecode360.com/10419318",
+   "https://ecode360.com/10418792",
+   "https://ecode360.com/NE2242/laws"
+  ],
+  "contact": "Village of New Haven municipal office, 57775 Main St, Village Clerk 586-749-5301 ext. 215 (from village public notice)",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Ray|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No Ray Township ordinance restricts bows or bow hunting; its only weapon rules (in the noise ordinance) cover firearms. Bowhunting is allowed under state law with landowner permission, except inside Wolcott Mill Metropark.",
+  "conditions": [
+   "Landowner permission",
+   "No hunting in Wolcott Mill Metropark without written Huron-Clinton Metroparks permission (Ord. 48-A Sec. 10.3)",
+   "Noise ordinance limits firearm discharge (groups of 3+, before dawn/after dusk); firearms only"
+  ],
+  "areas_note": "",
+  "ordinance": "None restricting bows. Reviewed Ords. 39, 44, 45, 48, 48-A, 67, 70, 76, 76-A, 81 and the Municode zoning ordinance.",
+  "quote": "No person shall kill, trap, hunt, pursue or in any manner disturb any wild bird or animal within the boundaries of Wolcott Mill Metropolitan Park without written permission",
+  "definition_quote": "",
+  "searched_terms": "hunt, bow, arrow, archery, firearm, weapon, projectile, missile, discharge, shoot, gun, wild, deer, kill (OCR'd scanned PDFs from raytwp.org; Municode zoning full-text). No compiled general code exists; earlier pass had read none of these PDFs (downloads were blocked).",
+  "sources": [
+   "https://www.raytwp.org/ordinances/",
+   "https://www.raytwp.org/wp-content/uploads/2016/09/67-Anti-Noise-and-Public-Nuisance.pdf",
+   "https://www.raytwp.org/wp-content/uploads/2019/09/Ord.-48A-Wolcott-Mill-Metropark-003.pdf",
+   "https://www.raytwp.org/wp-content/uploads/2016/09/76-Animal-Control.pdf",
+   "https://library.municode.com/mi/ray_township,_(macomb_co.)/codes/zoning_ordinance",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/macomb/hunting"
+  ],
+  "contact": "Ray Township offices, 64255 Wolcott, 586-749-5171 (raytwp.org)",
+  "open_question": "The website list is not a full code (zoning cites a 'Ray Township Shooting Range Ordinance' that is not posted). Ask the clerk: is there any township ordinance on hunting or discharge of bows?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Livonia|city": {
+  "status": "not_allowed",
+  "summary": "Livonia bans all hunting of any animal anywhere in the city, so bowhunting deer is not allowed. The city has discussed a deer cull through the regional Urban Deer Coalition, but no public hunting program was found.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Livonia Code 6.01.510 - Hunting, trapping or snaring animals or birds prohibited (Ord. 3114, 2020)",
+  "quote": "It is unlawful for any person, at any time, to hunt, trap, or ensnare any animals, birds or fowl, whether domestic of wild ... within the city limits.",
+  "sources": [
+   "https://library.municode.com/mi/livonia/codes/code_of_ordinances?nodeId=CO_TIT6AN_CH6.01AN_6.01.510HUTRSNANBIPRXCEITR",
+   "https://library.municode.com/mi/livonia/codes/code_of_ordinances?nodeId=CO_TIT9PUPEMOWE_CH9.91CARENEUSBOARCRBL_9.91.010CARENEUSBOAREN"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Northville|township": {
+  "status": "not_allowed",
+  "summary": "Northville Township bans hunting with a bow, crossbow or any weapon anywhere in the township (amended 2017).",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Charter Township of Northville Code Ch. 93 Hunting, § 93-1 Hunting prohibited (amended 5-18-2017)",
+  "quote": "It shall be unlawful for any person ... to hunt with firearms, bow and arrow, crossbow or any other weapon in or upon any lands or premises in the Township.",
+  "sources": [
+   "https://ecode360.com/8498259"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Plymouth|city": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No City of Plymouth ordinance bans bows or bowhunting on private land. The city's no-discharge rule covers firearms only, and the code's firearm definition covers explosive or air/gas guns and excludes spring devices, so a bow does not fit.",
+  "conditions": [
+   "No shooting/propelling anything toward a person, animal or thing in a public place (Sec. 54-187)",
+   "Firing a gun or weapon in streets, alleys, parks, cemeteries or other public places is a nuisance (Sec. 34-53(6))",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "Small, densely built city; very little private land large enough to hunt safely. No hunting in public places or parks.",
+  "ordinance": "Sec. 54-201 (definitions), 54-203, 54-206 (discharge of firearms), 54-187, 34-53(6), 14-3 (wild birds only)",
+  "quote": "No person shall discharge any firearm in the city, except when lawfully acting in the defense of persons or property ... or at a duly established range",
+  "definition_quote": "Firearm means any device ... designed to ... expel a projectile ... by the action of any explosive expansion of gas or air ... excluding ... (2) Any device which expels a projectile by the action of a spring.",
+  "searched_terms": "bow, bows, arrow(s), archery, crossbow, missile(s), projectile(s), hunt, hunting, deer, wildlife, spring, weapon(s), discharge, shoot, kill, game; Municode Code of Ordinances Supplement 71, online 2026-11-02",
+  "sources": [
+   "https://library.municode.com/mi/plymouth/codes/code_of_ordinances?nodeId=PTIICOOR_CH54OFMIPR_ARTVOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/plymouth/codes/code_of_ordinances?nodeId=PTIICOOR_CH34EN_ARTIIINU_DIV1GE_S34-53EN",
+   "https://www.plymouthmi.gov/"
+  ],
+  "contact": "City of Plymouth City Hall (734) 453-1234 (plymouthmi.gov)",
+  "open_question": "None in the code. Parks rules are not separately codified for hunting; treat all city parks/public land as closed. Sec. 14-1 says no person shall cruelly treat or abuse any animal or bird, with no hunting exception. A lawful, clean kill is not cruelty under state law, so this was not treated as a ban, but the city clerk can confirm.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Plymouth|charter township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "Plymouth Township bans hunting with or discharging a FIREARM township-wide, but nothing in its code mentions bows, arrows, crossbows or archery. Bowhunting on private land with permission appears legal; the only wildlife ban found is in the Miller Woods natural preserve.",
+  "conditions": [
+   "Firearm hunting/discharge banned except at Western Wayne Conservation Club (does not cover bows)",
+   "No killing/shooting/throwing missiles at animals in a designated natural preserve (Miller Woods, Sec. 29 off Powell Rd)",
+   "Township parks have posted Park Rules; treat parks as closed",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "Miller Woods natural preserve (about 10 acres, SW 1/4 of Section 29 on Powell Rd) is closed. DNR firearm rules (R317.182.1/.9/.10) are firearm-only.",
+  "ordinance": "Sec. 131.06 (hunting with firearm prohibited); Sec. 153.04(A)(2) natural preserve; Sec. 130.01 (state penal code by reference); DNR R317.182.1, .9, .10",
+  "quote": "Hunting with or the discharge of a firearm is unlawful in the township except on the property owned by the Western Wayne Conservation Club",
+  "definition_quote": "No local firearm/weapon definition found; Ch. 130 adopts state penal code sections by reference.",
+  "searched_terms": "Full text of all chapters pulled (about 715 sections) and searched for bow, arrow, archery, crossbow, missile, projectile, hunt, deer, wildlife, wild animal, firearm, weapon, shoot; American Legal 2021 S-2, current only through Ord. 1016 Amend. 25 (7-27-2021); also checked township ordinances page (2024-2025 amendments: parks animals, trees, water/sewer)",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/plymouthtwpmi/latest/plymouthtwp_mi/0-0-0-3936",
+   "https://codelibrary.amlegal.com/codes/plymouthtwpmi/latest/plymouthtwp_mi/0-0-0-3888",
+   "https://www.plymouthtownshipmi.gov/government/departments/clerk/township_ordinances.php",
+   "https://www.plymouthtownshipmi.gov/Public%20Works/2025/ParksandRecOrdinance_93.03_Amend_%202016-32.pdf",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/wayne/hunting"
+  ],
+  "contact": "Plymouth Township Hall 734-453-3840 (plymouthtownshipmi.gov)",
+  "open_question": "Online code is only current through July 2021. Ask the clerk whether any ordinance adopted since 2021 regulates bows/archery or hunting.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Canton|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting on private land is legal in Canton. The firearm definition expressly excludes bow and arrow, and every hunting-area restriction is for firearms only; bows just cannot be shot from or across streets, sidewalks, alleys, public land or public places, and parks are closed.",
+  "conditions": [
+   "No shooting a bow from or across any street, sidewalk, alley, public land or public place (Sec. 46-223(d)(2))",
+   "No reckless use without due caution for others' safety or property (Sec. 46-223(d)(3))",
+   "Under 18 may not carry a bow on streets/public land unless with a responsible adult",
+   "No hunting in township parks (Sec. 50-68)",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "Firearm limits by section (east of Canton Center Rd; Section 4; Sections 5, 6, 9; and others) do NOT apply to bows.",
+  "ordinance": "Sec. 46-223 (airguns, bows and arrows, slingshots); Sec. 46-241 (definitions); Sec. 46-202 (hunting area control, firearms); Sec. 50-68 (parks)",
+  "quote": "unlawful for any person to discharge any airgun, bow and arrow, or slingshot from or across any street, sidewalk or alley or public land, or any public place",
+  "definition_quote": "Firearm means any weapon ... by any means of springs, levers or other mechanical device, but does not mean a bow and arrow, sling shot, paint ball gun or BB gun",
+  "searched_terms": "bow, bows, arrow(s), archery, crossbow, missile(s), projectile(s), hunt, hunting, deer, wildlife; Municode Supplement 67 Update 1, online 2026-11-13",
+  "sources": [
+   "https://library.municode.com/mi/canton_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=PTIGEOR_CH46OFMIPR_ARTIVOFINPUSA_DIV2WE",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/wayne/hunting"
+  ],
+  "contact": "Canton Township main line 734-394-5100 (cantonmi.gov)",
+  "open_question": "None significant.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Redford|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Redford does not ban deer hunting (its hunting ban covers game birds and wildfowl only) and its firearm discharge ban does not fit a bow. But Sec. 58-272 makes it illegal to possess or use any bow outside your home unless you are on private grounds where the arrow cannot leave the property or endanger anyone, so it is only legal where every shot, including a miss or pass-through, stays on that parcel.",
+  "conditions": [
+   "Only on private grounds with owner permission",
+   "Arrow must not be able to travel outside the property and must not endanger persons or property (Sec. 58-253, 58-257(4), 58-272(c))",
+   "No shooting on or across any street, highway, sidewalk, alley, public land, park or public place (Sec. 58-256)",
+   "Bow must be cased/wrapped or have one string end detached in any public place or vehicle (Sec. 58-252, 58-257(2))",
+   "Violation lets police confiscate the bow (Sec. 58-258)"
+  ],
+  "areas_note": "Redford is almost entirely small residential lots; very few parcels could meet the arrow-must-stay-on-the-property rule. No DNR local control entry for Redford.",
+  "ordinance": "Ch. 58, Art. VII: Div. 2 Secs. 58-251 to 58-258 (air guns, slingshots, bows and arrows); Div. 3 Sec. 58-272 (discharging/possession), Sec. 58-273 (hunting game birds/wildfowl)",
+  "quote": "unlawful ... to have in his possession except within his own domicile, or carry or use ... any bow made for the purpose of throwing or projecting missiles",
+  "definition_quote": "58-272(a) bans discharge of 'any firearm or other instrument producing a like effect and noise' (a bow does not make a like noise). Bow and arrow means any weapon or device consisting of a strip of wood or plastic material with a cord connecting its two ends ... by means of which an arrow is propelled.",
+  "searched_terms": "bow, arrow, archery, crossbow, missile, projectile, hunt, hunting, hunter, deer, wildlife, wild animal, dangerous weapon, firearm, kill, killing; read all of Ch. 58 Art. VII and Ch. 62 Parks; Municode Supplement 54 (codified through Ord. 223-A, 7-8-2025), online 2025-10-31; uncodified ordinances listed (Ord. 370, 371, 299-A) do not involve weapons/hunting",
+  "sources": [
+   "https://library.municode.com/mi/redford_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH58OF_ARTVIIOFAGPUSA_DIV2AIGUSLBOAR",
+   "https://library.municode.com/mi/redford_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH58OF_ARTVIIOFAGPUSA_DIV3FI_S58-272DI",
+   "https://library.municode.com/mi/redford_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH58OF_ARTVIIOFAGPUSA_DIV3FI_S58-273HUTRPREX",
+   "https://www.redfordtwp.gov/"
+  ],
+  "contact": "Redford Township Hall 313-387-2700 (redfordtwp.gov); ask for the police department",
+  "open_question": "The private-grounds exception reads like it was written for backyard target shooting but its words cover any 'use'. Ask Redford police: 'Is bowhunting deer allowed on private property in the township under Sec. 58-272(c) and 58-257(4), and how do you apply the rule that the arrow cannot leave the property?'",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Westland|city": {
+  "status": "not_allowed",
+  "summary": "Westland bans hunting wild game anywhere in the city and specifically bans carrying a bow and arrow to hunt.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Westland Code Sec. 62-281 Hunting wild game or fowl",
+  "quote": "No person shall hunt wild game or fowl within the city or in any manner carry a gun, weapon, firearm or bow and arrow within the city for the purpose of hunting",
+  "sources": [
+   "https://library.municode.com/mi/westland/codes/code_of_ordinances?nodeId=PTIICOOR_CH62OFMIPR_ARTVIOFAGPUSA_DIV2WE_S62-281HUWIGAFO"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Garden City|city": {
+  "status": "not_allowed",
+  "summary": "Garden City bans hunting wild game anywhere in the city, and separately bans shooting a bow and arrow at animals.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Garden City Code § 137.03 Hunting within city prohibited; § 131.08 Discharge of small weapons",
+  "quote": "No person shall hunt or trap wild game, or in any manner carry any gun, weapon or firearm within the city for the purpose of hunting",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/gardencity/latest/gardencity_mi/0-0-0-23511",
+   "https://codelibrary.amlegal.com/codes/gardencity/latest/gardencity_mi/0-0-0-22829"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Dearborn Heights|city": {
+  "status": "not_allowed",
+  "summary": "Dearborn Heights makes it illegal to hunt wild game anywhere in the city at any time.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Dearborn Heights Code Sec. 20-332 Hunting within city prohibited",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game ... at any time.",
+  "sources": [
+   "https://library.municode.com/mi/dearborn_heights/codes/code_of_ordinances?nodeId=PTIICOOR_CH20OF_ARTVIIOFAGPUSA_DIV2WE_S20-332HUWIPR"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Dearborn|city": {
+  "status": "not_allowed",
+  "summary": "Dearborn makes it illegal to hunt wild game anywhere in the city at any time; bows may only be shot on private ground for non-hunting use where the arrow stays on the property.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Dearborn Code Sec. 14-271 Hunting within city prohibited; Secs. 14-291 to 14-298 Air guns, slingshots, bows and arrows",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game ... at any time.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/dearborn/latest/dearborn_mi/0-0-0-11380",
+   "https://codelibrary.amlegal.com/codes/dearborn/latest/dearborn_mi/0-0-0-11460"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Inkster|city": {
+  "status": "not_allowed",
+  "summary": "Inkster bans carrying any gun or weapon to hunt wild game anywhere in the city at any time; a bow counts as a weapon.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Inkster Code § 91.02 Hunting prohibited",
+  "quote": "unlawful for any person in any manner to carry any gun, weapon or firearm for the purpose of hunting any wild game or fowl at any time within the city limits.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/inkster/latest/inkster_mi/0-0-0-4660"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Wayne|city": {
+  "status": "not_allowed",
+  "summary": "The City of Wayne bans hunting with any weapon or device, in any manner, anywhere in the city (police-authorized animal control excepted).",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Wayne Codified Ordinances 610.09 Trapping and hunting prohibited",
+  "quote": "No person shall trap, or hunt with firearms or with any other type of weapon or device, or in any other manner, in any place in the City.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/wayne/latest/wayne_mi/0-0-0-37211"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Van Buren|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed on private land in Van Buren Township, but a bow may only be used on private grounds where the arrow cannot leave the property or endanger anyone. You also may not hunt within 450 feet of an occupied building without the owner's or occupant's permission, and bows are banned in township parks.",
+  "conditions": [
+   "Bow only on private grounds; arrow must not leave the property or endanger persons/property (Sec. 58-338(b)-(c))",
+   "No hunting or shooting any wild animal within 450 ft of an occupied dwelling/building or barn without the owner/tenant/occupant's specific permission, unless it is your own land (Sec. 58-337) - this local rule covers bows",
+   "No discharging any projectile or weapon, including a bow and arrow, in any park; no killing or shooting wildlife in parks (Sec. 62-24(9), (13))",
+   "No archery arrows shot in cemeteries (Sec. 28-16(23))"
+  ],
+  "areas_note": "Township parks and cemeteries closed. Belleville Lake firearm ban (Sec. 62-27) is firearms only.",
+  "ordinance": "Secs. 58-336, 58-337, 58-338; Sec. 62-24; Secs. 62-26, 62-27; Sec. 28-16(23)",
+  "quote": "No person, other than the owner, tenant or occupant, shall ... hunt or shoot any wild bird or wild animal while it is within such safety zone, without the specific permission",
+  "definition_quote": "Firearm means a weapon from which a dangerous projectile may be propelled by an explosive, or by gas or air.",
+  "searched_terms": "bow, bows, arrow(s), archery, crossbow, missile(s), projectile(s), hunt, hunting, deer, wildlife; read Ch. 58 Art. VII Div. 2 and Ch. 62; Municode Supplement 17, online 2026-02-23",
+  "sources": [
+   "https://library.municode.com/mi/van_buren_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH58OFMIPR_ARTVIIOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/van_buren_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH62PARE_ARTIIHU",
+   "https://library.municode.com/mi/van_buren_charter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH62PARE_ARTIINGE_S62-24PRPR",
+   "https://vbtmi.gov/"
+  ],
+  "contact": "Van Buren Township main line 734-699-8900 (vbtmi.gov)",
+  "open_question": "Same private-grounds wording as Redford; police interpretation for hunting not confirmed.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Romulus|city": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No Romulus ordinance restricts bows or bowhunting on private land. The city's firearm discharge ban defines firearm as an explosive device, so it does not cover bows; hunting and missile-propelling devices are banned only in city parks.",
+  "conditions": [
+   "No hunting or molesting wild animals in city parks (Sec. 38-11)",
+   "No carrying any missile-propelling device in parks without a council permit (Sec. 38-10)",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "City parks are closed. Detroit Metro Airport property needs the owner's permission.",
+  "ordinance": "Sec. 36-352 (definition), 36-353 (discharge of firearms), 36-355 (ranges/clubs), 38-10, 38-11",
+  "quote": "No person shall hunt, pursue with dogs, trap or in any way molest wild birds or animals within the limits of the parks.",
+  "definition_quote": "Firearm includes any rifle, pistol or other explosive device, which expels a single projectile at a velocity sufficient to kill, injure or damage persons, property or animals.",
+  "searched_terms": "bow, arrow, archery, crossbow, missile, projectile, hunt, hunting, deer, wildlife, weapon, dangerous weapon, shoot, kill, slingshot, air gun; Municode Supplement 30, online 2026-08-03",
+  "sources": [
+   "https://library.municode.com/mi/romulus/codes/code_of_ordinances?nodeId=PTIICOOR_CH36OF_ARTVIIOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/romulus/codes/code_of_ordinances?nodeId=PTIICOOR_CH38PARE_ARTIINGE_S38-11HU",
+   "https://www.romulusgov.com/"
+  ],
+  "contact": "City of Romulus 734-942-7500 (romulusgov.com)",
+  "open_question": "None in the code.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Belleville|city": {
+  "status": "unknown",
+  "previous_status": "unknown",
+  "verdict": "confirmed",
+  "summary": "Belleville has a code of ordinances (Ord. 25-001 amends its Chapter 54 Parks), but the full code is not published online. Only selected ordinances are posted, and none of them covers weapons or hunting, so I could not check its weapons chapter.",
+  "conditions": [],
+  "areas_note": "Ord. 25-001 bans feeding wild animals, including deer, in city parks. Treat parks as closed.",
+  "ordinance": "Full code not online; Ord. 2025-01 (Sec. 54-79, feeding wild animals in parks)",
+  "quote": "Wild Animal means any non-domesticated animal ... including but not limited to birds, squirrels, raccoons, opossums, deer",
+  "definition_quote": "",
+  "searched_terms": "Checked city Charter/Ordinances page (all posted ordinances listed), Ord. 24-002 Animals and Ord. 25-001 text, Municode/eCode360/web searches for a Belleville MI code: none found",
+  "sources": [
+   "https://bellevilleonthelake.com/charterordinances/",
+   "https://storage.googleapis.com/juniper-media-library/24/2025/09/Ordinance%2025-001%20Feeding%20animals.pdf"
+  ],
+  "contact": "Belleville City Clerk Julie Campbell, 734-697-9323 ext. 7010, JCampbell@belleville.mi.us (from bellevilleonthelake.com)",
+  "open_question": "Ask the Belleville clerk or police: 'Does the City of Belleville code of ordinances prohibit discharging a bow or crossbow, or hunting deer with archery equipment, anywhere in the city?'",
+  "confidence": "low",
+  "checked": "2026-12-22"
+ },
+ "Huron|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed in Huron Township, but no one may hunt (by any method) within 150 yards (450 ft) of an occupied home or farm building without WRITTEN permission from the owner, renter or occupant. Bows and hunting are banned in Lower Huron, Willow and Oakwoods Metroparks unless the park authority allows it.",
+  "conditions": [
+   "No hunting within 150 yards of an occupied building, dwelling or farm building without written permission of the owner, renter or occupant (Sec. 228-28B)",
+   "No bow and arrow possession/discharge and no hunting in Lower Huron, Willow or Oakwoods Metroparks without Huron-Clinton Metroparks authorization (Secs. 375-17, 375-18)",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "Lower Huron, Willow and Oakwoods Metroparks closed unless the Metroparks authority posts/permits archery hunting.",
+  "ordinance": "Sec. 228-28 (Weapons, amended 4-14-2021, Ord. 21-02); Secs. 375-16 to 375-18 (Metroparks)",
+  "quote": "A person shall not hunt or discharge a firearm within 150 yards of an occupied building ... without obtaining the written permission of the owner, renter, or occupant",
+  "definition_quote": "FIREARM: a weapon from which a dangerous projectile may be propelled by using explosives, gas, or air. (Code also defines 'other device capable of expelling a projectile' by springs, levers or other mechanical means, but no rule found that bans its use.)",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, deer, missile, projectile on eCode360 full-code search (HU3584); read Sec. 228-28 and Ch. 375 Art. II",
+  "sources": [
+   "https://ecode360.com/30925707",
+   "https://ecode360.com/30931307",
+   "https://ecode360.com/HU3584/search?query=bow%20OR%20arrow%20OR%20archery%20OR%20crossbow%20OR%20hunt%20OR%20hunting%20OR%20deer%20OR%20missile%20OR%20projectile"
+  ],
+  "contact": "Huron Township Hall (734) 753-4466 (from township building dept form); confirm on hurontownship-mi.gov",
+  "open_question": "Phone not confirmed on the township homepage itself.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Sumpter|township": {
+  "status": "allowed",
+  "previous_status": "allowed",
+  "verdict": "confirmed",
+  "summary": "No Sumpter Township ordinance restricts bows or bowhunting on private land. Its weapon rules cover firearms (defined to exclude spring devices and covering only explosive/air guns), and hunting is banned only in township parks.",
+  "conditions": [
+   "No hunting, killing or disturbing wildlife in township parks, and no weapons in parks (Secs. 16-35, 16-39, 16-43)",
+   "Landowner permission; state hunting rules"
+  ],
+  "areas_note": "Township parks (including Sherwood Park) closed.",
+  "ordinance": "Secs. 14-261 to 14-268 (weapons); Secs. 16-35, 16-39, 16-43 (parks)",
+  "quote": "It shall be unlawful for any person to hunt within any park.",
+  "definition_quote": "Firearm means any device ... designed ... to expel a projectile ... by the action of an explosive expansion of gas or air ... excluding ... (2) Any device which expels a projectile by the action of a spring.",
+  "searched_terms": "bow, bows, arrow(s), archery, crossbow, missile(s), projectile(s), hunt, hunting, deer, wildlife, dangerous weapon; Municode Supplement 30, online 2024-06-20 (older)",
+  "sources": [
+   "https://library.municode.com/mi/sumpter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH14OF_ARTVIIOFAGPUSA_DIV2WE",
+   "https://library.municode.com/mi/sumpter_township,_(wayne_co.)/codes/code_of_ordinances?nodeId=COOR_CH16PARE_ARTIITOPA_S16-35HUPR",
+   "https://www.sumptertwp.org/"
+  ],
+  "contact": "Sumpter Township (734) 461-6201 (sumptertwp.org)",
+  "open_question": "Online code last updated June 2024; ask the clerk if any weapons/hunting ordinance was adopted since.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Detroit|city": {
+  "status": "conditional",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Detroit's code has no citywide ban on bows or on hunting. Hunting is banned on all city-owned or city-controlled land (parks, open lots, grass plots, other open space) and boulevards, so only private land with the owner's permission is possible.",
+  "conditions": [
+   "Private land only, with the landowner's permission",
+   "No hunting on any park or 'public place' - which the code defines to include open places, park lots, grass plots and other open space owned or controlled by the City - or on any boulevard (Sec. 33-1-22, 33-1-1)",
+   "Firearm discharge ban (Sec. 31-13-25) does not cover bows: Detroit defines 'firearm' as expelling a projectile by an explosive (Sec. 31-13-1)",
+   "State license, season and trespass rules apply"
+  ],
+  "areas_note": "City-owned vacant lots count as 'public places' under Sec. 33-1-1, so they are closed too. Detroit Land Bank lots are a separate owner - permission still required and not confirmed.",
+  "ordinance": "Detroit City Code Sec. 33-1-22 (Hunting prohibited); Sec. 33-1-1 (definitions); Sec. 31-13-1, 31-13-25 (firearms); Sec. 31-13-44 (pneumatic guns); Sec. 47-4-6 (missiles - People Mover only)",
+  "quote": "No hunting is permitted upon any park or public place, as defined in Section 33-1-1 of this Code, or upon any boulevard",
+  "definition_quote": "Firearm means ... any weapon which will, is designed to, or may readily be converted to expel a projectile by action of an explosive.",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, deer, wildlife, \"dangerous weapon\", \"kill any\", spring, firearm means, discharge, kill, shoot, plus shoot, kill, wild animal, trap, weapon, dangerous, sling, injure, torment, molest, cruelty, game, bird. Municode full-code search, Supplement 4 (codified through Ord. 2024-32, eff. 6-25-2024; online 2026-01-26).",
+  "sources": [
+   "https://library.municode.com/mi/detroit/codes/code_of_ordinances",
+   "https://api.municode.com/search?clientId=1930 (full-text search)",
+   "https://detroitmi.gov/departments/police-department/report-crime"
+  ],
+  "contact": "Detroit Police non-emergency (Telephone Crime Reporting) (313) 267-4600 - detroitmi.gov",
+  "open_question": "Ask DPD: does any Detroit rule bar archery deer hunting on private residential land within city limits, and do Detroit Land Bank lots count as 'public places'?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Taylor|city": {
+  "status": "not_allowed",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "No bowhunting. Taylor's code makes it unlawful to hunt wild game anywhere in the city, separate from its bow-possession rule.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Taylor Code Sec. 32-354 (Hunting within limits of city); also Sec. 32-347 (bows outside home), Sec. 34-81/34-82 (parks), Sec. 6-51 (killing animals)",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game or to in any manner carry any gun, weapon or firearm within the city for the purpose of hunting",
+  "definition_quote": "Sec. 32-347 covers 'any bow made for the purpose of throwing or projecting missiles of any kind by any means whatsoever'",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, deer, wildlife, \"dangerous weapon\", \"kill any\", spring, firearm means, discharge, kill, shoot. Municode full-code search, Supplement 7 (codified through Ord. 25-525, adopted 11-18-2025).",
+  "sources": [
+   "https://library.municode.com/mi/taylor/codes/code_of_ordinances",
+   "https://api.municode.com/search?clientId=11655 (full-text search)"
+  ],
+  "contact": "Taylor City Hall (734) 287-6550 - cityoftaylor.com",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Brownstown|charter township": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Bowhunting is allowed. The township's gun-hunting ban (also on file with DNR) says it does not apply to bows, but a 1966 rule bans using any bow outside your home except on private grounds where the arrow cannot leave the property or endanger anyone.",
+  "conditions": [
+   "Private land with landowner permission",
+   "Shot must not endanger persons/property and the arrow must not leave the property (Part 102, Secs. 102.001-102.002)",
+   "Bows, arrows and crossbows banned in township parks and Metroparks land under Parts 131/132 park rules",
+   "Firearm hunting only in Pointe Mouillee State Game Area and Metroparks property (Part 103)"
+  ],
+  "areas_note": "Pointe Mouillee State Game Area (south end) follows state game area rules.",
+  "ordinance": "Part 102 (Secs. 102.001-102.002, 1966); Part 103 Sec. 103.001 (Ord. 220-4, 2011); Parts 131.005 and 132.004",
+  "quote": "This prohibition shall not apply to hunting with, or discharge of, a bow and arrow.",
+  "definition_quote": "Firearms shall mean a weapon from which a dangerous projectile may be propelled by an explosive, or by gas or air. (Part 104)",
+  "searched_terms": "bow, arrow, archery, crossbow, missile, projectile, hunt, hunting, deer, wildlife, dangerous weapon, discharge, safety zone, kill; Municode Compilation-General Ordinances Supplement 8, online 2026-05-28",
+  "sources": [
+   "https://library.municode.com/mi/brownstown_charter_township_(wayne_co.)/codes/compilation-general_ordinances?nodeId=PT102FI",
+   "https://library.municode.com/mi/brownstown_charter_township_(wayne_co.)/codes/compilation-general_ordinances?nodeId=PT103HUDIFI",
+   "https://www.michigan.gov/dnr/managing-resources/laws/controls/localcontrols/wayne/hunting",
+   "https://www.brownstown-mi.org/"
+  ],
+  "contact": "Brownstown Township 734-365-0065 (brownstown-mi.org)",
+  "open_question": "None significant.",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Flat Rock|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Flat Rock bans shooting or hunting wildlife anywhere in the city and bans shooting bows outside a licensed range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Flat Rock Code Sec. 58-239 (Hunting; trapping); Sec. 58-236 (Bows and arrows); Sec. 58-240 (Discharge prohibited)",
+  "quote": "It shall be unlawful to shoot or hunt wildlife in any place within the corporate area of the city.",
+  "sources": [
+   "https://library.municode.com/mi/flat_rock/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Rockwood|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Rockwood bans shooting or hunting wildlife anywhere in the city and bans shooting bows except at licensed ranges (trapping is allowed).",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Rockwood Code Sec. 258-50 (Hunting prohibitions); Sec. 258-41 (Bows and arrows); Sec. 258-51; Sec. 21-15 (Hunting)",
+  "quote": "It shall be unlawful to shoot or hunt wildlife in any place within the corporate area of the City.",
+  "sources": [
+   "https://ecode360.com/14498951",
+   "https://ecode360.com/14498945",
+   "https://ecode360.com/14498956",
+   "https://ecode360.com/11966530"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Gibraltar|city": {
+  "status": "conditional",
+  "previous_status": "conditional",
+  "verdict": "confirmed",
+  "summary": "Deer bowhunting is allowed ONLY on the Humbug Marsh Mainland Unit of the Detroit River International Wildlife Refuge with a U.S. Fish and Wildlife Service permit. The city bans discharging a bow anywhere else and states deer hunting is permitted in no other location.",
+  "conditions": [
+   "Only on the Humbug Marsh Mainland Unit (Detroit River International Wildlife Refuge)",
+   "Must carry a U.S. Fish and Wildlife Service hunting permit",
+   "State archery license, archery season, and all refuge rules"
+  ],
+  "areas_note": "Everywhere else in Gibraltar: no deer hunting and no bow discharge (Sec. 22-174(c)).",
+  "ordinance": "Sec. 22-174 (Hunting and weapon control; Ord. 383, 4-25-2016)",
+  "quote": "White Tailed Deer hunting is permitted in no other location within the boundaries of the City of Gibraltar.",
+  "definition_quote": "22-174(c): unlawful to discharge any ... firearm, air gun, sling shot, bow and arrows, or missile propelling implement within the city, except as provided in (a)",
+  "searched_terms": "bow, arrow, archery, crossbow, missile, projectile, hunt, hunting, deer, wildlife, dangerous weapon; Municode Supplement 11, online 2025-05-28",
+  "sources": [
+   "https://library.municode.com/mi/gibraltar/codes/code_of_ordinances?nodeId=PTIICOOR_CH22OFMIPR_ARTIVOFINPUSA_DIV2WE",
+   "https://cityofgibraltarmi.gov/"
+  ],
+  "contact": "City of Gibraltar (734) 676-3900 (cityofgibraltarmi.gov)",
+  "open_question": "Whether the refuge still runs the Humbug Marsh archery permit hunt this season (check with USFWS Detroit River refuge).",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Ile|township": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Grosse Ile bans hunting by any means and specifically bans carrying or shooting a bow for hunting, even on private land. No public deer-hunt program found in the code.",
+  "conditions": [],
+  "areas_note": "Target shooting with a bow on your own private property is allowed if arrows stay on the property, but not hunting.",
+  "ordinance": "Grosse Ile Code Ch. 132, Sec. 132-1 (Hunting prohibited); Ch. 107, Sec. 107-5D",
+  "quote": "It shall be unlawful for any person to hunt by any means any birds, animals or fowl within the Township.",
+  "sources": [
+   "https://ecode360.com/8583465",
+   "https://ecode360.com/8158982"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Trenton|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting on private or city land. Trenton bans hunting with any device that kills, and bans shooting real (non-rubber-tipped) arrows, except on federally managed land as part of its programs.",
+  "conditions": [],
+  "areas_note": "Exception: federal refuge land (Detroit River International Wildlife Refuge, e.g. Humbug Marsh Mainland Unit) when part of the refuge's own permit hunt.",
+  "ordinance": "Trenton Code Sec. 66-156 (Hunting and trapping); Sec. 66-157 (Archery equipment, Ord. 787, 2016)",
+  "quote": "unlawful ... to hunt or trap wild game ... within the city limits using devices which kill, maim or otherwise injure",
+  "sources": [
+   "https://library.municode.com/mi/trenton/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Woodhaven|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Woodhaven bans hunting wild game, or carrying any weapon to hunt, anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Woodhaven Code Sec. 66-454 (Hunting within city)",
+  "quote": "It shall be unlawful for any person within the city to hunt wild game, or in any manner carry any gun, weapon or firearm",
+  "sources": [
+   "https://library.municode.com/mi/woodhaven/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Riverview|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Riverview bans hunting or pursuing game anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Riverview Code Sec. 38-121 (Hunting prohibited)",
+  "quote": "It shall be unlawful for any person to hunt or pursue game within the city.",
+  "sources": [
+   "https://library.municode.com/mi/riverview/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Southgate|city": {
+  "status": "conditional",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Searched Southgate's whole code (current through 12-31-2025): no rule bans bows or hunting outside parks. The firearm-discharge ban covers guns and devices with 'like effect and noise', not bows.",
+  "conditions": [
+   "Private land only, with the landowner's permission",
+   "Not in city parks or public grounds (park rules set by Parks and Recreation Commission, Ch. 1062)",
+   "No possessing a bow with intent to use it unlawfully against another (Sec. 692.02(b))",
+   "State license, season and trespass rules apply"
+  ],
+  "areas_note": "",
+  "ordinance": "Southgate Codified Ordinances Ch. 692 (692.01 discharge of firearms; 692.02 dangerous weapons); 610.12 (cruelty - 'needlessly' kill); Ch. 1062 (parks)",
+  "quote": "No person shall discharge any firearm or other instrument producing a like effect and noise in the City, except ... as otherwise permitted by law.",
+  "definition_quote": "No local 'firearm' definition covering bows found; 692.11 uses state MCL 750.222.",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, missile, projectile, deer, wildlife, kill, shoot, wild animal, firearm, sling, spring gun, weapon, plus park rules, recreation area, molest, air rifle, trap, fire any, game. American Legal full-code search, current through 12-31-2025.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/southgatemi/latest/southgate_mi/0-0-0-1",
+   "https://codelibrary.amlegal.com/api/search (Southgate full-code search)"
+  ],
+  "contact": "Southgate City Hall (734) 258-3010 - southgatemi.gov",
+  "open_question": "Ask Southgate police: do they treat a bow as an 'instrument producing a like effect' under 692.01, and is archery deer hunting on private land allowed?",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Wyandotte|city": {
+  "status": "conditional",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Searched Wyandotte's whole code (current through Ord. 1556, 7-14-2025): no rule bans bows or hunting. Its only discharge ban is for firearms, which the code does not define to include bows.",
+  "conditions": [
+   "Private land only, with the landowner's permission",
+   "Not in city parks or on city-owned property (Ch. 97 park rules)",
+   "State license, season and trespass rules apply"
+  ],
+  "areas_note": "",
+  "ordinance": "Wyandotte Code Ch. 154 (154.001 discharge of firearms; 154.003 dangerous weapons); Ch. 97 (parks and city-owned property); Ch. 90 (animals)",
+  "quote": "It shall be unlawful for any person to discharge any firearm, except in the lawful defense of his or her person or property or as otherwise permitted by law.",
+  "definition_quote": "No code definition of 'firearm' found; no bow, arrow, archery, crossbow or hunting ban anywhere in the code.",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, missile, projectile, deer, wildlife, kill, shoot, wild animal, firearm, sling, spring gun, weapon, plus killing, animals and fowl, molest, trap, firearm means, injure animal. American Legal full-code search, 2026 S-6 (current through Ord. 1556, passed 7-14-2025).",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/wyandotte/latest/wyandotte_mi/0-0-0-1",
+   "https://codelibrary.amlegal.com/api/search (Wyandotte full-code search)"
+  ],
+  "contact": "Wyandotte Police Department (wyandottemi.gov) - phone not verified, the official site blocked automated access",
+  "open_question": "Ask Wyandotte police to confirm archery deer hunting on private land is allowed (code is silent).",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Allen Park|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Allen Park bans unauthorized hunting of any animal or wildlife anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Allen Park Code Sec. 6-16 (Hunting prohibited, Ord. 2005-07)",
+  "quote": "No unauthorized person shall hunt, trap or pursue any animal or wildlife at any time within the city.",
+  "sources": [
+   "https://library.municode.com/mi/allen_park/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Lincoln Park|city": {
+  "status": "not_allowed",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "No bowhunting. Lincoln Park's disorderly-persons law bans discharging any firearm, air rifle, slingshot, crossbow 'or other dangerous weapon' in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Lincoln Park Codified Ordinances 666.01(c)(4) (Disorderly persons); 692.01 (firearm defined); 1062 (parks)",
+  "quote": "No person shall ... (4) Discharge any firearm, air rifle, sling shot, crossbow or other dangerous weapon, or have any such dangerous weapon in his or her possession in any public street, park or place",
+  "definition_quote": "Firearm ... includes any weapon from which a dangerous projectile may be propelled by using explosives, gas or air (692.01)",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, missile, projectile, deer, wildlife, kill, shoot, wild animal, firearm, sling, spring gun, weapon. American Legal full-code search, current through 1-26-2026.",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/lincolnpark/latest/lincolnpark_mi/0-0-0-36591",
+   "https://codelibrary.amlegal.com/api/search (Lincoln Park full-code search)"
+  ],
+  "contact": "Lincoln Park City Hall (313) 386-1800 - citylp.com",
+  "open_question": "Wording is ambiguous on whether the location phrase ('in any public street, park or place') limits the discharge ban; treat as banned unless Lincoln Park police say otherwise.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Melvindale|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Melvindale bans shooting a bow and arrow anywhere in the city except at a council-approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Melvindale Code Sec. 15-181 (Discharging in city)",
+  "quote": "unlawful for any person to discharge any firearm, air rifle, air pistol or bow and arrow in the city",
+  "sources": [
+   "https://library.municode.com/mi/melvindale/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Ecorse|city": {
+  "status": "unknown",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Leaning yes, but NOT confirmed: Ecorse's new 2025 weapons chapter defines bows and crossbows but only bans discharging firearms, air rifles and slingshots; bows are only punished if used carelessly to damage property. Hunting is banned in city parks. Call before hunting here.",
+  "conditions": [
+   "Private land only, with the landowner's permission",
+   "No hunting or trapping in any city park or recreation ground (Sec. 18-1(e))",
+   "Careless bow use that damages property is a misdemeanor (Sec. 17-119)",
+   "State license, season and trespass rules apply"
+  ],
+  "areas_note": "Ecorse is small and mostly built-up/industrial; little usable land.",
+  "ordinance": "Ecorse Code Ch. 17, Art. VI, Div. 2 (Secs. 17-110 to 17-120, Ord. of 8-5-25); Sec. 18-1 (parks); Sec. 5-16(e) (cruelty - hunting exemption)",
+  "quote": "It shall be unlawful for any person to discharge any firearm, air rifle or slingshot (Sec. 17-117(a))",
+  "definition_quote": "Bow means a device for propelling an arrow from a string drawn, held, and released by hand ... Firearms ... expel a projectile by action of an explosive (Sec. 17-111)",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, deer, wildlife, \"dangerous weapon\", \"kill any\", spring, firearm means, discharge, kill, shoot. Municode full-code search, Supplement 7 (codified through Ord. of 11-25-2025).",
+  "sources": [
+   "https://library.municode.com/mi/ecorse/codes/code_of_ordinances",
+   "https://api.municode.com/search?clientId=2039 (full-text search)"
+  ],
+  "contact": "Ecorse City Clerk, (313) 386-2520 ext. 7021, kwhitsett@ecorsemi.gov (from ecorsemi.gov)",
+  "open_question": "Sec. 5-16(e) exempts lawful hunting only 'where such activity is or may be authorized within the City of Ecorse' - ask Ecorse police whether archery deer hunting on private land is authorized.",
+  "confidence": "low",
+  "checked": "2026-12-22"
+ },
+ "River Rouge|city": {
+  "status": "unknown",
+  "previous_status": "unknown",
+  "verdict": "confirmed",
+  "summary": "River Rouge's general code of ordinances is not on Municode, American Legal or eCode360, and the city website did not respond, so this could not be checked. Treat as off-limits until River Rouge police confirm.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "",
+  "quote": "",
+  "definition_quote": "",
+  "searched_terms": "Looked for the code on Municode (state client list), American Legal (client lookup), eCode360 and the city site (cityofriverrouge.com - no response 2026-12-22); only the 2021 zoning ordinance is online.",
+  "sources": [
+   "https://energyzoning.org/sites/default/files/PDF/2616368760_City%20of%20River%20Rogue_Wayne_20240713.pdf"
+  ],
+  "contact": "River Rouge City Clerk (no official contact page could be reached; check cityofriverrouge.com)",
+  "open_question": "Ask River Rouge police/clerk: does the city code ban discharging a bow or hunting in the city?",
+  "confidence": "low",
+  "checked": "2026-12-22"
+ },
+ "Hamtramck|city": {
+  "status": "not_allowed",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Treat as no bowhunting. Hamtramck bans slaughtering any animal in the city except licensed food businesses, police, or 'as permitted by law'. It is also fully built-up.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Hamtramck Code Sec. 90.005(E) (slaughter of animals); 90.005(D) (wild birds); Ch. 133 (weapons - firearms only)",
+  "quote": "No person shall slaughter any animal in the city except for properly licensed commercial facilities ... or police in the course of their duties or as permitted by law.",
+  "definition_quote": "Firearm: any weapon from which a dangerous projectile may be propelled by using explosives, gas or air (Sec. 133.020)",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, missile, projectile, deer, wildlife, kill, shoot, wild animal, firearm, sling, spring gun, weapon, plus slaughter. American Legal full-code search, current through Ord. 2026-173 (passed 11-10-2026).",
+  "sources": [
+   "https://codelibrary.amlegal.com/codes/hamtramck/latest/hamtramck_mi/0-0-0-16080",
+   "https://codelibrary.amlegal.com/api/search (Hamtramck full-code search)"
+  ],
+  "contact": "Hamtramck City Hall 313-800-5233 - hamtramck.us",
+  "open_question": "Does 'as permitted by law' in Sec. 90.005(E) cover a state-licensed archery deer hunt? Ask Hamtramck police.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Highland Park|city": {
+  "status": "not_allowed",
+  "previous_status": "unknown",
+  "verdict": "changed",
+  "summary": "Treat as no bowhunting. Highland Park bans anyone but city authorities from killing 'any cattle, sheep, hogs or other animals' in the city without City Council permission, and bans bows in parks.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Highland Park Codified Ordinances 608.02 (Killing animals); Part Ten Ch. 1062 park rules (d) (bows)",
+  "quote": "No person, except the duly constituted authorities of the City, shall kill any cattle, sheep, hogs or other animals in the City without first obtaining permission to do so from Council.",
+  "definition_quote": "",
+  "searched_terms": "bow, arrow, archery, crossbow, hunt, hunting, missile, projectile, deer, wildlife, \"dangerous weapon\", \"kill any\", spring, firearm means, discharge, kill, shoot. Municode full-text search of the PDF-only codified ordinances (old edition, dated 2003, posted 2014 - may be out of date).",
+  "sources": [
+   "https://library.municode.com/mi/highland_park/codes/codified_ordinances",
+   "https://api.municode.com/search?clientId=12973 (full-text search)"
+  ],
+  "contact": "Highland Park City Hall 313-252-0050 - highlandparkmi.gov",
+  "open_question": "Online code is old (2003/2014); ask the clerk whether 608.02 is still in force and whether it applies to deer.",
+  "confidence": "medium",
+  "checked": "2026-12-22"
+ },
+ "Harper Woods|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Harper Woods bans shooting any bow, crossbow or compound bow anywhere in the city except archery practice on a laid-out course.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Harper Woods Code Sec. 14-63 (Bows and arrows, projectiles)",
+  "quote": "unlawful for any person to shoot a bow and arrow, crossbow or compound bow ... anywhere within the corporate limits",
+  "sources": [
+   "https://library.municode.com/mi/harper_woods/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Pointe|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. The City of Grosse Pointe bans shooting a bow and arrow anywhere in the city except at an approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Grosse Pointe Code Sec. 46-181 (Discharging weapon)",
+  "quote": "No person shall discharge any firearm, air rifle, air pistol or bow and arrow in the city",
+  "sources": [
+   "https://library.municode.com/mi/grosse_pointe/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Pointe Park|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Grosse Pointe Park bans shooting a bow and arrow anywhere in the city, with no exceptions listed.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Grosse Pointe Park Code Sec. 28-288 (Discharge of firearms, sling shots or other devices)",
+  "quote": "No person shall discharge any firearm, air rifle or air pistol, bow and arrow, or sling shot in the City.",
+  "sources": [
+   "https://library.municode.com/mi/grosse_pointe_park/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Pointe Farms|city": {
+  "status": "not_allowed",
+  "previous_status": "not_allowed",
+  "verdict": "confirmed",
+  "summary": "No bowhunting. The city's current General Offenses ordinance (posted on the city site 5-2-2025) counts a bow and arrow as a 'firearm' and bans discharging any firearm in the city except at an approved range.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Grosse Pointe Farms Code 7-07 (General Offenses Ord. No. 185), Sections 19 and 21",
+  "quote": "It shall be unlawful to discharge any firearm in the City except when lawfully acting in the defense of persons or property ... or at a contest at an established range",
+  "definition_quote": "any firearm, taser, air rifle, air pistol, sling shot, bow and arrow ... (hereinafter in this Ordinance each of said devices is referred to as a \"firearm\")",
+  "searched_terms": "bow, arrow, hunt, firearm, weapon, missile, kill, wild, deer, discharge, spring in 7-07 General Offenses, 7-05 Animal Regulation and 8-04 Parks PDFs from the city website (7-07 updated 2025-05-02; text shows Am. July 9, 2018).",
+  "sources": [
+   "https://www.grossepointefarms.org/departments/city_clerk/code_of_ordinances_and_city_charter.php",
+   "https://www.grossepointefarms.org/Document_center/Code%20of%20Ordinances/7-07-general-offenses-updated-20250502/7-07%20General%20Offenses%20updated%2020250502.pdf"
+  ],
+  "contact": "Grosse Pointe Farms Public Safety (313) 885-2100; City Hall (313) 885-6600 - grossepointefarms.org",
+  "open_question": "",
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Pointe Woods|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Grosse Pointe Woods bans hunting animals or birds and bans shooting a bow and arrow anywhere in the city.",
+  "conditions": [],
+  "areas_note": "",
+  "ordinance": "Grosse Pointe Woods Code Sec. 28-439(b) (Hunting prohibited); Sec. 28-434 (Discharge prohibited)",
+  "quote": "It shall be unlawful for any person to hunt animals or birds in the city.",
+  "sources": [
+   "https://library.municode.com/mi/grosse_pointe_woods/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ },
+ "Grosse Pointe Shores|city": {
+  "status": "not_allowed",
+  "summary": "No bowhunting. Grosse Pointe Shores bans hunting or killing wildlife by any means, and its weapons code counts a bow and arrow as a 'firearm' that cannot be discharged.",
+  "conditions": [],
+  "areas_note": "Applies to the whole city (it straddles Wayne and Macomb counties).",
+  "ordinance": "Grosse Pointe Shores Code Sec. 20-414 (Wildlife and hunting); Secs. 20-401, 20-402",
+  "quote": "No person shall hunt or trap with firearms, dogs or otherwise, any game animals, birds or other wildlife",
+  "sources": [
+   "https://library.municode.com/mi/grosse_pointe_shores/codes/code_of_ordinances"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-22"
+ }
+}

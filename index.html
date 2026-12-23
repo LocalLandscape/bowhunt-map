@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bowhunt map</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ok:#22c55e;--cond:#facc15;--no:#ef4444;--unk:#9ca3af;--ink:#0f1a13;--card:#ffffff;--brand:#3CB64B}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;font:15px/1.45 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:#0b120d}
+#map{position:fixed;inset:0}
+.bar{position:fixed;z-index:1000;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;gap:8px;align-items:center;pointer-events:none}
+.bar>*{pointer-events:auto}
+.title{background:rgba(11,18,13,.85);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;font-size:15px;white-space:nowrap}
+.title a{color:#9fe3a8;text-decoration:none;font-weight:500;font-size:12px;display:block}
+#q{flex:1;height:44px;border-radius:12px;border:0;padding:0 12px;font:16px "Schibsted Grotesk",sans-serif;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.btns{position:fixed;z-index:1000;right:10px;top:calc(env(safe-area-inset-top) + 64px);display:flex;flex-direction:column;gap:8px}
+.btn{width:44px;height:44px;border-radius:12px;border:0;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(0,0,0,.3);display:grid;place-items:center;cursor:pointer;font:700 12px "Schibsted Grotesk",sans-serif;color:var(--ink)}
+.btn svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.on{background:var(--brand);color:#fff}.btn.on svg{stroke:#fff}
+.legend{position:fixed;z-index:1000;left:10px;bottom:calc(env(safe-area-inset-bottom) + 12px);background:rgba(11,18,13,.88);color:#fff;border-radius:12px;padding:8px 10px;font-size:13px}
+.legend.min>*:not(.lh){display:none}.lh{all:unset;display:block;font-weight:800;cursor:pointer;padding:2px 2px 4px}
+.legend button{all:unset;display:flex;align-items:center;gap:8px;padding:4px 2px;cursor:pointer}
+.legend button.off{opacity:.4;text-decoration:line-through}
+.sw{width:16px;height:16px;border-radius:4px;border:2px solid #fff3}
+.sheet{position:fixed;z-index:1100;left:0;right:0;bottom:0;max-height:62vh;overflow:auto;background:var(--card);border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.35);padding:14px 16px calc(env(safe-area-inset-bottom) + 18px);transform:translateY(110%);transition:transform .22s ease}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet{left:auto;right:12px;bottom:12px;width:420px;border-radius:18px;max-height:80vh}}
+@media(prefers-reduced-motion:reduce){.sheet{transition:none}}
+.sheet h2{margin:0;font-size:24px;line-height:1.1;font-weight:800}
+.sheet .sub{color:#56615a;font-size:13px;margin:2px 0 10px}
+.pill{display:inline-block;padding:5px 10px;border-radius:999px;font-weight:800;font-size:14px;margin-bottom:10px}
+.sheet ul{padding-left:18px;margin:6px 0}
+.sheet h3{font-size:13px;margin:14px 0 4px;color:#56615a;font-weight:700}
+.quote{border-left:3px solid #ddd;padding-left:10px;color:#333;font-style:italic}
+.sheet a{color:#167a2a;word-break:break-word}
+.x{position:sticky;top:0;float:right;width:44px;height:44px;border:0;border-radius:12px;background:#eef2ef;font-size:22px;cursor:pointer}
+.small{font-size:12px;color:#6b746e}
+.lbl{background:none;border:0;box-shadow:none;color:#fff;font-weight:800;font-size:12px;text-shadow:0 0 3px #000,0 0 6px #000;white-space:nowrap}
+.lbl::before{display:none}
+.msg{position:fixed;z-index:1200;left:50%;top:calc(env(safe-area-inset-top) + 64px);transform:translateX(-50%);background:#0b120d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;max-width:88vw;display:none}
+.info{white-space:normal}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="bar">
+  <div class="title">Bowhunt map<span style="display:block;color:#9fe3a8;font-weight:500;font-size:12px">SE Michigan</span></div>
+  <input id="q" type="search" placeholder="Find a town or township" list="towns" autocomplete="off">
+  <datalist id="towns"></datalist>
+</div>
+<div class="btns">
+  <button class="btn" id="bSat" title="Satellite or street map">MAP</button>
+  <button class="btn" id="bFill" title="Shading on or off"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14l6-6 10 10"/></svg></button>
+  <button class="btn" id="bInfo" title="State rules"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+</div>
+<div class="legend" id="legend"></div>
+<div class="sheet" id="sheet"></div>
+<div class="msg" id="msg"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+{
+const COLORS = {allowed:'#22c55e', conditional:'#facc15', not_allowed:'#ef4444', unknown:'#94a3b8', not_researched:'#64748b'};
+const LABELS = {allowed:'Bowhunting allowed', conditional:'Allowed with conditions (tap)', not_allowed:'No bowhunting', unknown:'Unknown: treat as no', not_researched:'Not researched yet'};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const store = { get(k,d){ try{ const v = localStorage.getItem('bh_'+k); return v==null?d:JSON.parse(v) }catch(e){ return d } }, set(k,v){ try{ localStorage.setItem('bh_'+k, JSON.stringify(v)) }catch(e){} } };
+
+const map = L.map('map', {zoomControl:false, preferCanvas:false}).setView(store.get('view',[42.58,-83.28]), store.get('zoom',11));
+L.control.zoom({position:'bottomright'}).addTo(map);
+[['legal',405],['parks',410],['zones',415],['pub',420]].forEach(([n,z]) => { map.createPane(n).style.zIndex = z });
+L.control.scale({imperial:true, metric:false, position:'bottomright'}).addTo(map);
+
+const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+const sat = L.layerGroup([
+  L.tileLayer(esri+'World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19, attribution:'Imagery Esri, Maxar'}),
+  L.tileLayer(esri+'Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19, opacity:.9}),
+  L.tileLayer(esri+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {maxZoom:20, maxNativeZoom:19})
+]);
+const streets = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:20, maxNativeZoom:19, attribution:'OpenStreetMap contributors'});
+let useSat = store.get('sat', true);
+function setBase(){ (useSat?streets:sat).remove(); (useSat?sat:streets).addTo(map); $('bSat').textContent = useSat?'STREET':'SAT'; store.set('sat',useSat) }
+setBase();
+$('bSat').onclick = () => { useSat = !useSat; setBase() };
+
+let fill = store.get('fill', true);
+let hidden = new Set(store.get('hidden', []));
+let rules = {}, state = null, layers = [], legalLayer = null, byKey = {}, labels = L.layerGroup().addTo(map);
+
+function statusOf(f){ const r = rules[f.properties.key]; return r ? r.status : 'not_researched' }
+function style(f){
+  const s = statusOf(f), c = COLORS[s] || COLORS.unknown, vill = f.properties.kind === 'village';
+  if (hidden.has(s)) return {opacity:0, fillOpacity:0, weight:0};
+  return {color:c, weight: vill?3:4, opacity:1, fillColor:c, fillOpacity: !fill || s==='allowed' || s==='conditional' ? 0 : (s==='not_allowed'?.3:.4), dashArray: s==='unknown'||s==='not_researched' ? '8 6' : null};
+}
+function msg(t, ms=3500){ const m=$('msg'); m.textContent=t; m.style.display='block'; clearTimeout(msg.t); msg.t=setTimeout(()=>m.style.display='none', ms) }
+
+function showTown(f){
+  const p = f.properties, r = rules[p.key] || {}, s = r.status || 'not_researched', c = COLORS[s];
+  const list = a => (a&&a.length) ? '<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>' : '';
+  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button>
+    <h2>${esc(p.nm)}</h2>
+    <div class="sub">${esc(p.kind)}, ${esc(p.county)} County${p.kind==='village'?' (village rules apply inside; township rules apply around it)':''}</div>
+    <span class="pill" style="background:${c};color:${s==='allowed'||s==='conditional'?'#0f1a13':'#fff'}">${LABELS[s]}</span>
+    ${s==='unknown'?'<div style="background:#f1f5f9;border-left:4px solid #64748b;padding:8px 10px;margin-bottom:10px;font-weight:700">We don’t know the answer here yet. The written law doesn’t settle it, so treat this town as NO until the town confirms. Everything we found is below.</div>':''}
+    <div>${esc(r.summary || 'Not researched yet. Treat as unknown and call the township or city before hunting.')}</div>
+    ${r.conditions&&r.conditions.length?'<h3>Conditions</h3>'+list(r.conditions):''}
+    ${r.areas_note?'<h3>Where in town</h3><div>'+esc(r.areas_note)+'</div>':''}
+    ${r.quote?'<h3>What the ordinance says</h3><div class="quote">'+esc(r.quote)+'</div>':''}
+    ${r.ordinance?'<div class="small" style="margin-top:6px">'+esc(r.ordinance)+'</div>':''}
+    ${/repeal/i.test((r.ordinance||'')+(r.summary||'')+(r.conditions||[]).join(' '))?'<div class="small" style="margin-top:4px"><b>Repealed</b> means that section was removed from the law. It no longer applies; it is listed only to show it was checked.</div>':''}
+    ${r.open_question?'<h3>Still unclear</h3><div>'+esc(r.open_question)+'</div>':''}
+    ${r.contact?'<h3>Who to call</h3><div>'+esc(r.contact)+'</div>':''}
+    ${r.sources&&r.sources.length?'<h3>Sources</h3>'+r.sources.map(u=>/^https?:\/\//.test(u)?'<div><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,70))+'</a></div>':'').join(''):''}
+    <p class="small">${r.confidence?'How sure: '+esc(r.confidence)+'. ':''}${r.checked?'Checked '+esc(r.checked)+'. ':''}${r.verdict?'Double-checked by a second researcher. ':''}State law still applies: you need the landowner's permission on private land. (The state's 450 ft safety zone is for guns, not bows, but some towns set their own distance for bows; see conditions.) Ordinances change, so call the clerk if it matters.</p>`;
+  $('sheet').classList.add('open');
+  $('sx').onclick = () => $('sheet').classList.remove('open');
+}
+
+function showState(){
+  const s = state || {}, sec = (t, o) => o ? `<h3>${t}</h3><div class="info">${esc(o.text || o.summary || '')}</div>${o.source?'<div class="small"><a href="'+esc(o.source)+'" target="_blank" rel="noopener">Source</a></div>':''}` : '';
+  const pl = (s.public_land||[]).map(p=>`<li><b>${esc(p.name)}</b> (${esc(p.county)}): ${esc(p.archery_deer)}. ${esc(p.notes)}</li>`).join('');
+  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>Michigan rules everywhere</h2>
+   <div class="sub">These apply on top of each town's rules.</div>
+   ${sec('Safety zone', s.safety_zone)}${sec('Landowner permission', s.trespass)}${sec('DMU 499 and seasons', s.dmu499)}${sec('Crossbows', s.crossbow)}${sec('Can towns ban bows?', s.local_authority)}
+   ${pl?'<h3>Public land nearby</h3><ul>'+pl+'</ul>':''}
+   <p class="small">How to read the map: green = bowhunting allowed, yellow = allowed only with conditions (tap the town), red = banned, gray dashed = could not confirm. Lines come from U.S. Census 2024 boundaries; they follow roads closely but can be off by a few yards, so stay clear of the exact line. ${s.checked?'Checked '+esc(s.checked)+'.':''}</p>`;
+  $('sheet').classList.add('open');
+  $('sx').onclick = () => $('sheet').classList.remove('open');
+}
+$('bInfo').onclick = showState;
+
+function legend(){
+  const counts = {};
+  layers.forEach(l => { const s = statusOf(l.feature); counts[s] = (counts[s]||0)+1 });
+  $('legend').innerHTML = '<span class="lh" id="lh">Key (tap to hide)</span>' + Object.keys(LABELS).filter(k=>counts[k]).map(k=>`<button data-k="${k}" class="${hidden.has(k)?'off':''}"><span class="sw" style="background:${COLORS[k]}"></span>${LABELS[k]} (${counts[k]})</button>`).join('');
+  $('legend').insertAdjacentHTML('beforeend', [['#b91c1c','Closed zone or 2-mile park rule'],['#7f1d1d','Park: no hunting'],['#7e22ce','Park: permit hunt only']].map(([c,t])=>`<div style="display:flex;align-items:center;gap:8px;padding:4px 2px"><span class="sw" style="background:${c}"></span>${t}</div>`).join(''));
+  $('legend').classList.toggle('min', !!store.get('legmin', false)); $('lh').textContent = store.get('legmin', false) ? 'Key (tap to show)' : 'Key (tap to hide)';
+  $('lh').onclick = () => { store.set('legmin', !store.get('legmin', false)); legend() };
+  $('legend').querySelectorAll('button').forEach(b => b.onclick = () => { const k=b.dataset.k; hidden.has(k)?hidden.delete(k):hidden.add(k); store.set('hidden',[...hidden]); restyle() });
+}
+function legalStyle(f){ const s = statusOf(f); if (hidden.has(s) || (s!=='allowed' && s!=='conditional')) return {stroke:false, fillOpacity:0}; return {stroke:false, fillColor:COLORS[s], fillOpacity: fill ? .4 : 0} }
+function restyle(){ layers.forEach(l => l.setStyle(style(l.feature))); if (legalLayer) legalLayer.setStyle(legalStyle); legend(); drawLabels() }
+$('bFill').onclick = () => { fill = !fill; store.set('fill',fill); $('bFill').classList.toggle('on', !fill); restyle() };
+$('bFill').classList.toggle('on', !fill);
+
+function drawLabels(){
+  labels.clearLayers();
+  if (map.getZoom() < 11) return;
+  const b = map.getBounds();
+  layers.forEach(l => { const p = l.feature.properties; if (!p.center || !b.contains(p.center)) return;
+    if (p.kind!=='village' && map.getZoom()<12 && l.feature.properties.small) return;
+    labels.addLayer(L.marker(p.center, {interactive:false, icon:L.divIcon({className:'lbl', html:esc(p.nm), iconSize:null})})) });
+}
+map.on('zoomend moveend', () => { drawLabels(); store.set('view', [map.getCenter().lat, map.getCenter().lng]); store.set('zoom', map.getZoom()) });
+
+function inside([lat,lng], f){
+  const g = f.geometry, polys = g.type==='Polygon'?[g.coordinates]:g.coordinates;
+  const inRing = ring => { let c=false; for(let i=0,j=ring.length-1;i<ring.length;j=i++){ const [xi,yi]=ring[i],[xj,yj]=ring[j]; if(((yi>lat)!==(yj>lat)) && (lng < (xj-xi)*(lat-yi)/(yj-yi)+xi)) c=!c } return c };
+  return polys.some(poly => inRing(poly[0]) && !poly.slice(1).some(inRing));
+}
+
+$('q').addEventListener('change', () => {
+  const v = $('q').value.trim().toLowerCase(); if (!v) return;
+  const l = layers.find(l => l.feature.properties.label.toLowerCase() === v) || layers.find(l => l.feature.properties.nm.toLowerCase().startsWith(v));
+  if (l) { map.fitBounds(l.getBounds(), {padding:[30,30]}); showTown(l.feature); $('q').blur() } else msg('No town by that name on the map');
+});
+
+Promise.all(['boundaries.json','rules.json','state.json'].map(u => fetch(u, {cache:'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)))
+.then(([geo, r, s]) => {
+  if (!geo) { msg('Could not load the boundary lines.', 8000); return }
+  rules = r || {}; state = s;
+  // townships and cities first, villages last so they sit on top and win the tap
+  const feats = geo.features.sort((a,b) => (a.properties.kind==='village') - (b.properties.kind==='village'));
+  feats.forEach(f => {
+    const lyr = L.geoJSON(f, {style, onEachFeature: (ft, l) => l.on('click', e => { L.DomEvent.stop(e); showTown(ft) })}).addTo(map);
+    const inner = lyr.getLayers()[0]; inner.feature = f; layers.push(inner);
+  });
+  $('towns').innerHTML = feats.map(f => '<option value="'+esc(f.properties.label)+'">').join('');
+  legend(); drawLabels();
+  layers.forEach(l => byKey[l.feature.properties.key] = l.feature);
+  fetch('legal.json').then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
+    legalLayer = L.geoJSON(g, {pane:'legal', style:legalStyle, onEachFeature:(ft,l)=>l.on('click', e => { if (!byKey[ft.properties.key]) return; L.DomEvent.stop(e); showTown(byKey[ft.properties.key]) })}).addTo(map) });
+  fetch('parks.json').then(r => r.ok ? r.json() : null).then(g => { if (!g) return;
+    const PS = {park:{color:'#fecaca', weight:1, fillColor:'#7f1d1d', fillOpacity:.5}, program:{color:'#e9d5ff', weight:2, fillColor:'#7e22ce', fillOpacity:.45}, private:{color:'#ffffff', weight:1.5, dashArray:'3 4', fillOpacity:0}};
+    const pk = L.geoJSON(g, {pane:'parks', style:f => PS[f.properties.kind] || PS.park, onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); showPark(ft.properties) })});
+    const sync = () => map.getZoom() >= 12 ? pk.addTo(map) : pk.remove(); map.on('zoomend', sync); sync() });
+  fetch('zones.json').then(r => r.ok ? r.json() : null).then(z => {
+    if (!z) return;
+    L.geoJSON(z, {pane:'zones', style: f => ({color:'#b91c1c', weight:3, fillColor:'#ef4444', fillOpacity: f.properties.exact ? .5 : .12, dashArray: f.properties.exact ? null : '4 6'}),
+      onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); const p = ft.properties;
+        $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.nm)}</h2><div class="sub">${p.exact?'Closed zone inside the township (drawn from survey sections)':'Closed zone inside the township. Outline is APPROXIMATE (bigger than the real zone)'}</div><span class="pill" style="background:#ef4444;color:#fff">No bowhunting here</span><div>${esc(p.note)}</div><p class="small">The rest of the township follows the township's rules. Tap outside this box to see them.</p>`;
+        $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open') })}).addTo(map);
+  });
+  return fetch('publicland.json').then(r => r.ok ? r.json() : null).then(pl => {
+    if (!pl) return;
+    const pub = L.geoJSON(pl, {pane:'pub', style:{color:'#38bdf8', weight:3, fillColor:'#38bdf8', fillOpacity:.25}, onEachFeature:(ft,l)=>l.on('click', e => { L.DomEvent.stop(e); showPublic(ft.properties) })});
+    let on = store.get('pub', true); if (on) pub.addTo(map);
+    const b = document.createElement('button'); b.innerHTML = '<span class="sw" style="background:#38bdf8"></span>State public land'; b.className = on ? '' : 'off';
+    b.onclick = () => { on = !on; store.set('pub', on); on ? pub.addTo(map) : pub.remove(); b.className = on ? '' : 'off' };
+    const wrap = document.createElement('div'); wrap.id = 'pubBtn'; wrap.appendChild(b);
+    const lg = $('legend'), keep = () => { if (!document.getElementById('pubBtn')) lg.appendChild(wrap) };
+    keep(); new MutationObserver(keep).observe(lg, {childList:true});
+  });
+});
+function showPark(p){
+  const T = {park:['Park: no hunting', '#7f1d1d', 'Almost every town bans hunting in its parks, and county parks and Metroparks are closed to public hunting. Treat this as off limits.'],
+    program:['Park: permit archery program only', '#7e22ce', 'This park runs a controlled archery deer hunt in set sections, by application or lottery through the park system. Without that permit, no hunting.'],
+    private:['Private common area', '#334155', 'Looks like a subdivision or homeowners association common area. It is private land: you would need the association’s permission, and the town’s own rules still apply.']}[p.kind] || [];
+  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.name || 'Unnamed park')}</h2><div class="sub">${esc(p.operator || '')}</div><span class="pill" style="background:${T[1]};color:#fff">${T[0]}</span><div>${T[2]}</div><p class="small">Park outlines come from OpenStreetMap and can be a little off or out of date. If you are near a park edge, check the town park map.</p>`;
+  $('sheet').classList.add('open'); $('sx').onclick = () => $('sheet').classList.remove('open');
+}
+function showPublic(p){
+  const first = p.nm.split(' ')[0].toLowerCase();
+  const info = (state && state.public_land || []).find(x => x.name.toLowerCase().startsWith(first) || x.name.toLowerCase().includes(p.nm.toLowerCase()));
+  $('sheet').innerHTML = `<button class="x" aria-label="Close" id="sx">×</button><h2>${esc(p.nm)}</h2>
+    <div class="sub">State public land, ${esc(p.County)} County (${esc(p.ProjectUseType)})</div>
+    ${info ? `<span class="pill" style="background:#38bdf8">Archery deer: ${esc(info.archery_deer)}</span><div>${esc(info.notes)}</div>${info.source?'<div class="small" style="margin-top:6px"><a href="'+esc(info.source)+'" target="_blank" rel="noopener">Source</a></div>':''}` : '<div>Public land owned by the Michigan DNR. Check the DNR rules for this area before hunting.</div>'}
+    <p class="small">The shaded area is what the state owns. Some parks have closed sections inside them (listed above when known). Those aren't drawn, so check before you set up.</p>`;
+  $('sheet').classList.add('open');
+  $('sx').onclick = () => $('sheet').classList.remove('open');
+}
+}
+</script>
+</body>
+</html>
