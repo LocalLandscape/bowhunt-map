@@ -115,6 +115,7 @@ function showTown(f){
     ${r.quote?'<h3>What the ordinance says</h3><div class="quote">'+esc(r.quote)+'</div>':''}
     ${r.ordinance?'<div class="small" style="margin-top:6px">'+esc(r.ordinance)+'</div>':''}
     ${/repeal/i.test((r.ordinance||'')+(r.summary||'')+(r.conditions||[]).join(' '))?'<div class="small" style="margin-top:4px"><b>Repealed</b> means that section was removed from the law. It no longer applies; it is listed only to show it was checked.</div>':''}
+    ${r.maps&&r.maps.length?'<h3>Official hunting map</h3>'+r.maps.map(m=>'<div><a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.title)+'</a></div>'+(m.source?'<div class="small">Original: '+esc(m.source)+'</div>':'')).join(''):''}
     ${r.open_question?'<h3>Still unclear</h3><div>'+esc(r.open_question)+'</div>':''}
     ${r.contact?'<h3>Who to call</h3><div>'+esc(r.contact)+'</div>':''}
     ${r.sources&&r.sources.length?'<h3>Sources</h3>'+r.sources.map(u=>/^https?:\/\//.test(u)?'<div><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,70))+'</a></div>':'').join(''):''}

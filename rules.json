@@ -887,14 +887,15 @@
   "checked": "2026-12-22"
  },
  "Independence|charter township": {
-  "status": "allowed",
+  "status": "conditional",
   "previous_status": "allowed",
   "verdict": "confirmed",
-  "summary": "Bow hunting is legal on private land in Independence Township. All township hunting closures are firearm-only (center-fire rifle ban everywhere, plus gun-closed zones); nothing restricts bows outside township parks.",
+  "summary": "Bowhunting is allowed only in the township’s OPEN areas. The township’s official hunting map closes a large central area to ALL hunting (drawn in red) and says hunting is prohibited within 450 feet of any occupied dwelling. The written code only closes that area to guns, but the township map is stricter, so the map follows it.",
   "conditions": [
-   "No hunting of any kind in a township park; archery shooting only in designated park areas",
-   "Landowner permission and state DNR rules",
-   "Township has no local bow distance rule; state 450 ft zone is firearm-only"
+   "Only in the areas the township map shows as Open (green) or Open Restricted (blue); the red Closed area is off limits",
+   "Stay 450 ft from any occupied dwelling (township map note)",
+   "No hunting in township parks (Sec. 34-25)",
+   "Landowner permission"
   ],
   "areas_note": "Gun-closed zone (Sec. 34-258(b)) is firearm-only, so bows are still OK there. City of the Village of Clarkston inside the township is separate and bans hunting. The 2017 draft hunting rewrite was never codified.",
   "ordinance": "Sec. 34-258 Areas closed (firearms); Sec. 34-25 Hunting in parks; Sec. 34-33(b) archery in parks; Ch. 30 Offenses (firearm-only rules)",
@@ -906,9 +907,16 @@
    "https://library.municode.com/mi/independence_charter_township,_(oakland_co.)/codes/code_of_ordinances?nodeId=CO_CH30OF"
   ],
   "contact": "Independence Township main (248) 625-5111",
-  "open_question": "Code is current only through June 2024; ask the clerk whether any hunting/weapons ordinance passed since (the 2017 rewrite idea).",
-  "confidence": "high",
-  "checked": "2026-12-22"
+  "open_question": "The township map (2015) is stricter than the code (2024). Ask the township clerk which one they enforce for bowhunting.",
+  "confidence": "medium",
+  "checked": "2026-12-22",
+  "maps": [
+   {
+    "title": "Independence Township official hunting map (township website, file dated Oct. 2015)",
+    "url": "maps/independence-twp-hunting-map-2015.pdf",
+    "source": "https://cms2.revize.com/revize/independencetwp/Inde_HuntingAreas.pdf"
+   }
+  ]
  },
  "Clarkston|city": {
   "status": "not_allowed",
